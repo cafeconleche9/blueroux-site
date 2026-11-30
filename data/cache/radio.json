@@ -848,90 +848,33 @@
   },
   "2026-11-29": {
    "date": "2026-11-29",
-   "mixcloud": null,
+   "mixcloud": {
+    "created": "2026-11-29T19:07:45Z",
+    "key": "/tropicofm/gunk-in-the-groove-112926/",
+    "name": "Gunk In The Groove 11.29.26",
+    "picture": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/9/5/4/4/47f5-ccc1-4962-96b1-8fa7e953f495",
+    "tags": [],
+    "url": "https://www.mixcloud.com/tropicofm/gunk-in-the-groove-112926/"
+   },
    "spinitron": {
     "other_urls": [
      "https://spinitron.com/Tropico/pl/23418994/Gunk-in-the-Groove"
     ],
     "spins": [
      {
-      "artist": "Curly Dan & Wilma Ann",
-      "label": "Old Homestead Records",
-      "release": "A Place on the Mountain (feat. The Danville Mountain Boys)",
-      "song": "There Never Was a Man Like Jesus (feat. The Danville Mountain Boys)",
-      "time": "10:47 AM",
-      "year": "1972"
+      "artist": "Pete Jolly",
+      "label": "A&M",
+      "release": "Seasons",
+      "song": "Springs",
+      "time": "10:04 AM",
+      "year": "1969"
      },
      {
-      "artist": "Dr. Corn's Bluegrass Remedy",
+      "artist": "Dick Grove",
       "label": "",
       "release": "",
-      "song": "Death Couldn't Keep My Jesus Down",
-      "time": "10:44 AM",
-      "year": ""
-     },
-     {
-      "artist": "String Band Revue",
-      "label": "",
-      "release": "",
-      "song": "Jericho",
-      "time": "10:42 AM",
-      "year": ""
-     },
-     {
-      "artist": "John Fischer",
-      "label": "",
-      "release": "",
-      "song": "Salvation Song",
-      "time": "10:40 AM",
-      "year": ""
-     },
-     {
-      "artist": "The Children Of The Son",
-      "label": "",
-      "release": "",
-      "song": "He Loves Me So",
-      "time": "10:36 AM",
-      "year": ""
-     },
-     {
-      "artist": "Stan and Judy Rule",
-      "label": "",
-      "release": "",
-      "song": "Keep On Singing",
-      "time": "10:34 AM",
-      "year": ""
-     },
-     {
-      "artist": "Under New Management",
-      "label": "",
-      "release": "",
-      "song": "Forget Your Hexagram",
-      "time": "10:32 AM",
-      "year": ""
-     },
-     {
-      "artist": "Funk Factory - Michael Urbaniak",
-      "label": "WM UK",
-      "release": "Funk Factory",
-      "song": "Rien Ne Va Plus",
-      "time": "10:20 AM",
-      "year": "2000"
-     },
-     {
-      "artist": "Sérgio Mendes & Brasil '77",
-      "label": "Craft Recordings",
-      "release": "Homecooking",
-      "song": "Home Cooking",
-      "time": "10:17 AM",
-      "year": "1976"
-     },
-     {
-      "artist": "Quincy Jones",
-      "label": "",
-      "release": "",
-      "song": "Hot Rock Theme",
-      "time": "10:15 AM",
+      "song": "Flowers",
+      "time": "10:06 AM",
       "year": ""
      },
      {
@@ -943,20 +886,188 @@
       "year": ""
      },
      {
-      "artist": "Dick Grove",
+      "artist": "Quincy Jones",
       "label": "",
       "release": "",
-      "song": "Flowers",
-      "time": "10:06 AM",
+      "song": "Hot Rock Theme",
+      "time": "10:15 AM",
       "year": ""
      },
      {
-      "artist": "Pete Jolly",
-      "label": "A&M",
-      "release": "Seasons",
-      "song": "Springs",
-      "time": "10:04 AM",
-      "year": "1969"
+      "artist": "Sérgio Mendes & Brasil '77",
+      "label": "Craft Recordings",
+      "release": "Homecooking",
+      "song": "Home Cooking",
+      "time": "10:17 AM",
+      "year": "1976"
+     },
+     {
+      "artist": "Funk Factory - Michael Urbaniak",
+      "label": "WM UK",
+      "release": "Funk Factory",
+      "song": "Rien Ne Va Plus",
+      "time": "10:20 AM",
+      "year": "2000"
+     },
+     {
+      "artist": "Under New Management",
+      "label": "",
+      "release": "",
+      "song": "Forget Your Hexagram",
+      "time": "10:32 AM",
+      "year": ""
+     },
+     {
+      "artist": "Stan and Judy Rule",
+      "label": "",
+      "release": "",
+      "song": "Keep On Singing",
+      "time": "10:34 AM",
+      "year": ""
+     },
+     {
+      "artist": "The Children Of The Son",
+      "label": "",
+      "release": "",
+      "song": "He Loves Me So",
+      "time": "10:36 AM",
+      "year": ""
+     },
+     {
+      "artist": "John Fischer",
+      "label": "",
+      "release": "",
+      "song": "Salvation Song",
+      "time": "10:40 AM",
+      "year": ""
+     },
+     {
+      "artist": "String Band Revue",
+      "label": "",
+      "release": "",
+      "song": "Jericho",
+      "time": "10:42 AM",
+      "year": ""
+     },
+     {
+      "artist": "Dr. Corn's Bluegrass Remedy",
+      "label": "",
+      "release": "",
+      "song": "Death Couldn't Keep My Jesus Down",
+      "time": "10:44 AM",
+      "year": ""
+     },
+     {
+      "artist": "Curly Dan & Wilma Ann",
+      "label": "Old Homestead Records",
+      "release": "A Place on the Mountain (feat. The Danville Mountain Boys)",
+      "song": "There Never Was a Man Like Jesus (feat. The Danville Mountain Boys)",
+      "time": "10:47 AM",
+      "year": "1972"
+     },
+     {
+      "artist": "Haji Baba",
+      "label": "",
+      "release": "",
+      "song": "Baba",
+      "time": "10:55 AM",
+      "year": ""
+     },
+     {
+      "artist": "Tito Puente",
+      "label": "Sony Music Media",
+      "release": "Homenaje A Beny",
+      "song": "Nena Me Muero",
+      "time": "10:59 AM",
+      "year": "1978"
+     },
+     {
+      "artist": "Ruben Blades & Willie Colón",
+      "label": "Fania",
+      "release": "Metiendo Mano",
+      "song": "Fue Varón",
+      "time": "11:02 AM",
+      "year": "1977"
+     },
+     {
+      "artist": "Ocho",
+      "label": "Fania",
+      "release": "Ocho II: Last Tango In Paris",
+      "song": "El Guayabero",
+      "time": "11:07 AM",
+      "year": "1973"
+     },
+     {
+      "artist": "Orquesta Dominguera De Alberto Rios",
+      "label": "",
+      "release": "",
+      "song": "Lagrimas Negras",
+      "time": "11:12 AM",
+      "year": ""
+     },
+     {
+      "artist": "Diana Roan",
+      "label": "",
+      "release": "",
+      "song": "Love Song",
+      "time": "11:18 AM",
+      "year": ""
+     },
+     {
+      "artist": "The Mystery Kindaichi Band",
+      "label": "",
+      "release": "",
+      "song": "Kindaichi Kosuke No Theme",
+      "time": "11:23 AM",
+      "year": ""
+     },
+     {
+      "artist": "Stephanie Stephanou",
+      "label": "HABIBI Funk Records",
+      "release": "Beirut City Pop (Habibi Funk 035)",
+      "song": "You Turn Me On",
+      "time": "11:27 AM",
+      "year": "2026"
+     },
+     {
+      "artist": "Bessa Simons",
+      "label": "Soundway Records Ltd",
+      "release": "Ghana Special 2: Electronic Highlife & Afro Sounds In The Diaspora, 1980-93",
+      "song": "Sii Nana",
+      "time": "11:30 AM",
+      "year": "2024"
+     },
+     {
+      "artist": "One Way",
+      "label": "MCA",
+      "release": "Who’s Foolin’ Who",
+      "song": "Cutie Pie",
+      "time": "11:38 AM",
+      "year": "1982"
+     },
+     {
+      "artist": "Soul II Soul",
+      "label": "Craze Productions",
+      "release": "Jazzie's Groove",
+      "song": "Jazzie's Groove",
+      "time": "11:41 AM",
+      "year": "2003"
+     },
+     {
+      "artist": "Pat Thomas",
+      "label": "Indie Collective",
+      "release": "Great Change",
+      "song": "Eye Awurade",
+      "time": "11:50 AM",
+      "year": "2026"
+     },
+     {
+      "artist": "Faze Action",
+      "label": "Faze Action Records",
+      "release": "Batanayi",
+      "song": "Batanayi",
+      "time": "11:56 AM",
+      "year": "2026"
      }
     ],
     "url": "https://spinitron.com/Tropico/pl/23418999/Gunk-in-the-Groove"
