@@ -3464,6 +3464,18 @@
    "name": "Neil Elliott Dorval",
    "profile": ""
   },
+  "4528514": {
+   "name": "Jim Carley (2)",
+   "profile": "Bluegrass banjoist."
+  },
+  "4528515": {
+   "name": "The Flint Hill Boys",
+   "profile": ""
+  },
+  "4528517": {
+   "name": "Johnny Adams (5)",
+   "profile": "Bluegrass guitarist."
+  },
   "4528582": {
    "name": "Ron Butler And The Saxist",
    "profile": ""
@@ -3647,6 +3659,10 @@
   "4879861": {
    "name": "Faceplant (4)",
    "profile": "Rap rock / funk metal band from Houston, Texas, originally formed in 1993 as Sucker Punch. The band changed its name to Face Plant / Faceplant in 1997. \r\nMembers:\r\nBilly Hargrove - vocalist\r\nBryan Broussard - vocalist, percussion, sidekick \r\nJason Self - guitarist \r\nJon Fry - guitarist\r\nJake Fisher - guitarist until August 2002\r\nCharlie Carlisle - drummer \r\nMarc Armaos - bassist, joined in January 2003\r\nChris Goudeau - bassist until 2003"
+  },
+  "489346": {
+   "name": "Mike Allsup",
+   "profile": "Born: March 8, 1947, Modesto, California, USA.\r\n\r\nGuitarist for the band Three Dog Night."
   },
   "4935532": {
    "name": "Intrusion (3)",
@@ -51688,6 +51704,20 @@
    ],
    "release_id": "405200"
   },
+  "2210635408": {
+   "date_added": "2026-12-01T19:55:34-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CDr",
+     "qty": "1"
+    }
+   ],
+   "release_id": "39209085"
+  },
   "222869037": {
    "date_added": "2017-04-03T21:54:59-07:00",
    "folder_id": null,
@@ -91675,7 +91705,8 @@
     {
      "descriptions": [
       "LP",
-      "Album"
+      "Album",
+      "Mono"
      ],
      "name": "Vinyl",
      "qty": "1"
@@ -95284,6 +95315,10 @@
   "236602": {
    "name": "Family Records (9)",
    "profile": "1970s-1980s religious label from Vancouver, Washington."
+  },
+  "2380519": {
+   "name": "Timbre records (6)",
+   "profile": "1960s soul label from Los Angeles, California."
   },
   "2381140": {
    "name": "Kazoo, Inc.",
@@ -285306,6 +285341,45 @@
    ],
    "year": 1998
   },
+  "39161967": {
+   "artists": [
+    {
+     "id": "489346",
+     "name": "Mike Allsup"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/MWgv8XddG42vNTPUqEBVHCmu4o7N7AGMwjgXLyygBxo/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTYx/OTY3LTE3OTU3NTgx/NDItNTg2OS5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "39161967",
+   "labels": [
+    {
+     "catno": "TRA001",
+     "id": "2380519",
+     "name": "Timbre Records"
+    }
+   ],
+   "notes": "",
+   "released": "2000",
+   "styles": [],
+   "thumb": "https://i.discogs.com/ah1aRKq7shSk4RH1Z2vtwbA4JbsiH3bxYAsNWIRayfA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MTYx/OTY3LTE3OTU3NTgx/NDItNTg2OS5qcGVn.jpeg",
+   "title": "Some Women",
+   "uri": "https://www.discogs.com/release/39161967-Michael-Allsup-Some-Women",
+   "videos": [
+    "i5PRd8wQ8Dw"
+   ],
+   "year": 2000
+  },
   "3916680": {
    "artists": [
     {
@@ -285554,6 +285628,49 @@
    "uri": "https://www.discogs.com/release/3920895-Frank-Hatchett-Afro-Cuban-Jazz-Ethnic-Fever",
    "videos": [],
    "year": 0
+  },
+  "39209085": {
+   "artists": [
+    {
+     "id": "18632598",
+     "name": "Fearce"
+    },
+    {
+     "id": "348129",
+     "name": "Bean One"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/KqyO7pYiLsKSuRUGwRjGdSJRXZnn1RhWMGrjiJK5CDE/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjA5/MDg1LTE3OTYxODMz/ODQtOTE0Ny5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CDr"
+    }
+   ],
+   "genres": [
+    "Hip Hop"
+   ],
+   "id": "39209085",
+   "labels": [
+    {
+     "catno": "none",
+     "id": "1818",
+     "name": "Not On Label"
+    }
+   ],
+   "notes": "Burned CDr with artist and title written on disc face in marker",
+   "released": "2012",
+   "styles": [
+    "Jazzy Hip-Hop"
+   ],
+   "thumb": "https://i.discogs.com/ai5njolMiDk1WkTuEC76HBrzxcjqqPzksKaJ52GRnmo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MjA5/MDg1LTE3OTYxODMz/ODQtOTE0Ny5qcGVn.jpeg",
+   "title": "There Goes The Neighborhood",
+   "uri": "https://www.discogs.com/release/39209085-Fearce-2-And-Bean-One-There-Goes-The-Neighborhood",
+   "videos": [],
+   "year": 2012
   },
   "3922813": {
    "artists": [
@@ -376582,6 +376699,11 @@
    ],
    "date": "2026-11-18",
    "release_id": null
+  },
+  "i5PRd8wQ8Dw": {
+   "candidates": [],
+   "date": "2026-12-02",
+   "release_id": "39161967"
   },
   "iEVDrVWOiXI": {
    "candidates": [
