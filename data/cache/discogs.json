@@ -124377,6 +124377,51 @@
    "videos": [],
    "year": 2003
   },
+  "12394540": {
+   "artists": [
+    {
+     "id": "4174543",
+     "name": "Steve Harmon"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/-31yZeVflruqlspcPUi50ECKhSr66UPtc24pl0Uxx8c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzk0/NTQwLTE1ODM5OTUx/MzItMjcyMC5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Rock",
+    "Classical",
+    "Folk, World, & Country"
+   ],
+   "id": "12394540",
+   "labels": [
+    {
+     "catno": "TAS LP 881-101",
+     "id": "673987",
+     "name": "Tri-Art"
+    }
+   ],
+   "notes": "",
+   "released": "1981",
+   "styles": [
+    "Folk",
+    "Gospel",
+    "Soft Rock"
+   ],
+   "thumb": "https://i.discogs.com/uoZOGbvosEtZ4_1iTjyEkpz0ShvLA0kSsz2TSvk0mbs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzk0/NTQwLTE1ODM5OTUx/MzItMjcyMC5qcGVn.jpeg",
+   "title": "Wounded Healer",
+   "uri": "https://www.discogs.com/release/12394540-Steve-Harmon-2-Wounded-Healer",
+   "videos": [
+    "MPvbOsXbiPs"
+   ],
+   "year": 1981
+  },
   "12400955": {
    "artists": [
     {
@@ -373605,6 +373650,11 @@
    "candidates": [],
    "date": "2026-11-18",
    "release_id": "18975106"
+  },
+  "MPvbOsXbiPs": {
+   "candidates": [],
+   "date": "2026-12-05",
+   "release_id": "12394540"
   },
   "MQJqDsI4IPU": {
    "candidates": [
