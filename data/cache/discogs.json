@@ -51718,6 +51718,63 @@
    ],
    "release_id": "39209085"
   },
+  "2212335976": {
+   "date_added": "2026-12-06T13:58:15-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [],
+     "name": "Cassette",
+     "qty": "1"
+    }
+   ],
+   "release_id": "8615537"
+  },
+  "2212403995": {
+   "date_added": "2026-12-06T18:03:56-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Compilation"
+     ],
+     "name": "Vinyl",
+     "qty": "2"
+    }
+   ],
+   "release_id": "39067652"
+  },
+  "2212404923": {
+   "date_added": "2026-12-06T18:08:39-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "LP"
+     ],
+     "name": "Vinyl",
+     "qty": "1"
+    }
+   ],
+   "release_id": "1348474"
+  },
+  "2212404965": {
+   "date_added": "2026-12-06T18:08:53-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album",
+      "Stereo"
+     ],
+     "name": "Vinyl",
+     "qty": "1"
+    }
+   ],
+   "release_id": "10269379"
+  },
   "222869037": {
    "date_added": "2017-04-03T21:54:59-07:00",
    "folder_id": null,
@@ -100703,6 +100760,49 @@
    ],
    "year": 0
   },
+  "10269379": {
+   "artists": [
+    {
+     "id": "4384899",
+     "name": "El Grupo"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/te-pt8wnG8Mx_0hpzNSuwgEU6nP_FMFoK_PK-TkTLZI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjY5/Mzc5LTE0OTQ0MjIw/NjItMzk0NS5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album",
+      "Stereo"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Rock",
+    "Folk, World, & Country"
+   ],
+   "id": "10269379",
+   "labels": [
+    {
+     "catno": "CL 100",
+     "id": "1099052",
+     "name": "Canto Libre"
+    }
+   ],
+   "notes": "Canto Libre is the record label of New York’s Center for Cuban Studies.",
+   "released": "",
+   "styles": [],
+   "thumb": "https://i.discogs.com/bzMZ0r4a464_hHzMbFwEPZ3zhbTmwX1hG3tYu3PGhYM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjY5/Mzc5LTE0OTQ0MjIw/NjItMzk0NS5qcGVn.jpeg",
+   "title": "Songs Of Poetry And The Latin American Struggle ",
+   "uri": "https://www.discogs.com/release/10269379-El-Grupo-Songs-Of-Poetry-And-The-Latin-American-Struggle-",
+   "videos": [
+    "jacoM2jazI8",
+    "GthavAuot20"
+   ],
+   "year": 0
+  },
   "10271557": {
    "artists": [
     {
@@ -135328,6 +135428,53 @@
     "9taWC6-kzLg"
    ],
    "year": 1972
+  },
+  "1348474": {
+   "artists": [
+    {
+     "id": "3865",
+     "name": "Herbie Hancock"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/LxvhDMQTF7dWUBfQUkYUyeFwFUbEP81hylRD6a5lTcA/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDg0/NzQtMTU2ODg3ODEx/My0xODEyLmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Jazz"
+   ],
+   "id": "1348474",
+   "labels": [
+    {
+     "catno": "MAN 5027",
+     "id": "121541",
+     "name": "Manhattan Records"
+    }
+   ],
+   "notes": "Marketed by President Records Limited, London\n\nTrack B1 - \"Afro Boogie\" - not on the other versions of this record",
+   "released": "1980",
+   "styles": [],
+   "thumb": "https://i.discogs.com/_dknJI5AzVi003gUwNvZ0GCdz3iXilDu9UwDuuTWkXM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDg0/NzQtMTU2ODg3ODEx/My0xODEyLmpwZWc.jpeg",
+   "title": "A Night With Herbie Hancock",
+   "uri": "https://www.discogs.com/release/1348474-Herbie-Hancock-A-Night-With-Herbie-Hancock",
+   "videos": [
+    "5Q0tqv6-_fg",
+    "8Z427i2eTEs",
+    "YvxsJWVRlxw",
+    "TBCaQcEoEX0",
+    "VPeqnEN8Y14",
+    "dbCE4Rb6X6s",
+    "wKaTOqZ80X0",
+    "r5FCuMYJa7U",
+    "HqCy_GFjraY"
+   ],
+   "year": 1980
   },
   "13485289": {
    "artists": [
@@ -284998,6 +285145,53 @@
    ],
    "year": 1995
   },
+  "39067652": {
+   "artists": [
+    {
+     "id": "194",
+     "name": "Various"
+    }
+   ],
+   "country": "Germany",
+   "cover": "https://i.discogs.com/suIGdg1LuuHTetO4MntkiEV1SCdIKoCJqPD43blMi2I/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDY3/NjUyLTE3OTYzNjA1/NTYtMTEyNS5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Compilation"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Funk / Soul",
+    "Folk, World, & Country"
+   ],
+   "id": "39067652",
+   "labels": [
+    {
+     "catno": "AALP 107",
+     "id": "114311",
+     "name": "Analog Africa"
+    }
+   ],
+   "notes": "Issued in a gatefold cover with a 16-page booklet and a download code on the inner sleeve.\n\nTrack A6 titled \"Soweto Sporo\" on the back cover and titled as \"Soweto Sporo Part 1 & 2\" in the booklet.\n\nRunouts are etched.\n\nOptimal plating \"geometric marks\" (e.g. 1I and V+) are mirrored in the runouts.\n\nOn the back cover:\n© & ℗ Analog Africa 2026\n\nOn the labels:\n© + ℗ Analog Africa 2026\n\nIn the booklet:\nTrack A2, A4, B1, B6, C4, D1 & D4 Licence[sic] courtesy of Gallo Record Company\n\nOn the hype sticker:\n- Gatefold contains biography, interviews & pictures\n- Download code for high quality WAV/MP3",
+   "released": "2026-12-04",
+   "styles": [
+    "African",
+    "Afrobeat",
+    "Disco",
+    "Funk",
+    "Soul",
+    "Soul-Jazz",
+    "Jazz-Funk"
+   ],
+   "thumb": "https://i.discogs.com/HOmiFSknYC9OZWkTtcU2pNv56TFF1cJr6WgdeJxoSow/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDY3/NjUyLTE3OTYzNjA1/NTYtMTEyNS5qcGVn.jpeg",
+   "title": "Sound City Joburg (South Africa's Township Soul 1969 - 1981)",
+   "uri": "https://www.discogs.com/release/39067652-Various-Sound-City-Joburg-South-Africas-Township-Soul-1969-1981",
+   "videos": [],
+   "year": 2026
+  },
   "39075884": {
    "artists": [
     {
@@ -356809,6 +357003,44 @@
     "LCz8qjZAft4"
    ],
    "year": 1996
+  },
+  "8615537": {
+   "artists": [
+    {
+     "id": "5088190",
+     "name": "Apocalypse"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/HwoKWFYGk27luQkinB3VOFB77Yh7vOj87XfwXR7uEO4/rs:fit/g:sm/q:90/h:600/w:393/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2MTU1/MzctMTQ2NTE5NTI4/Ny04MTcwLmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [],
+     "name": "Cassette"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "8615537",
+   "labels": [
+    {
+     "catno": "none",
+     "id": "1818",
+     "name": "Not On Label"
+    }
+   ],
+   "notes": "Metal band from Wendell, Idaho, USA.",
+   "released": "",
+   "styles": [
+    "Heavy Metal",
+    "Thrash"
+   ],
+   "thumb": "https://i.discogs.com/qbMmF5gh3EnFeivKUAwyslOQHWXJ_sfLgUhmJHeG6Mg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2MTU1/MzctMTQ2NTE5NTI4/Ny04MTcwLmpwZWc.jpeg",
+   "title": "Rough Draft",
+   "uri": "https://www.discogs.com/release/8615537-Apocalypse-37-Rough-Draft",
+   "videos": [],
+   "year": 0
   },
   "8622167": {
    "artists": [

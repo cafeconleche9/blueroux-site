@@ -1075,72 +1075,23 @@
   },
   "2026-12-06": {
    "date": "2026-12-06",
-   "mixcloud": null,
+   "mixcloud": {
+    "created": "2026-12-06T19:06:45Z",
+    "key": "/tropicofm/gunk-in-the-groove-12626/",
+    "name": "Gunk In The Groove 12.6.26",
+    "picture": "https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/4/6/a/0/19ca-ceaf-4131-b213-b58b0cb2f77f",
+    "tags": [],
+    "url": "https://www.mixcloud.com/tropicofm/gunk-in-the-groove-12626/"
+   },
    "spinitron": {
     "other_urls": [],
     "spins": [
      {
-      "artist": "Aretha Franklin",
-      "label": "Geffen",
-      "release": "Songs Of Faith: Aretha Gospel",
-      "song": "While The Blood Runs Warm - Remastered/2019",
-      "time": "10:49 AM",
-      "year": "2019"
-     },
-     {
-      "artist": "Horace Family",
-      "label": "Numero Group",
-      "release": "Good God! A Gospel Funk Hymnal",
-      "song": "God Will Dry My Weeping Eyes",
-      "time": "10:47 AM",
-      "year": "2006"
-     },
-     {
-      "artist": "Rev. Milton Brunson & The Thompson Community Singers",
-      "label": "SME",
-      "release": "The Ultimate Collection",
-      "song": "Rise Up And Walk",
-      "time": "10:41 AM",
-      "year": "1998"
-     },
-     {
-      "artist": "The Boones",
-      "label": "Lamb & Lion Records",
-      "release": "Heavenly Love",
-      "song": "No I Can't Stop",
-      "time": "10:40 AM",
-      "year": "2007"
-     },
-     {
-      "artist": "Grace Callaway",
-      "label": "",
-      "release": "",
-      "song": "Jesus Is My Sunshine / Song Of Love",
-      "time": "10:36 AM",
-      "year": ""
-     },
-     {
-      "artist": "Quincy Jones",
-      "label": "UMG Recordings, Inc.",
-      "release": "Quincy: A Life Beyond Measure (Music From The Netflix Original Documentary)",
-      "song": "Summer In The City",
-      "time": "10:25 AM",
-      "year": "2019"
-     },
-     {
-      "artist": "George Duke",
-      "label": "MPS",
-      "release": "Faces in Reflection",
-      "song": "Capricorn",
-      "time": "10:20 AM",
-      "year": "2014"
-     },
-     {
-      "artist": "Cannonball Adderley Quintet",
-      "label": "Original Jazz Classics",
-      "release": "Inside Straight",
-      "song": "Snakin' the Grass",
-      "time": "10:15 AM",
+      "artist": "Wayne Shorter",
+      "label": "Blue Note (BLU)",
+      "release": "Moto Grosso Feio",
+      "song": "Montezuma",
+      "time": "10:02 AM",
       "year": "1973"
      },
      {
@@ -1152,12 +1103,204 @@
       "year": ""
      },
      {
-      "artist": "Wayne Shorter",
-      "label": "Blue Note (BLU)",
-      "release": "Moto Grosso Feio",
-      "song": "Montezuma",
-      "time": "10:02 AM",
+      "artist": "Cannonball Adderley Quintet",
+      "label": "Original Jazz Classics",
+      "release": "Inside Straight",
+      "song": "Snakin' the Grass",
+      "time": "10:15 AM",
       "year": "1973"
+     },
+     {
+      "artist": "George Duke",
+      "label": "MPS",
+      "release": "Faces in Reflection",
+      "song": "Capricorn",
+      "time": "10:20 AM",
+      "year": "2014"
+     },
+     {
+      "artist": "Quincy Jones",
+      "label": "UMG Recordings, Inc.",
+      "release": "Quincy: A Life Beyond Measure (Music From The Netflix Original Documentary)",
+      "song": "Summer In The City",
+      "time": "10:25 AM",
+      "year": "2019"
+     },
+     {
+      "artist": "Grace Callaway",
+      "label": "",
+      "release": "",
+      "song": "Jesus Is My Sunshine / Song Of Love",
+      "time": "10:36 AM",
+      "year": ""
+     },
+     {
+      "artist": "The Boones",
+      "label": "Lamb & Lion Records",
+      "release": "Heavenly Love",
+      "song": "No I Can't Stop",
+      "time": "10:40 AM",
+      "year": "2007"
+     },
+     {
+      "artist": "Rev. Milton Brunson & The Thompson Community Singers",
+      "label": "SME",
+      "release": "The Ultimate Collection",
+      "song": "Rise Up And Walk",
+      "time": "10:41 AM",
+      "year": "1998"
+     },
+     {
+      "artist": "Horace Family",
+      "label": "Numero Group",
+      "release": "Good God! A Gospel Funk Hymnal",
+      "song": "God Will Dry My Weeping Eyes",
+      "time": "10:47 AM",
+      "year": "2006"
+     },
+     {
+      "artist": "Aretha Franklin",
+      "label": "Geffen",
+      "release": "Songs Of Faith: Aretha Gospel",
+      "song": "While The Blood Runs Warm - Remastered/2019",
+      "time": "10:49 AM",
+      "year": "2019"
+     },
+     {
+      "artist": "Marvin Payne",
+      "label": "",
+      "release": "",
+      "song": "I Can Believe",
+      "time": "10:52 AM",
+      "year": ""
+     },
+     {
+      "artist": "David Paquette",
+      "label": "",
+      "release": "",
+      "song": "Messin' Around",
+      "time": "10:59 AM",
+      "year": ""
+     },
+     {
+      "artist": "Canned Heat",
+      "label": "EMI Gold",
+      "release": "Hallelujah",
+      "song": "I'm Her Man",
+      "time": "11:00 AM",
+      "year": "2003"
+     },
+     {
+      "artist": "Dave Van Ronk & The Hudson Dusters",
+      "label": "Verve Reissues",
+      "release": "Dave Van Ronk And the Hudson Dusters",
+      "song": "Keep Off the Grass",
+      "time": "11:04 AM",
+      "year": "1966"
+     },
+     {
+      "artist": "The Rose Garden",
+      "label": "Rhino/Elektra",
+      "release": "The Rose Garden",
+      "song": "Coins of Fun",
+      "time": "11:07 AM",
+      "year": "1967"
+     },
+     {
+      "artist": "The Last Words",
+      "label": "Stone Music Family, LLC",
+      "release": "The Last Words",
+      "song": "Mor'een",
+      "time": "11:08 AM",
+      "year": "1967"
+     },
+     {
+      "artist": "The Insect Trust",
+      "label": "",
+      "release": "Hoboken Saturday Night",
+      "song": "Ducks",
+      "time": "11:10 AM",
+      "year": "1970"
+     },
+     {
+      "artist": "Randy Carlos",
+      "label": "Latin Cool Records LLC",
+      "release": "Latin Cool Classics: Randy Carlos",
+      "song": "Filipinita",
+      "time": "11:19 AM",
+      "year": "2003"
+     },
+     {
+      "artist": "Tito Rodriguez And His Orchestra",
+      "label": "Fania Records",
+      "release": "Nostalgia",
+      "song": "Tremendo Cumban",
+      "time": "11:24 AM",
+      "year": "1972"
+     },
+     {
+      "artist": "Roberto Roena",
+      "label": "Fania",
+      "release": "Fania Live 02 Miami DJ LeSpam",
+      "song": "Con Los Pobres Estoy",
+      "time": "11:25 AM",
+      "year": "2019"
+     },
+     {
+      "artist": "Cortijo & Su Combo",
+      "label": "Record Town",
+      "release": "La Habana",
+      "song": "Bomba Carambonba",
+      "time": "11:28 AM",
+      "year": "2017"
+     },
+     {
+      "artist": "Sonora Ponceña",
+      "label": "Fania",
+      "release": "Explorando",
+      "song": "Se Formó",
+      "time": "11:34 AM",
+      "year": "1978"
+     },
+     {
+      "artist": "Rafi Val Y La Diferente",
+      "label": "",
+      "release": "",
+      "song": "La Liberacion",
+      "time": "11:38 AM",
+      "year": ""
+     },
+     {
+      "artist": "Yambu",
+      "label": "Vampisoul",
+      "release": "Sunny",
+      "song": "Sunny - Rework",
+      "time": "11:45 AM",
+      "year": "2013"
+     },
+     {
+      "artist": "Larry Jon Wilson",
+      "label": "SME",
+      "release": "Let Me Sing My Song to You",
+      "song": "Life of a Good Man",
+      "time": "11:52 AM",
+      "year": "2015"
+     },
+     {
+      "artist": "Key & Cleary",
+      "label": "Now Again Records",
+      "release": "Love is the Way",
+      "song": "What It Takes To Live",
+      "time": "11:55 AM",
+      "year": "2018"
+     },
+     {
+      "artist": "Jaye P. Morgan",
+      "label": "Sonic Past Music",
+      "release": "Jaye P.Morgan",
+      "song": "Let's Get Together",
+      "time": "11:58 AM",
+      "year": "2007"
      }
     ],
     "url": "https://spinitron.com/Tropico/pl/23455756/Gunk-in-the-Groove"
