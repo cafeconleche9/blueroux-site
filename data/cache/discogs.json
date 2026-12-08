@@ -180,6 +180,10 @@
    "name": "Chokes Unlimited",
    "profile": ""
   },
+  "1125270": {
+   "name": "Medicated Becky",
+   "profile": "Rock band from Indianapolis, Indiana."
+  },
   "1132199": {
    "name": "Mad Ro",
    "profile": ""
@@ -94808,6 +94812,10 @@
   "1818": {
    "name": "Not On Label",
    "profile": "This page is for releases which don't have a label: Items such as self-released albums, demos, limited edition tour merchandise, private pressings, white labels, bootlegs, etc. See the label guidelines for additional information.\r\nNot On Label (ArtistName) ➝‬ for unofficial releases containing music by a certain artist.\r\nNot On Label (ArtistName Self-released) ➝‬ for music released specifically by an artist, as found on tours and made available via personal websites.\r\nPlease do NOT use Not On Label as the parent label of any \"sublabels\" (e.g. \"Not On Label (ArtistName)\")."
+  },
+  "1843923": {
+   "name": "Not On Label (Medicated Becky Self-released)",
+   "profile": ""
   },
   "1853768": {
    "name": "Not On Label (Vaxine Self-released)",
@@ -354320,6 +354328,48 @@
    ],
    "year": 0
   },
+  "8385835": {
+   "artists": [
+    {
+     "id": "1125270",
+     "name": "Medicated Becky"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/e0Z2VqIzPvbj95dOhJ2kD3d_-15ljsPkkM2CXWZy5Uo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzODU4/MzUtMTc5Mzc0OTI2/Mi0yMjA2LnBuZw.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "8385835",
+   "labels": [
+    {
+     "catno": "none",
+     "id": "1843923",
+     "name": "Not On Label (Medicated Becky Self-released)"
+    }
+   ],
+   "notes": "",
+   "released": "1998",
+   "styles": [
+    "Alternative Rock",
+    "Hard Rock"
+   ],
+   "thumb": "https://i.discogs.com/mtW3Bui8630l_y8ZzcYZ605J2wc_97GqX47NAq5Ikn8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzODU4/MzUtMTc5Mzc0OTI2/Mi0yMjA2LnBuZw.jpeg",
+   "title": "Static",
+   "uri": "https://www.discogs.com/release/8385835-Medicated-Becky-Static",
+   "videos": [
+    "77zH8gECGAk"
+   ],
+   "year": 1998
+  },
   "8386018": {
    "artists": [
     {
@@ -372259,6 +372309,11 @@
    "candidates": [],
    "date": "2026-11-18",
    "release_id": null
+  },
+  "77zH8gECGAk": {
+   "candidates": [],
+   "date": "2026-12-08",
+   "release_id": "8385835"
   },
   "7J9hA6I6Kmo": {
    "candidates": [],
