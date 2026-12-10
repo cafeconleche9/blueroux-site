@@ -51779,6 +51779,52 @@
    ],
    "release_id": "10269379"
   },
+  "2213056878": {
+   "date_added": "2026-12-08T15:30:40-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Reissue"
+     ],
+     "name": "Vinyl",
+     "qty": "1"
+    }
+   ],
+   "release_id": "27193452"
+  },
+  "2213057741": {
+   "date_added": "2026-12-08T15:34:21-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album"
+     ],
+     "name": "Vinyl",
+     "qty": "1"
+    }
+   ],
+   "release_id": "19033441"
+  },
+  "2213060817": {
+   "date_added": "2026-12-08T15:47:11-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album",
+      "Stereo"
+     ],
+     "name": "Vinyl",
+     "qty": "1"
+    }
+   ],
+   "release_id": "2240320"
+  },
   "222869037": {
    "date_added": "2017-04-03T21:54:59-07:00",
    "folder_id": null,
@@ -88995,10 +89041,12 @@
     {
      "descriptions": [
       "LP",
-      "Album"
+      "Album",
+      "Stereo"
      ],
      "name": "Vinyl",
-     "qty": "1"
+     "qty": "1",
+     "text": "Terre Haute"
     }
    ],
    "release_id": "1749590"
@@ -181602,6 +181650,46 @@
    ],
    "year": 1994
   },
+  "19033441": {
+   "artists": [
+    {
+     "id": "9467431",
+     "name": "Val Weaver"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/-KxP29mN2GsfOYmSn6vwCXZf7jrgdQh1XcNTUiT42X8/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDMz/NDQxLTE2MjI5NTAz/NjItOTM1Ny5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Non-Music"
+   ],
+   "id": "19033441",
+   "labels": [
+    {
+     "catno": "VW-1001-1",
+     "id": "1818",
+     "name": "Not On Label"
+    }
+   ],
+   "notes": "",
+   "released": "",
+   "styles": [
+    "Health-Fitness"
+   ],
+   "thumb": "https://i.discogs.com/3ni6YRGKjoXV1KCUyAmuB71hhLnGHH3hreXwx-ui23g/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDMz/NDQxLTE2MjI5NTAz/NjItOTM1Ny5qcGVn.jpeg",
+   "title": "Feelin' Good",
+   "uri": "https://www.discogs.com/release/19033441-Val-Weaver-Feelin-Good",
+   "videos": [],
+   "year": 0
+  },
   "19055386": {
    "artists": [
     {
@@ -201056,6 +201144,47 @@
     "tHs37cgI4OA"
    ],
    "year": 1974
+  },
+  "2240320": {
+   "artists": [
+    {
+     "id": "1790847",
+     "name": "H. Aram Gulezyan And His Instrumental Group"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/mU6YhlFyZ6_W-PiS66Q2vPGKfHAUD4cyMAiRW1o-nnU/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNDAz/MjAtMTUxNTM0ODcz/Ni02MzI4LmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album",
+      "Stereo"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "id": "2240320",
+   "labels": [
+    {
+     "catno": "LLST 7160",
+     "id": "72976",
+     "name": "Lyrichord"
+    }
+   ],
+   "notes": "1966 release date from runout code: \"5-66\" (May 1966)",
+   "released": "1966",
+   "styles": [],
+   "thumb": "https://i.discogs.com/yvlB6C-GAVnTELpbt-X1BjNO8vr0NBEy-6ddXJbCafc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNDAz/MjAtMTUxNTM0ODcz/Ni02MzI4LmpwZWc.jpeg",
+   "title": "The Oud: Music Of The Near And Middle East",
+   "uri": "https://www.discogs.com/release/2240320-H-Aram-Gulezyan-And-His-Instrumental-Group-The-Oud-Music-Of-The-Near-And-Middle-East",
+   "videos": [
+    "yZk6_zzFq6Q"
+   ],
+   "year": 1966
   },
   "22416568": {
    "artists": [
@@ -225698,6 +225827,52 @@
    "uri": "https://www.discogs.com/release/27192276-worlds-greatest-dad-Boredom-Blues",
    "videos": [],
    "year": 2015
+  },
+  "27193452": {
+   "artists": [
+    {
+     "id": "706456",
+     "name": "Wild Fire"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/IRTisUb-gVX36MCROD725sL9RDRvluFLMUnCzLfFiNU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTkz/NDUyLTE2OTUyOTU4/ODUtNzU5MC5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Reissue"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Latin",
+    "Funk / Soul"
+   ],
+   "id": "27193452",
+   "labels": [
+    {
+     "catno": "TWM91",
+     "id": "1076750",
+     "name": "Tidal Waves Music"
+    }
+   ],
+   "notes": "Limited to 500 copies\n180g edition black vinyl\nComes with obi strip",
+   "released": "2023-05-26",
+   "styles": [
+    "Soul",
+    "Disco",
+    "Soca"
+   ],
+   "thumb": "https://i.discogs.com/EB7hNfEVq7cDpR6pFxvvN7xxr8omIIsqc2T_26F3Y3Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTkz/NDUyLTE2OTUyOTU4/ODUtNzU5MC5qcGVn.jpeg",
+   "title": "Time Is The Answer",
+   "uri": "https://www.discogs.com/release/27193452-Wildfire-Time-Is-The-Answer",
+   "videos": [
+    "7teRbXcJ3_M",
+    "WTwOltP1TBg"
+   ],
+   "year": 2023
   },
   "2719535": {
    "artists": [
