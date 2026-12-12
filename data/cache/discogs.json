@@ -2328,6 +2328,10 @@
    "name": "Unshakable",
    "profile": ""
   },
+  "18675802": {
+   "name": "Jimmy White (21)",
+   "profile": ""
+  },
   "1907241": {
    "name": "Phono (7)",
    "profile": ""
@@ -51825,6 +51829,20 @@
    ],
    "release_id": "2240320"
   },
+  "2213757797": {
+   "date_added": "2026-12-10T19:10:59-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD",
+     "qty": "1"
+    }
+   ],
+   "release_id": "9086990"
+  },
   "222869037": {
    "date_added": "2017-04-03T21:54:59-07:00",
    "folder_id": null,
@@ -97764,6 +97782,10 @@
   },
   "4798005": {
    "name": "Not On Label (Switch Hitter (3) Self-released)",
+   "profile": ""
+  },
+  "4818670": {
+   "name": "Jimmy White Ministries",
    "profile": ""
   },
   "488293": {
@@ -286601,6 +286623,50 @@
    ],
    "year": 1984
   },
+  "39393613": {
+   "artists": [
+    {
+     "id": "18675802",
+     "name": "Jimmy White"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/w9YoFAiy_5uCa9IvdRX9XdxXUxwCkHThTek85oODMwY/rs:fit/g:sm/q:90/h:564/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mzkz/NjEzLTE3OTY5NTk5/NDQtMTEyNS5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "Cassette"
+    }
+   ],
+   "genres": [
+    "Rock",
+    "Folk, World, & Country"
+   ],
+   "id": "39393613",
+   "labels": [
+    {
+     "catno": "none",
+     "id": "4818670",
+     "name": "Jimmy White Ministries"
+    }
+   ],
+   "notes": "",
+   "released": "",
+   "styles": [
+    "Gospel",
+    "Country",
+    "AOR"
+   ],
+   "thumb": "https://i.discogs.com/31NlC3d_2L0AoeLYe6pDDQVj30eShaWFW9XX-fsFs7g/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mzkz/NjEzLTE3OTY5NTk5/NDQtMTEyNS5qcGVn.jpeg",
+   "title": "Go Ahead Put Me Down!",
+   "uri": "https://www.discogs.com/release/39393613-Jimmy-White-21-Go-Ahead-Put-Me-Down",
+   "videos": [
+    "KfUpNpLokzo"
+   ],
+   "year": 0
+  },
   "3943": {
    "artists": [
     {
@@ -363541,6 +363607,51 @@
    ],
    "year": 0
   },
+  "9086990": {
+   "artists": [
+    {
+     "id": "1628816",
+     "name": "Art Mapa"
+    },
+    {
+     "id": "1628809",
+     "name": "Art Munar"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/CjnsGt7MD4jpzdlRIuzjmtEOO--IYOiPkYhRhQQKoHA/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwODY5/OTAtMTQ3NDU0Nzc2/Mi02NDU5LmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Jazz"
+   ],
+   "id": "9086990",
+   "labels": [
+    {
+     "catno": "CD2370",
+     "id": "804411",
+     "name": "Turning Point Productions"
+    }
+   ],
+   "notes": "",
+   "released": "1993",
+   "styles": [
+    "Jazz-Funk",
+    "Smooth Jazz",
+    "Religious"
+   ],
+   "thumb": "https://i.discogs.com/YlO9P4Aa8jORwraRNnsHk95ENEe_b75tbwn9sQQfrW4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwODY5/OTAtMTQ3NDU0Nzc2/Mi02NDU5LmpwZWc.jpeg",
+   "title": "The Art Of Praise",
+   "uri": "https://www.discogs.com/release/9086990-Art-Mapa-Art-Munar-The-Art-Of-Praise",
+   "videos": [],
+   "year": 1993
+  },
   "9087025": {
    "artists": [
     {
@@ -373915,6 +374026,11 @@
    "candidates": [],
    "date": "2026-11-18",
    "release_id": null
+  },
+  "KfUpNpLokzo": {
+   "candidates": [],
+   "date": "2026-12-12",
+   "release_id": "39393613"
   },
   "Kywnrrc5i1U": {
    "candidates": [],
