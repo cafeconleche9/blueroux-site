@@ -51843,6 +51843,24 @@
    ],
    "release_id": "9086990"
   },
+  "2214672472": {
+   "date_added": "2026-12-13T07:39:19-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album",
+      "Reissue",
+      "Remastered",
+      "Repress"
+     ],
+     "name": "Vinyl",
+     "qty": "1"
+    }
+   ],
+   "release_id": "21353770"
+  },
   "222869037": {
    "date_added": "2017-04-03T21:54:59-07:00",
    "folder_id": null,
@@ -196614,6 +196632,65 @@
     "yn0iTxlA8mg"
    ],
    "year": 1978
+  },
+  "21353770": {
+   "artists": [
+    {
+     "id": "251561",
+     "name": "Bad Brains"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/_4asamq9erl_M6EGgVEuLesd9XhtwIbUTQNySZ5op9g/rs:fit/g:sm/q:90/h:596/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzUz/NzcwLTE2Mzk1MzQx/NDAtNjA0NC5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album",
+      "Reissue",
+      "Remastered",
+      "Repress"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Rock",
+    "Reggae"
+   ],
+   "id": "21353770",
+   "labels": [
+    {
+     "catno": "ORG Music 2179",
+     "id": "223714",
+     "name": "ORG Music"
+    },
+    {
+     "catno": "ORGM-2179",
+     "id": "223714",
+     "name": "ORG Music"
+    },
+    {
+     "catno": "BBR-002",
+     "id": "77372",
+     "name": "Bad Brains Records"
+    }
+   ],
+   "notes": "“Punk Note” edition comes with alternate packaging artwork from designer John Yates (Stealworks).\n\nSecond pressing on black vinyl in glossy, heavyweight tip-on sleeve, nil inserts.",
+   "released": "2021-06-11",
+   "styles": [
+    "Reggae",
+    "Hardcore",
+    "Punk"
+   ],
+   "thumb": "https://i.discogs.com/V7683WjHWpWxc4pOv_y6yvwcc91STzFHLq8vG1wwVaE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzUz/NzcwLTE2Mzk1MzQx/NDAtNjA0NC5qcGVn.jpeg",
+   "title": "Bad Brains",
+   "uri": "https://www.discogs.com/release/21353770-Bad-Brains-Bad-Brains",
+   "videos": [
+    "z1HHXoeWi7I",
+    "Ga5ZbMMZ6Hk"
+   ],
+   "year": 2021
   },
   "21354553": {
    "artists": [
