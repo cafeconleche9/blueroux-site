@@ -37941,20 +37941,6 @@
    ],
    "release_id": "33912087"
   },
-  "2020417746": {
-   "date_added": "2025-05-07T19:56:14-07:00",
-   "folder_id": null,
-   "formats": [
-    {
-     "descriptions": [
-      "LP"
-     ],
-     "name": "Vinyl",
-     "qty": "1"
-    }
-   ],
-   "release_id": "7190767"
-  },
   "2021740827": {
    "date_added": "2025-05-11T00:01:01-07:00",
    "folder_id": null,
@@ -51860,6 +51846,52 @@
     }
    ],
    "release_id": "21353770"
+  },
+  "2215206697": {
+   "date_added": "2026-12-14T14:36:38-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album"
+     ],
+     "name": "Vinyl",
+     "qty": "1"
+    }
+   ],
+   "release_id": "6948044"
+  },
+  "2215207866": {
+   "date_added": "2026-12-14T14:40:30-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album"
+     ],
+     "name": "Vinyl",
+     "qty": "1"
+    }
+   ],
+   "release_id": "15788400"
+  },
+  "2215207916": {
+   "date_added": "2026-12-14T14:40:39-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album",
+      "Stereo"
+     ],
+     "name": "Vinyl",
+     "qty": "1"
+    }
+   ],
+   "release_id": "3421239"
   },
   "222869037": {
    "date_added": "2017-04-03T21:54:59-07:00",
@@ -260752,6 +260784,58 @@
    ],
    "year": 1992
   },
+  "3421239": {
+   "artists": [
+    {
+     "id": "2632029",
+     "name": "Bill Schlueter"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/MJkoZd2Rv0ny9rf2H4yB2OcLixfThn7HqKpZwiePg1Y/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MjEy/MzktMTM4MDQxODU2/Mi01NjQ0LmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album",
+      "Stereo"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "id": "3421239",
+   "labels": [
+    {
+     "catno": "BSL 2",
+     "id": "356580",
+     "name": "Lajon Records"
+    },
+    {
+     "catno": "BSL-2",
+     "id": "356580",
+     "name": "Lajon Records"
+    }
+   ],
+   "notes": "",
+   "released": "",
+   "styles": [
+    "Ballad",
+    "Pop Rock"
+   ],
+   "thumb": "https://i.discogs.com/l1V1AjD4UYWx5du2QUaqW9BOAhj-LaU2hA6oCnSCmeQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MjEy/MzktMTM4MDQxODU2/Mi01NjQ0LmpwZWc.jpeg",
+   "title": "Sweet Girl Of Mine",
+   "uri": "https://www.discogs.com/release/3421239-Bill-Schlueter-Sweet-Girl-Of-Mine",
+   "videos": [
+    "fifwryIiFWI",
+    "6yKdIPCbDOA",
+    "pZ7Xnq5fd3s"
+   ],
+   "year": 0
+  },
   "3421422": {
    "artists": [
     {
@@ -336969,6 +337053,55 @@
    ],
    "year": 1975
   },
+  "6948044": {
+   "artists": [
+    {
+     "id": "2383696",
+     "name": "Ray Schmitt"
+    },
+    {
+     "id": "2383695",
+     "name": "Free State String Band"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/He54Kjxbaw4FEnfDFaEgzYcIVmjBif527zD2oX_gAso/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5NDgw/NDQtMTQzMDE2MjY1/MC05NDE3LmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "id": "6948044",
+   "labels": [
+    {
+     "catno": "none",
+     "id": "262394",
+     "name": "Real Earth"
+    }
+   ],
+   "notes": "Produced for the United States Department of Agriculture - Forest Service. \r\n\"Prepared in honor of our Bicentennial.\" \r\nFeaturing Ray Schmitt and the Free State String Band",
+   "released": "1976",
+   "styles": [
+    "Bluegrass",
+    "Country"
+   ],
+   "thumb": "https://i.discogs.com/mw9HOAj_casxi7YvfyaYpB0yRue9m9B30MojzJM0edA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5NDgw/NDQtMTQzMDE2MjY1/MC05NDE3LmpwZWc.jpeg",
+   "title": "A Forest Is ...",
+   "uri": "https://www.discogs.com/release/6948044-Ray-Schmitt-Free-State-String-Band-A-Forest-Is-",
+   "videos": [
+    "u1jwji0WTF8",
+    "yBkd-LGVkkA",
+    "FCy9D68VOCc"
+   ],
+   "year": 1976
+  },
   "6952117": {
    "artists": [
     {
@@ -375374,6 +375507,11 @@
    "candidates": [],
    "date": "2026-11-18",
    "release_id": "23000231"
+  },
+  "T6MduygCvV0": {
+   "candidates": [],
+   "date": "2026-12-15",
+   "release_id": "7190767"
   },
   "T73ee7NdajM": {
    "candidates": [],
