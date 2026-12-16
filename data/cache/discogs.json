@@ -3920,6 +3920,10 @@
    "name": "The Waynes (2)",
    "profile": ""
   },
+  "5336156": {
+   "name": "Rosa Page Welch",
+   "profile": "Born into a family of Mississippi sharecroppers in 1900, Rosa Page Welch grew up immersed in the Christian faith. Her love of music was inspired by her father, who was a talented violinist and tenor in Claiborne County. She attended college at the Southern Christian Institute (SCI), a boarding school administrated by the Disciples of Christ, of which she remained a member for her entire life. Welch pursued her musical talents while studying at SCI and established an unwavering belief of non-violence, hope, and God’s love."
+  },
   "5364661": {
    "name": "Hopewell Concert Choir",
    "profile": ""
@@ -51893,6 +51897,22 @@
    ],
    "release_id": "3421239"
   },
+  "2215599545": {
+   "date_added": "2026-12-15T19:03:57-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "7\"",
+      "45 RPM",
+      "Single"
+     ],
+     "name": "Vinyl",
+     "qty": "1"
+    }
+   ],
+   "release_id": "15933454"
+  },
   "222869037": {
    "date_added": "2017-04-03T21:54:59-07:00",
    "folder_id": null,
@@ -95697,6 +95717,10 @@
   "2533063": {
    "name": "Sworn In Records",
    "profile": ""
+  },
+  "255183": {
+   "name": "MRC (2)",
+   "profile": "1960s-1980s label from Waynesboro, Virginia, owned by 2084488. \r\nContinuation of 205762.\r\nFor copyrights, please use 236237, when credited that way.\r\nYou can enter 260586 as record company, when credited with the Virginia address on release."
   },
   "256374": {
    "name": "Tartar",
@@ -160313,6 +160337,48 @@
     "hQUvY6F4q34"
    ],
    "year": 1977
+  },
+  "15933454": {
+   "artists": [
+    {
+     "id": "4410440",
+     "name": "Paul Ede & His Group"
+    }
+   ],
+   "country": "Nigeria",
+   "cover": "https://i.discogs.com/VcPGYidDCk5Ftl889GWtpdZgAuCquqJvHo3C7Le0QQM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTMz/NDU0LTE2MDA0NTkz/MDMtOTk5My5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "7\"",
+      "45 RPM",
+      "Single"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "id": "15933454",
+   "labels": [
+    {
+     "catno": "382543 PF",
+     "id": "184335",
+     "name": "Philips-West African-Records"
+    }
+   ],
+   "notes": "Labels:\nSide A: (Benin Highlife)\nSide B: (Benin Mambo)  \n\nSleeve:\nCompany Sleeve: \"Philips West African Records Present\"",
+   "released": "",
+   "styles": [
+    "African",
+    "Highlife"
+   ],
+   "thumb": "https://i.discogs.com/S3DTAvm9SGyqVjJkzR9JadYTfdrrpeS7vtSDHiPkvGc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTMz/NDU0LTE2MDA0NTkz/MDMtOTk5My5qcGVn.jpeg",
+   "title": "Ai Mieno Oh",
+   "uri": "https://www.discogs.com/release/15933454-Paul-Ede-His-Group-Ai-Mieno-Oh",
+   "videos": [],
+   "year": 0
   },
   "15934189": {
    "artists": [
@@ -365556,6 +365622,48 @@
    ],
    "year": 2016
   },
+  "9250315": {
+   "artists": [
+    {
+     "id": "5336156",
+     "name": "Rosa Page Welch"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/vQgaJSkPcb6Vl5f2cI8geafEGhghmcR7lAvnCPJa3FY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyNTAz/MTUtMTQ3NzM2NTA2/OC0xMjIwLmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Funk / Soul"
+   ],
+   "id": "9250315",
+   "labels": [
+    {
+     "catno": "MRC LP 11-28",
+     "id": "255183",
+     "name": "MRC"
+    }
+   ],
+   "notes": "",
+   "released": "",
+   "styles": [
+    "Gospel"
+   ],
+   "thumb": "https://i.discogs.com/gH6AyhHb4I9QdZQEPeakTtOLmXmu30iyIdxqtXnBj1w/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyNTAz/MTUtMTQ3NzM2NTA2/OC0xMjIwLmpwZWc.jpeg",
+   "title": "Sings Of God's World And \"His Wondrous Love\"",
+   "uri": "https://www.discogs.com/release/9250315-Rosa-Page-Welch-Sings-Of-Gods-World-And-His-Wondrous-Love",
+   "videos": [
+    "bqb7kT41b7M"
+   ],
+   "year": 0
+  },
   "9256567": {
    "artists": [
     {
@@ -375399,6 +375507,11 @@
    "date": "2026-11-18",
    "release_id": null
   },
+  "SGVoT5byTA4": {
+   "candidates": [],
+   "date": "2026-12-16",
+   "release_id": null
+  },
   "SR9r_7O92Co": {
    "candidates": [
     {
@@ -376846,6 +376959,11 @@
    "candidates": [],
    "date": "2026-11-18",
    "release_id": "6414001"
+  },
+  "bqb7kT41b7M": {
+   "candidates": [],
+   "date": "2026-12-16",
+   "release_id": "9250315"
   },
   "c8C5kLxg5LA": {
    "candidates": [
