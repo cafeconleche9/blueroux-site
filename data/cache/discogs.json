@@ -51913,6 +51913,21 @@
    ],
    "release_id": "15933454"
   },
+  "2215613426": {
+   "date_added": "2026-12-15T20:25:24-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album"
+     ],
+     "name": "Vinyl",
+     "qty": "1"
+    }
+   ],
+   "release_id": "12481805"
+  },
   "222869037": {
    "date_added": "2017-04-03T21:54:59-07:00",
    "folder_id": null,
@@ -96538,6 +96553,10 @@
    "name": "Not On Label (Brother Spud Self-released)",
    "profile": ""
   },
+  "3844139": {
+   "name": "Wildcat Records (19)",
+   "profile": ""
+  },
   "3853627": {
    "name": "Community Youth Connection",
    "profile": ""
@@ -125593,6 +125612,46 @@
    "uri": "https://www.discogs.com/release/12479146-Odessa-Balalaikas-Tales-Of-A-Vanished-Land",
    "videos": [],
    "year": 1978
+  },
+  "12481805": {
+   "artists": [
+    {
+     "id": "1024532",
+     "name": "Peter Gennaro"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/IpYuIkO8CsQ-OZlg1VMyzmrErdWoxIJZANbHKjB44dU/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDgx/ODA1LTE1MzYxNTU2/ODgtNjYyMi5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Stage & Screen"
+   ],
+   "id": "12481805",
+   "labels": [
+    {
+     "catno": "KLP 9065",
+     "id": "92875",
+     "name": "Kimbo Educational Records"
+    }
+   ],
+   "notes": "Instructional album with booklet by noted choreographer, Peter Gennaro.",
+   "released": "1972",
+   "styles": [
+    "Education"
+   ],
+   "thumb": "https://i.discogs.com/C5fv0jzsG9aZbfbRuSsKm7JMYquAo9hoJOW70bzp9y4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDgx/ODA1LTE1MzYxNTU2/ODgtNjYyMi5qcGVn.jpeg",
+   "title": "A Dance Class with Peter Gennaro",
+   "uri": "https://www.discogs.com/release/12481805-Peter-Gennaro-A-Dance-Class-with-Peter-Gennaro",
+   "videos": [],
+   "year": 1972
   },
   "12482282": {
    "artists": [
@@ -286981,6 +287040,50 @@
    ],
    "year": 2011
   },
+  "39446036": {
+   "artists": [
+    {
+     "id": "194",
+     "name": "Various"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/MjyMDT2Xmaod_0OddI3rbUVCZwKodun5Cdu5V2JzPDk/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDQ2/MDM2LTE3OTczOTg3/NTAtNzA2MC5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "7\"",
+      "33 ⅓ RPM"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Non-Music"
+   ],
+   "id": "39446036",
+   "labels": [
+    {
+     "catno": "LV62",
+     "id": "3844139",
+     "name": "Wildcat Records"
+    }
+   ],
+   "notes": "",
+   "released": "1962",
+   "styles": [
+    "Field Recording",
+    "Speech",
+    "Spoken Word"
+   ],
+   "thumb": "https://i.discogs.com/-7xgur8wd_wrrgrmPYEjNC4mh9Iwg1H9qV5giS8jXuQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDQ2/MDM2LTE3OTczOTg3/NTAtNzA2MC5qcGVn.jpeg",
+   "title": "Las Vegas High School 1961-1962 Memories In Sound",
+   "uri": "https://www.discogs.com/release/39446036-Various-Las-Vegas-High-School-1961-1962-Memories-In-Sound",
+   "videos": [
+    "uXQFdrya5Jo"
+   ],
+   "year": 1962
+  },
   "394710": {
    "artists": [
     {
@@ -379543,6 +379646,11 @@
    "candidates": [],
    "date": "2026-11-18",
    "release_id": "25638736"
+  },
+  "uXQFdrya5Jo": {
+   "candidates": [],
+   "date": "2026-12-16",
+   "release_id": "39446036"
   },
   "uYht5hN4BfU": {
    "candidates": [],
