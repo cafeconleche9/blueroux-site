@@ -2584,6 +2584,10 @@
    "name": "The Rovin' Gamblers",
    "profile": ""
   },
+  "2551490": {
+   "name": "Los Cadetes De Linares",
+   "profile": "Los Cadetes De Linares were a norteño group led by Homero Guerrero and Lupe Tijerina. \r\n\r\nWhen the group was first founded in the early 60's, it mainly played at weddings and parties. The group was actually named by the locals of Linares, knowing that Homero had a passion for the military (Cadetes in English translates to Cadet, which is a trainee in the military). After a few years, the original accordionist left the group due to personal problems. Next stepped in Samuel, who with Homero, recorded an album with the famous Texas label, Del Valle. under the name \"Los Cadetes de Homero y Samuel. That album is rare in any case. Samuel then left the group a few years later. Then finally, in 1974, Lupe Tijerina joined Los Cadetes de Linares. WIth the help of Emilio Garza and his newborn record label Ramex, he helped them kickstart one of the most prolific careers for norteña music.\r\n\r\nIn 1982, Homero Guerrero tragically past away in a car accident. The following year, Rosendo Cantu stepped in to replace Homero. Rosendu already had experience with the norteña music and had released music years before hand.\r\n\r\nThey are famous all across Mexico and the Southern United States for their Corridos and Rancheras. Some of these famous songs include \"Los Dos Amigos\", \"Vuelve Prenda Querida\", \"El Asesino\" and \"El Palomito\""
+  },
   "2552161": {
    "name": "Junkface",
    "profile": ""
@@ -51928,6 +51932,21 @@
    ],
    "release_id": "12481805"
   },
+  "2215934290": {
+   "date_added": "2026-12-16T20:25:28-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album"
+     ],
+     "name": "Vinyl",
+     "qty": "1"
+    }
+   ],
+   "release_id": "3252573"
+  },
   "222869037": {
    "date_added": "2017-04-03T21:54:59-07:00",
    "folder_id": null,
@@ -94704,6 +94723,10 @@
   "1577076": {
    "name": "Pyramid Records (61)",
    "profile": "Label from Idaho, USA. \r\nActive in 1990's."
+  },
+  "158153": {
+   "name": "Ramex",
+   "profile": "1970s-1990s Latin label from Houston, Texas.\r\nFor the record company, distributor in the USA, please use 330305\r\nAlso issued Mexican releases."
   },
   "158164": {
    "name": "Randy Anderson Music",
@@ -175074,6 +175097,58 @@
    "videos": [],
    "year": 2015
   },
+  "17981569": {
+   "artists": [
+    {
+     "id": "2551490",
+     "name": "Los Cadetes De Linares"
+    }
+   ],
+   "country": "Mexico",
+   "cover": "https://i.discogs.com/W95Wmq3R30xpMNHf5aH_cOwIZqDE7SL9Ai68iisr1_g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTgx/NTY5LTE3OTI3OTA3/MTAtNjkyMS5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album",
+      "Reissue"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Latin"
+   ],
+   "id": "17981569",
+   "labels": [
+    {
+     "catno": "LP-1036",
+     "id": "158153",
+     "name": "Ramex"
+    },
+    {
+     "catno": "RA-1036",
+     "id": "158153",
+     "name": "Ramex"
+    }
+   ],
+   "notes": "1984 reissue, but record pressed in 1982",
+   "released": "1984",
+   "styles": [
+    "Norteño",
+    "Ranchera",
+    "Bolero",
+    "Corrido",
+    "Polka"
+   ],
+   "thumb": "https://i.discogs.com/1rQKDF3VQXcu9Wti7LNn4JiK6rPcaJgqiLlJWq6MZPk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTgx/NTY5LTE3OTI3OTA3/MTAtNjkyMS5qcGVn.jpeg",
+   "title": "Inspiracion Nortena",
+   "uri": "https://www.discogs.com/release/17981569-Los-Cadetes-De-Linares-Inspiracion-Nortena",
+   "videos": [
+    "j2V5UkjIAh4"
+   ],
+   "year": 1984
+  },
   "17983249": {
    "artists": [
     {
@@ -251722,6 +251797,56 @@
     "TGYwi14fsUg"
    ],
    "year": 2011
+  },
+  "3252573": {
+   "artists": [
+    {
+     "id": "391684",
+     "name": "Rev. James Cleveland"
+    },
+    {
+     "id": "2252975",
+     "name": "Cora Martin"
+    },
+    {
+     "id": "2036839",
+     "name": "The Gospel Girls"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/jkwTc4ui7xPmB4qu4eajkz4lVdTpAQfehNWp0U6kHNM/rs:fit/g:sm/q:90/h:533/w:527/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNTI1/NzMtMTMyMjQzNjIx/MS5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Funk / Soul"
+   ],
+   "id": "3252573",
+   "labels": [
+    {
+     "catno": "MG-14294",
+     "id": "33726",
+     "name": "Savoy Records"
+    }
+   ],
+   "notes": "",
+   "released": "1972",
+   "styles": [
+    "Gospel"
+   ],
+   "thumb": "https://i.discogs.com/2F2Oh6WXmnX8vzImLsjXxQQShFWD6w_wEf_q-ePyQbU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNTI1/NzMtMTMyMjQzNjIx/MS5qcGVn.jpeg",
+   "title": "Look And Live",
+   "uri": "https://www.discogs.com/release/3252573-James-Cleveland-Presents-Cora-Martin-With-The-Gospel-Girls-Look-And-Live",
+   "videos": [
+    "Oo-64uObfNo"
+   ],
+   "year": 1972
   },
   "325287": {
    "artists": [
@@ -377964,6 +378089,11 @@
    "candidates": [],
    "date": "2026-11-18",
    "release_id": "13954070"
+  },
+  "j2V5UkjIAh4": {
+   "candidates": [],
+   "date": "2026-12-17",
+   "release_id": "17981569"
   },
   "j8re_9cAzbk": {
    "candidates": [],
