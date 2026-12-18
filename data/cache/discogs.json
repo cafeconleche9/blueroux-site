@@ -144,6 +144,10 @@
    "name": "Toronzo And The Cannonball Express",
    "profile": ""
   },
+  "10844332": {
+   "name": "The Williamsons",
+   "profile": "1970s religious group from Cayuga, Indiana."
+  },
   "1086806": {
    "name": "The Rolling Blackouts",
    "profile": ""
@@ -95804,6 +95808,10 @@
    "name": "V. 8. Productions",
    "profile": "USA"
   },
+  "2643784": {
+   "name": "Lighthouse (20)",
+   "profile": "1970s US religious label, for 10844332."
+  },
   "2654215": {
    "name": "KRKN 102 FM Rocks Anchorage",
    "profile": "FM radio station in Anchorage, Alaska."
@@ -106808,6 +106816,41 @@
    ],
    "year": 1998
   },
+  "10805465": {
+   "artists": [
+    {
+     "id": "417126",
+     "name": "McIntosh & Charles"
+    }
+   ],
+   "country": null,
+   "cover": "https://i.discogs.com/QANlpt7x3eo7M4Ju_GhDVwOc_VsOVQShvkIzOiNrNBk/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODA1/NDY1LTE3ODUyMDg3/MzUtMzk5Ni5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Funk / Soul"
+   ],
+   "id": "10805465",
+   "labels": [
+    {
+     "catno": "XCD007",
+     "id": "198710",
+     "name": "Extreme Music Library"
+    }
+   ],
+   "notes": "",
+   "released": "",
+   "styles": [],
+   "thumb": "https://i.discogs.com/xXw51s9Ek8VC2XhgOPFaV844lAtOe49kXsgxc0KFlUM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODA1/NDY1LTE3ODUyMDg3/MzUtMzk5Ni5qcGVn.jpeg",
+   "title": "Funky Soul Jamz",
+   "uri": "https://www.discogs.com/release/10805465-McIntosh-Charles-Funky-Soul-Jamz",
+   "videos": [],
+   "year": 0
+  },
   "10805848": {
    "artists": [
     {
@@ -108911,6 +108954,51 @@
     "qhtQ6M-iICQ"
    ],
    "year": 0
+  },
+  "10990408": {
+   "artists": [
+    {
+     "id": "6062035",
+     "name": "Robert London"
+    }
+   ],
+   "country": "Canada",
+   "cover": "https://i.discogs.com/oeGm5szGPpiB5Xs87qI-4N6wU3Iqgp0GftJa4RgX6e8/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTkw/NDA4LTE1MDc3ODA2/ODAtNTc3NS5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Jazz"
+   ],
+   "id": "10990408",
+   "labels": [
+    {
+     "catno": "VR 8302",
+     "id": "385619",
+     "name": "Village Records"
+    },
+    {
+     "catno": "CSPS 2249",
+     "id": "385619",
+     "name": "Village Records"
+    }
+   ],
+   "notes": "",
+   "released": "1983",
+   "styles": [],
+   "thumb": "https://i.discogs.com/JwdhcS7n-n73F7Fpsrmg6BUKUZUGicHOg2wBltxRerw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTkw/NDA4LTE1MDc3ODA2/ODAtNTc3NS5qcGVn.jpeg",
+   "title": "Heavy Traffic",
+   "uri": "https://www.discogs.com/release/10990408-Robert-London-2-Heavy-Traffic",
+   "videos": [
+    "fJFNyS8h1WA"
+   ],
+   "year": 1983
   },
   "1099401": {
    "artists": [
@@ -173426,6 +173514,67 @@
    ],
    "year": 1972
   },
+  "1769108": {
+   "artists": [
+    {
+     "id": "252161",
+     "name": "Mastodon"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/c8JV4hXxqd1nUNyEM_KRrrPs3rwIUcNFVi5vFk1_iBU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Njkx/MDgtMTY0ODEzNDYx/Mi04Njc0LmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "12\"",
+      "45 RPM",
+      "Album"
+     ],
+     "name": "Vinyl"
+    },
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD"
+    },
+    {
+     "descriptions": [
+      "Limited Edition"
+     ],
+     "name": "All Media"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "1769108",
+   "labels": [
+    {
+     "catno": "517931-1",
+     "id": "157",
+     "name": "Reprise Records"
+    }
+   ],
+   "notes": "2xLP version of Mastodon's Crack The Skye. Mastered at 45 RPM over two discs at Bernie Grundman Studios. Pressing limited to 2,500 copies worldwide. Includes bonus CD of the complete album.\nSome copies include a guitar tab of the “Divinations” intro on heavy card stock with album art on the reverse side. \nCD mastered by Bob Ludwig at Gateway Mastering.",
+   "released": "2009-05-05",
+   "styles": [
+    "Stoner Rock",
+    "Prog Rock",
+    "Heavy Metal"
+   ],
+   "thumb": "https://i.discogs.com/GX24ziC8X8kvQH3eh7vPvj0VTVKXCzsCg5_gv2Bbecs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Njkx/MDgtMTY0ODEzNDYx/Mi04Njc0LmpwZWc.jpeg",
+   "title": "Crack The Skye",
+   "uri": "https://www.discogs.com/release/1769108-Mastodon-Crack-The-Skye",
+   "videos": [
+    "G7pVsvN5M1U",
+    "s6WGNd8QR-U",
+    "uxelXPg961M",
+    "Qpu5QMa9xCQ",
+    "RTSbcPeV5yA"
+   ],
+   "year": 2009
+  },
   "1769979": {
    "artists": [
     {
@@ -174356,6 +174505,50 @@
     "lVkSHnSmLyM"
    ],
    "year": 1998
+  },
+  "17871823": {
+   "artists": [
+    {
+     "id": "37104",
+     "name": "Rare Pleasure"
+    }
+   ],
+   "country": "UK",
+   "cover": "https://i.discogs.com/pIDb0ePuTRTt3PN8oXwjYQd_s6I2YTyz5R1byg_eVso/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODcx/ODIzLTE2MjMxMDQy/ODItODUwNC5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "12\"",
+      "45 RPM"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Funk / Soul"
+   ],
+   "id": "17871823",
+   "labels": [
+    {
+     "catno": "ABEE6501",
+     "id": "1453083",
+     "name": "A's & Bee's"
+    }
+   ],
+   "notes": "NSW = North Street West.\n\n180 gram vinyl.",
+   "released": "2021-03-00",
+   "styles": [
+    "Disco"
+   ],
+   "thumb": "https://i.discogs.com/XEdPNrtNxSQtIYVUZXrsN2iOmngB876OxL1xoCNUnUc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODcx/ODIzLTE2MjMxMDQy/ODItODUwNC5qcGVn.jpeg",
+   "title": "Superfine Feeling",
+   "uri": "https://www.discogs.com/release/17871823-Rare-Pleasure-Superfine-Feeling",
+   "videos": [
+    "IpoQyyna2uw",
+    "fClSJU9UffE",
+    "XeYJUcM5E4M"
+   ],
+   "year": 2021
   },
   "17875939": {
    "artists": [
@@ -177038,6 +177231,98 @@
     "WayNui5oG44"
    ],
    "year": 2009
+  },
+  "18416815": {
+   "artists": [
+    {
+     "id": "46481",
+     "name": "John Lennon"
+    },
+    {
+     "id": "256190",
+     "name": "The Plastic Ono Band"
+    }
+   ],
+   "country": "Worldwide",
+   "cover": "https://i.discogs.com/4Pjkr5ZWB60yKiVqJ0iuv9Jh7IxJLzhdaiDS0nFTsOQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDE2/ODE1LTE2MTkyOTM5/MDktOTQzMS5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Limited Edition"
+     ],
+     "name": "Box Set"
+    },
+    {
+     "descriptions": [
+      "Album",
+      "Reissue",
+      "Stereo"
+     ],
+     "name": "CD"
+    },
+    {
+     "descriptions": [
+      "Stereo",
+      "Mono"
+     ],
+     "name": "CD"
+    },
+    {
+     "descriptions": [
+      "Blu-ray Audio",
+      "Album",
+      "Stereo",
+      "Mono",
+      "Multichannel"
+     ],
+     "name": "Blu-ray"
+    },
+    {
+     "descriptions": [
+      "Blu-ray Audio",
+      "Stereo"
+     ],
+     "name": "Blu-ray"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "18416815",
+   "labels": [
+    {
+     "catno": "0602507354299",
+     "id": "38404",
+     "name": "Universal Music Group"
+    },
+    {
+     "catno": "0602507354299",
+     "id": "25693",
+     "name": "Apple Records"
+    }
+   ],
+   "notes": "Hype Sticker text:\nJOHN LENNON/PLASTIC ONO BAND\nTHE ULTIMATE MIXES\n2- BLU-RAYS / 6 CDS / 132 PAGE BOOK\nCOMPLETELY REMIXED FROM THE\nORIGINAL MULTITRACKS. IN HIGH\nDEFINITION 24-96 / STEREO / 5.1 SURROUND\n0602507354299\n\nBlu-Ray Disc 1 info: Total running time: Audio: 205mins. 10801 59.94. Aspect Ratio 16:9.\nAll Regions Audio - 192-24 PCM Stereo. 48-24 PCM Stereo. 192-24DTS HD-MA 5.1\n48-24 Dolby Atmos. Exempt from classification.\nBlu-Ray Disc 2 info: Total running time: Audio: 314mins. 10801 59.94. Aspect Ratio 16:9.\nAll Regions Audio - 192-24 PCM Stereo. 48-24 PCM Stereo. Exempt from classification.\n\n℗ & © 2021 The copyright in this compilation is owned by Calderstone Productions Limited / Yoko Ono Lennon\nMade in the Czech Republic (on Slipcase)\nMfd. In E.U. (on Discs)\n\nBD2-65 to BD2-69 on the second Blu-Ray disc are the live sessions tracks that make up the album '90491'.",
+   "released": "2021-04-23",
+   "styles": [
+    "Art Rock",
+    "Pop Rock"
+   ],
+   "thumb": "https://i.discogs.com/v_6ZY5Q05X_7PnGBpLt2MMrKZma0TdHPZqL7QEKsPZY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDE2/ODE1LTE2MTkyOTM5/MDktOTQzMS5qcGVn.jpeg",
+   "title": "John Lennon / Plastic Ono Band",
+   "uri": "https://www.discogs.com/release/18416815-John-Lennon-Plastic-Ono-Band-John-Lennon-Plastic-Ono-Band",
+   "videos": [
+    "DzQy-EsNfuM",
+    "3D0nMzHjMR8",
+    "5MqKXjclNHw",
+    "aCNkPpq1giU",
+    "G_wUSHSeS-c",
+    "4YPSp2VSpns",
+    "DeiJUW35drY",
+    "jbRKL-xwEmw",
+    "NgnRDBp3JPA",
+    "aiJmThIwnKM"
+   ],
+   "year": 2021
   },
   "1842218": {
    "artists": [
@@ -187498,6 +187783,62 @@
    ],
    "year": 1998
   },
+  "1992734": {
+   "artists": [
+    {
+     "id": "525609",
+     "name": "Peeping Tom"
+    }
+   ],
+   "country": "Europe",
+   "cover": "https://i.discogs.com/TPKemFQho6c59uFirxtN0h3Y3E0CaUQgYZNRPsyv58o/rs:fit/g:sm/q:90/h:534/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTI3/MzQtMTU4NzMwMTc0/Ny0xOTM1LmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Electronic",
+    "Hip Hop",
+    "Rock"
+   ],
+   "id": "1992734",
+   "labels": [
+    {
+     "catno": "IPC 77",
+     "id": "48048",
+     "name": "Ipecac Recordings"
+    },
+    {
+     "catno": "IPC 77U",
+     "id": "48048",
+     "name": "Ipecac Recordings"
+    }
+   ],
+   "notes": "Packaged in a unique sliding Digipak, when pulling on the tab the disc holder slides out of the opposite side. Also has a round brown hype sticker with white/yellow fonts. \"IPC 77U\" is found on the back cover. \"IPC 77\" is found on the spines and on the CD-label.\n\n[Inner sleeve, all caps:]\nAll music written by Mike Patton and published by Mal Di Gola (ASCAP)\nexcept «Getaway» written by Mike Patton and Keith Thornton, published by Mal Di Gola (ASCAP) and Reverend Tom Music/Kohaw Music, Inc./Notting Hill Music Ltd. c/o The Bic ycle[sic] Music Company,\n«We're Not Alone» written by Patton, Tomino, Brooks and Holmes, published by Mal Di Gola (ASCAP) and Sick Im Kid Music (BMI).\n«Mojo» and «Sucker» written by Patton and Dan The Automator, published by Mal Di Gola (ASCAP) and Sharkman Songs (ASCAP).\n\nRecorded by Mike Patton at Vulcan, SF and S. Husky Hoskulds at Sound Factory, LA\nMixed by S. Husky Hoskulds at The Mute Matrix, LA\nMastered by Gavin Lurssen at The Mastering Lab, Hollywood\n\nNorah Jones appears courtesy of Blue Note ●\nAmon Tobin and Kid Koala appear courtesy of Ninja Tone ●\nDub Trio appears courtesy of ROIR\nMassive Attack appears courtesy of Virgin ●\nKool Keith appears courtesy of his own damned self ●\nDose, Odd and Jel appear courtesy of Anticon\nBebel Gilberto appears courtesy of Ziriguiboom/Crammed Discs ●\nDale Crover appears courtesy of Ipecac Recordings\n\nThis record is dedicated to Dolemite ... R.I.P, dawg.\n\n[CD-label, all caps:]\n℗&© 2006 Ipecac Recordings\nManufactured & distributed by Caroline Distribution\n\n[Back cover, all caps:]\n℗& © 2006 Ipecac Recordings ● P.O. Box 1778 ● Orinda ● CA 94563 ● USA ● www.ipecac.com ● info@ipecac.com\nMarketed & distributed in Europe by Southern Records ● www.southern.net ● info@southern.net",
+   "released": "2006",
+   "styles": [
+    "Trip Hop",
+    "Alternative Rock",
+    "Experimental"
+   ],
+   "thumb": "https://i.discogs.com/XWeGwkbLMf4zsRhemAByERR6FT7Y9ZC-1zst3VZz1Pk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5OTI3/MzQtMTU4NzMwMTc0/Ny0xOTM1LmpwZWc.jpeg",
+   "title": "Peeping Tom",
+   "uri": "https://www.discogs.com/release/1992734-Peeping-Tom-3-Peeping-Tom",
+   "videos": [
+    "kRwXBoDghXc",
+    "iiVwuTxvZHQ",
+    "_BsZa9IHmcQ",
+    "GGzVpuWBzXw",
+    "p0afn-HM9cY",
+    "1pvSHjz24xA",
+    "WB17RP2vmLY"
+   ],
+   "year": 2006
+  },
   "1992947": {
    "artists": [
     {
@@ -188269,6 +188610,52 @@
    "uri": "https://www.discogs.com/release/20068876-James-Brown-And-His-Famous-Flames-Tour-The-USA",
    "videos": [],
    "year": 1963
+  },
+  "20075113": {
+   "artists": [
+    {
+     "id": "160077",
+     "name": "Within Temptation"
+    }
+   ],
+   "country": "Russia",
+   "cover": "https://i.discogs.com/QC2kKfgJ4Tzy3aNChiPQwBF716W9pNCxReSQogokdjI/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDc1/MTEzLTE2MzA1MDI4/NTgtODYxNi5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album",
+      "Unofficial Release"
+     ],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "20075113",
+   "labels": [
+    {
+     "catno": "82876871082",
+     "id": "513651",
+     "name": "GUN Records"
+    }
+   ],
+   "notes": "28-page booklet.",
+   "released": "2007",
+   "styles": [
+    "Symphonic Metal"
+   ],
+   "thumb": "https://i.discogs.com/IecjeKq0d_A1YPNaz4wI_Es9US3M6fkwf3muR6dVp58/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDc1/MTEzLTE2MzA1MDI4/NTgtODYxNi5qcGVn.jpeg",
+   "title": "The Heart Of Everything",
+   "uri": "https://www.discogs.com/release/20075113-Within-Temptation-The-Heart-Of-Everything",
+   "videos": [
+    "L6ViM8tKG1Q",
+    "RYeXu7JfYHU",
+    "cruG9a_YgYM",
+    "gEgXDhiayz4",
+    "JizBVv-J5_0"
+   ],
+   "year": 2007
   },
   "20081362": {
    "artists": [
@@ -220214,6 +220601,57 @@
    ],
    "year": 2023
   },
+  "26214230": {
+   "artists": [
+    {
+     "id": "160077",
+     "name": "Within Temptation"
+    }
+   ],
+   "country": "Brazil",
+   "cover": "https://i.discogs.com/igzMEzmpJOi8wCmLZqjWzPZLftfvdazFiUCpQv4OLsM/rs:fit/g:sm/q:90/h:600/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MjE0/MjMwLTE2ODIyMTk0/MzUtMjI0Ny5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album",
+      "Enhanced"
+     ],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "26214230",
+   "labels": [
+    {
+     "catno": "82876871082",
+     "id": "53569",
+     "name": "Sony BMG Music Entertainment"
+    },
+    {
+     "catno": "82876871082",
+     "id": "73615",
+     "name": "GUN"
+    }
+   ],
+   "notes": "Insert the CD into a computer with an internet connection, and you can create a personal link for exclusive online content.\r\n\r\n℗&©: 2007 Within Temptation under exclusive license to Gun Records GmbH. Produzido e distribuido no Polo Industrial de Manaus por Sonopress Rimo da Amazônia Insdustria e Comércio Fonográfica LTDA., Rua Içá, 100-A, Manaus, AM, CNPJ 84.494.129/0001-93, Tel.: (92) 2101-3399, sob licença da SONY BMG Music Entertainment (Brasil) LTDA. Todos os direitos reservados.",
+   "released": "2007",
+   "styles": [
+    "Symphonic Metal"
+   ],
+   "thumb": "https://i.discogs.com/Wf-4AsfsybN21BXANUUiTwfwFz7Am-b0HWK4v-dG9Ac/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MjE0/MjMwLTE2ODIyMTk0/MzUtMjI0Ny5qcGVn.jpeg",
+   "title": "The Heart Of Everything",
+   "uri": "https://www.discogs.com/release/26214230-Within-Temptation-The-Heart-Of-Everything",
+   "videos": [
+    "L6ViM8tKG1Q",
+    "RYeXu7JfYHU",
+    "cruG9a_YgYM",
+    "gEgXDhiayz4",
+    "JizBVv-J5_0"
+   ],
+   "year": 2007
+  },
   "26236856": {
    "artists": [
     {
@@ -236667,6 +237105,45 @@
    ],
    "year": 0
   },
+  "29293606": {
+   "artists": [
+    {
+     "id": "13867432",
+     "name": "Stygian Storm"
+    }
+   ],
+   "country": "Spain",
+   "cover": "https://i.discogs.com/rMGwsqQ2JKxmxdUS3mxH0OxEvxuWXv1f9HenrivNJ8Y/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Mjkz/NjA2LTE3MDM0MTMw/NzQtMTQ1OC5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Limited Edition"
+     ],
+     "name": "Cassette"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "29293606",
+   "labels": [
+    {
+     "catno": "ESCR 046",
+     "id": "1172926",
+     "name": "Escafismo Records"
+    }
+   ],
+   "notes": "Regular Edition",
+   "released": "2023-10-27",
+   "styles": [
+    "Black Metal"
+   ],
+   "thumb": "https://i.discogs.com/3dPPNos58ogaSGCX2n_9-pX15tKk9syzG2eKcRYhdM0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Mjkz/NjA2LTE3MDM0MTMw/NzQtMTQ1OC5qcGVn.jpeg",
+   "title": "Demo",
+   "uri": "https://www.discogs.com/release/29293606-Stygian-Storm-Demo",
+   "videos": [],
+   "year": 2023
+  },
   "2929861": {
    "artists": [
     {
@@ -245654,6 +246131,52 @@
    "uri": "https://www.discogs.com/release/31077641-Jay-Wayne-Red",
    "videos": [],
    "year": 2003
+  },
+  "3108424": {
+   "artists": [
+    {
+     "id": "1028959",
+     "name": "Cleveland Wrecking Co."
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/mFt8HhfJ8owQoE5gC2uNDC0JbUjL4o-k8JSfWi9_B54/rs:fit/g:sm/q:90/h:600/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMDg0/MjQtMTMyMDE1ODYx/MS5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "7\"",
+      "45 RPM",
+      "Stereo"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Funk / Soul"
+   ],
+   "id": "3108424",
+   "labels": [
+    {
+     "catno": "GG-1001",
+     "id": "193669",
+     "name": "Glen Glenn Sound Records"
+    }
+   ],
+   "notes": "Distributed by: International Record Distributing Assoc. -911-17th Ave. South, Nashville. Tn. 37212 USA",
+   "released": "1975",
+   "styles": [
+    "Funk"
+   ],
+   "thumb": "https://i.discogs.com/6b8GfR1NqhBlCxfbZMyb1O3AhWffv4Nwp35jgCIYQ3A/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMDg0/MjQtMTMyMDE1ODYx/MS5qcGVn.jpeg",
+   "title": "Superfine From Behind Lady",
+   "uri": "https://www.discogs.com/release/3108424-Cleveland-Wrecking-Co-Superfine-From-Behind-Lady",
+   "videos": [
+    "qchIMZ_HmfY",
+    "ocMeECAhKiw",
+    "1IfaYuENLX4",
+    "AI3KtA66Ll0"
+   ],
+   "year": 1975
   },
   "31085966": {
    "artists": [
@@ -287120,6 +287643,47 @@
    ],
    "year": 1998
   },
+  "39435161": {
+   "artists": [
+    {
+     "id": "10844332",
+     "name": "The Williamsons"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/BN-HFj6A2RBg2T_nTcWXCmnodEHDGjys9C8QTgiR7uk/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDM1/MTYxLTE3OTczODc5/NTUtNDg3Ny5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "id": "39435161",
+   "labels": [
+    {
+     "catno": "none",
+     "id": "2643784",
+     "name": "Lighthouse"
+    }
+   ],
+   "notes": "",
+   "released": "",
+   "styles": [
+    "Gospel",
+    "Country"
+   ],
+   "thumb": "https://i.discogs.com/I2qjO28woTW3AFVRLSod4EL2iom23HDHo-2oYUzv0Ps/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDM1/MTYxLTE3OTczODc5/NTUtNDg3Ny5qcGVn.jpeg",
+   "title": "The Tears In Jesus' Eyes",
+   "uri": "https://www.discogs.com/release/39435161-The-Williamsons-The-Tears-In-Jesus-Eyes",
+   "videos": [],
+   "year": 0
+  },
   "3943929": {
    "artists": [
     {
@@ -322987,6 +323551,59 @@
    ],
    "year": 1993
   },
+  "5934157": {
+   "artists": [
+    {
+     "id": "194",
+     "name": "Various"
+    }
+   ],
+   "country": "UK",
+   "cover": "https://i.discogs.com/8wRC0qvn8biZ_J1pfM0kkxPpA1dWFhDhVq1iQdVmXEk/rs:fit/g:sm/q:90/h:595/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MzQx/NTctMTQxMDk1Mzcz/My03OTkyLmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Compilation",
+      "Limited Edition"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Reggae"
+   ],
+   "id": "5934157",
+   "labels": [
+    {
+     "catno": "SJR LP281",
+     "id": "27182",
+     "name": "Soul Jazz Records"
+    }
+   ],
+   "notes": "Limited Edition Triple Vinyl \n+ Free Digital Download\nRunout codes are etched",
+   "released": "2014-07-00",
+   "styles": [
+    "Roots Reggae"
+   ],
+   "thumb": "https://i.discogs.com/LdHSMzxq7qDhDsallw-u-QSiuJvbIj5_fhZQfgdikqo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MzQx/NTctMTQxMDk1Mzcz/My03OTkyLmpwZWc.jpeg",
+   "title": "Studio One Dancehall (Sir Coxsone In The Dance: The Foundation Sound)",
+   "uri": "https://www.discogs.com/release/5934157-Various-Studio-One-Dancehall-Sir-Coxsone-In-The-Dance-The-Foundation-Sound",
+   "videos": [
+    "CNE_Q137Pkg",
+    "U3mSgset4Sc",
+    "i5gg4zj6x5w",
+    "r4eEhfKkO6I",
+    "z4MYLso7o9M",
+    "LQc7oe59XCY",
+    "eog5-xAuQtU",
+    "o0EYsNxqog4",
+    "WrBoinspki0",
+    "UzcAA7QqQak",
+    "ob-rM85LG_4"
+   ],
+   "year": 2014
+  },
   "5935546": {
    "artists": [
     {
@@ -332752,6 +333369,71 @@
    ],
    "year": 1974
   },
+  "6583957": {
+   "artists": [
+    {
+     "id": "194",
+     "name": "Various"
+    }
+   ],
+   "country": "UK",
+   "cover": "https://i.discogs.com/JxFDLDsYaqD2x5QjR1gyLsrHdMvcVabVMyxPZQ5ODE4/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1ODM5/NTctMTQyMjUyNTM0/Ny00ODI0LmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Compilation",
+      "Remastered"
+     ],
+     "name": "CD"
+    },
+    {
+     "descriptions": [],
+     "name": "Box Set"
+    }
+   ],
+   "genres": [
+    "Rock",
+    "Funk / Soul",
+    "Pop",
+    "Folk, World, & Country"
+   ],
+   "id": "6583957",
+   "labels": [
+    {
+     "catno": "50999 6 94620 2 3",
+     "id": "20145",
+     "name": "EMI Gold"
+    },
+    {
+     "catno": "694 6202",
+     "id": "20145",
+     "name": "EMI Gold"
+    }
+   ],
+   "notes": "6 x CD set.\n\nSpecial thanks to: Sony Music Entertainment, Smith & Co., Steven Fanning, John Edwards, Wendy Alderson and Tom Herbert.",
+   "released": "2009",
+   "styles": [
+    "Pop Rock",
+    "Country",
+    "Beat",
+    "Mod",
+    "Rock & Roll",
+    "Psychedelic",
+    "Blues Rock",
+    "Soul",
+    "Rhythm & Blues",
+    "Ballad",
+    "Doo Wop",
+    "Folk Rock",
+    "Novelty",
+    "Bubblegum"
+   ],
+   "thumb": "https://i.discogs.com/k1wRg0uG5U1a6DrkhDmKD5xtIClsJ1SUUvJcjaSiRKE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1ODM5/NTctMTQyMjUyNTM0/Ny00ODI0LmpwZWc.jpeg",
+   "title": "Original Hits - Sixties",
+   "uri": "https://www.discogs.com/release/6583957-Various-Original-Hits-Sixties",
+   "videos": [],
+   "year": 2009
+  },
   "6588351": {
    "artists": [
     {
@@ -336244,6 +336926,51 @@
    ],
    "year": 0
   },
+  "6856306": {
+   "artists": [
+    {
+     "id": "37104",
+     "name": "Rare Pleasure"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/XgXaPQlZx7GPnnytk7xFWmg89RCM_6UjbhHk5GCJYPA/rs:fit/g:sm/q:90/h:533/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NTYz/MDYtMTQyODA4MjQ5/MC0zMTI2LmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "12\"",
+      "33 ⅓ RPM",
+      "Single Sided"
+     ],
+     "name": "Acetate"
+    }
+   ],
+   "genres": [
+    "Funk / Soul"
+   ],
+   "id": "6856306",
+   "labels": [
+    {
+     "catno": "none",
+     "id": "199325",
+     "name": "Frankford/Wayne Mastering Labs"
+    }
+   ],
+   "notes": "",
+   "released": "1977",
+   "styles": [
+    "Disco"
+   ],
+   "thumb": "https://i.discogs.com/JK5sGu2kn5u4TvV7M0fEA7sZ-yFzmBANDZ6eZ85lxCg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NTYz/MDYtMTQyODA4MjQ5/MC0zMTI2LmpwZWc.jpeg",
+   "title": "Superfine Feeling",
+   "uri": "https://www.discogs.com/release/6856306-Rare-Pleasure-Superfine-Feeling",
+   "videos": [
+    "IpoQyyna2uw",
+    "fClSJU9UffE",
+    "XeYJUcM5E4M"
+   ],
+   "year": 1977
+  },
   "685813": {
    "artists": [
     {
@@ -339081,6 +339808,52 @@
     "GET5jmC60nE"
    ],
    "year": 2011
+  },
+  "7069756": {
+   "artists": [
+    {
+     "id": "160077",
+     "name": "Within Temptation"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/jNaT36_p1T73t3ewdZJZmvcpj9W7pfvkOwm0D_gzXT8/rs:fit/g:sm/q:90/h:569/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNjk3/NTYtMTQzMzAwMjgz/OC04NDUwLmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album",
+      "Promo"
+     ],
+     "name": "CDr"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "7069756",
+   "labels": [
+    {
+     "catno": "none",
+     "id": "34268",
+     "name": "Roadrunner Records"
+    }
+   ],
+   "notes": "",
+   "released": "2007",
+   "styles": [
+    "Symphonic Metal"
+   ],
+   "thumb": "https://i.discogs.com/vDfYstRSMsD6rIb1y3ZYUZELgeZDNqp7RL1tdE1Qyus/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNjk3/NTYtMTQzMzAwMjgz/OC04NDUwLmpwZWc.jpeg",
+   "title": "The Heart Of Everything",
+   "uri": "https://www.discogs.com/release/7069756-Within-Temptation-The-Heart-Of-Everything",
+   "videos": [
+    "L6ViM8tKG1Q",
+    "RYeXu7JfYHU",
+    "cruG9a_YgYM",
+    "gEgXDhiayz4",
+    "JizBVv-J5_0"
+   ],
+   "year": 2007
   },
   "7071010": {
    "artists": [
@@ -345609,6 +346382,47 @@
    ],
    "year": 2002
   },
+  "763974": {
+   "artists": [
+    {
+     "id": "58482",
+     "name": "Flies Inside The Sun"
+    }
+   ],
+   "country": "New Zealand",
+   "cover": "https://i.discogs.com/k8ELx2U_ceVGCuXyDDS0xc3ePpmF2EG6EQvAd6y-Jz4/rs:fit/g:sm/q:90/h:340/w:364/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2Mzk3/NC0xMTk5NDc1ODk4/LmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "763974",
+   "labels": [
+    {
+     "catno": "Metonymic 007",
+     "id": "47264",
+     "name": "Metonymic"
+    }
+   ],
+   "notes": "Recorded and mixed at Purakaunui 1996-9.",
+   "released": "1999",
+   "styles": [
+    "Avantgarde",
+    "Experimental"
+   ],
+   "thumb": "https://i.discogs.com/GMP1am081MaoIMXrVxdjn5fDzxxUPJNDtmZSlKo5B9c/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2Mzk3/NC0xMTk5NDc1ODk4/LmpwZWc.jpeg",
+   "title": "Cactus Sky",
+   "uri": "https://www.discogs.com/release/763974-Flies-Inside-The-Sun-Cactus-Sky",
+   "videos": [
+    "2qm2BkEY9N4",
+    "QPFOMrIC7Ao"
+   ],
+   "year": 1999
+  },
   "7645267": {
    "artists": [
     {
@@ -347618,6 +348432,52 @@
     "qTOdwfKvF_0"
    ],
    "year": 1993
+  },
+  "7799341": {
+   "artists": [
+    {
+     "id": "356955",
+     "name": "Incubator"
+    }
+   ],
+   "country": "Poland",
+   "cover": "https://i.discogs.com/2QHbgOs7RbrZrdjerMYmRRmHMKHE3OyiO0u67lCR5Kw/rs:fit/g:sm/q:90/h:600/w:390/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3OTkz/NDEtMTQ2MjEyMTEz/My02ODQ3LmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "Cassette"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "7799341",
+   "labels": [
+    {
+     "catno": "76734",
+     "id": "35875",
+     "name": "SPV Poland"
+    }
+   ],
+   "notes": "",
+   "released": "1994",
+   "styles": [
+    "Thrash"
+   ],
+   "thumb": "https://i.discogs.com/Oj4gVztrmW7JSMWpayoT7ZFbFx_8l9gOUftn9D2yLdg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3OTkz/NDEtMTQ2MjEyMTEz/My02ODQ3LmpwZWc.jpeg",
+   "title": "Hirnnektar",
+   "uri": "https://www.discogs.com/release/7799341-Incubator-Hirnnektar",
+   "videos": [
+    "TXp7ZLTc-MA",
+    "WsJKwbPvjqY",
+    "1kimaKDPiM8",
+    "KAHRL0_QsDs",
+    "caKBWfBjJkc",
+    "alFhdtZOYiE"
+   ],
+   "year": 1994
   },
   "7801228": {
    "artists": [
@@ -352926,6 +353786,53 @@
     "HwMWUly5WHQ"
    ],
    "year": 1970
+  },
+  "821552": {
+   "artists": [
+    {
+     "id": "194",
+     "name": "Various"
+    }
+   ],
+   "country": "Germany",
+   "cover": "https://i.discogs.com/_BNGOztmv3MeyAfLztWoyOkK8VVAh6njgqxmqHvk12U/rs:fit/g:sm/q:90/h:600/w:420/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMTU1/Mi0xNzk1NDU0MjUw/LTMzMjcuanBlZw.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "DVD-Video",
+      "Compilation"
+     ],
+     "name": "DVD"
+    }
+   ],
+   "genres": [
+    "Electronic"
+   ],
+   "id": "821552",
+   "labels": [
+    {
+     "catno": "BR 024",
+     "id": "6093",
+     "name": "Black Rain"
+    },
+    {
+     "catno": "NTK 019",
+     "id": "11314",
+     "name": "NoiTekk"
+    }
+   ],
+   "notes": "A Video Compilation Of:\nBlack Rain/NoiTekk/Ars Musica Diffundére/Funkwelten\n\nRegion code: 0.",
+   "released": "2005-05-23",
+   "styles": [
+    "EBM",
+    "Electro",
+    "Industrial"
+   ],
+   "thumb": "https://i.discogs.com/TWEum3jfuXoj_GwBfa96l3O6r0ZI4zfKoRNOOnR97A4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMTU1/Mi0xNzk1NDU0MjUw/LTMzMjcuanBlZw.jpeg",
+   "title": "Different - Music Is Our Passion",
+   "uri": "https://www.discogs.com/release/821552-Various-Different-Music-Is-Our-Passion",
+   "videos": [],
+   "year": 2005
   },
   "8215579": {
    "artists": [
@@ -369365,6 +370272,96 @@
    ],
    "year": 2003
   },
+  "9662781": {
+   "artists": [
+    {
+     "id": "160077",
+     "name": "Within Temptation"
+    }
+   ],
+   "country": "Japan",
+   "cover": "https://i.discogs.com/fd6XZgonrkyD-LJ6WSOto94hrRF_sb-_Ae2bgPIf-3s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NjI3/ODEtMTQ4NDM5NzQz/OS0zNDg0LmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album",
+      "Promo"
+     ],
+     "name": "CDr"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "9662781",
+   "labels": [
+    {
+     "catno": "RRCY-21281",
+     "id": "34268",
+     "name": "Roadrunner Records"
+    }
+   ],
+   "notes": "CDR in thin jewelcase with single page front insert.\nSmall info sticker on the CDR.",
+   "released": "2007",
+   "styles": [],
+   "thumb": "https://i.discogs.com/qpHMxTPKh6UmjmAgJK803Ulnlz10BF21VDwDiDWazPc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NjI3/ODEtMTQ4NDM5NzQz/OS0zNDg0LmpwZWc.jpeg",
+   "title": "The Heart Of Everything",
+   "uri": "https://www.discogs.com/release/9662781-Within-Temptation-The-Heart-Of-Everything",
+   "videos": [
+    "L6ViM8tKG1Q",
+    "RYeXu7JfYHU",
+    "cruG9a_YgYM",
+    "gEgXDhiayz4",
+    "JizBVv-J5_0"
+   ],
+   "year": 2007
+  },
+  "9663123": {
+   "artists": [
+    {
+     "id": "160077",
+     "name": "Within Temptation"
+    }
+   ],
+   "country": "Taiwan",
+   "cover": "https://i.discogs.com/c0nljjzPSF4b7FEs6ZUtiU4zMZKEeNnpASUSvVLYzYA/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NjMx/MjMtMTQ4NDQwMDU3/MC02NjY5LmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album",
+      "Enhanced"
+     ],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "9663123",
+   "labels": [
+    {
+     "catno": "82876871082",
+     "id": "73615",
+     "name": "GUN"
+    }
+   ],
+   "notes": "℗&©: 2007 Within Temptation under exclusive license to Gun Records GmbH. A unit of Sony BMG Music Entertainment (Germany). Distributed by the local Sony BMG Music Entertainment company.\nMade in the EU.\n\nEnhanced section contains the OpenDisc feature of creating a personal link for exclusive online content.\n\nIssued in a regular jewel case.\nComes with an OBI typical for Taiwan releases.",
+   "released": "2007",
+   "styles": [
+    "Symphonic Metal"
+   ],
+   "thumb": "https://i.discogs.com/VWUANJsjjUpBEH5DEukCYlgfLM8znKyaRSW_QSb7ZEk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NjMx/MjMtMTQ4NDQwMDU3/MC02NjY5LmpwZWc.jpeg",
+   "title": "The Heart Of Everything",
+   "uri": "https://www.discogs.com/release/9663123-Within-Temptation-The-Heart-Of-Everything",
+   "videos": [
+    "L6ViM8tKG1Q",
+    "RYeXu7JfYHU",
+    "cruG9a_YgYM",
+    "gEgXDhiayz4",
+    "JizBVv-J5_0"
+   ],
+   "year": 2007
+  },
   "9666582": {
    "artists": [
     {
@@ -371811,6 +372808,65 @@
    "videos": [],
    "year": 1975
   },
+  "995683": {
+   "artists": [
+    {
+     "id": "88468",
+     "name": "Meat Puppets"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/rbpfQrEg5FYlcxUBgbQV2yB_aRQspGY7ZyaSeksytoE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5NTY4/My0xNTQ1NDE2Mjkx/LTM3NTAuanBlZw.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Compilation"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "995683",
+   "labels": [
+    {
+     "catno": "SST 265",
+     "id": "9335",
+     "name": "SST Records"
+    }
+   ],
+   "notes": "Also exists on pink vinyl\nTracks listed sequentially on back cover and labels.\n\nPreviously released (1982-1989)\n\n℗ 1990\n\nA1, A2, B1 to B4 © 1985; \nA5 to A9 © 1984;\nA3 © 1934 Williamson Music (BMI).\nB5 © 1986 Cesstone Music (BMI).\nC1 to C5 © 1987 Cesstone Music (BMI)\nD1, D2 © 1987 Cesstone Music (BMI);\nD3 to D5 © 1989 Meat Puppets Music (BMI)",
+   "released": "1990",
+   "styles": [
+    "Alternative Rock",
+    "Country Rock",
+    "Psychedelic Rock"
+   ],
+   "thumb": "https://i.discogs.com/P1x4JsxAU9Yk09dF5w8VIE35jaNeJYpK3xiQVdp_XXE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5NTY4/My0xNTQ1NDE2Mjkx/LTM3NTAuanBlZw.jpeg",
+   "title": "No Strings Attached",
+   "uri": "https://www.discogs.com/release/995683-Meat-Puppets-No-Strings-Attached",
+   "videos": [
+    "nc1r9Vwd_NA",
+    "qKtGiLyka5A",
+    "93-CnnC3ZS4",
+    "j_7Dheu_zMM",
+    "MF-kTvVRjpc",
+    "Wm1owFVDELc",
+    "CEOP6XCBqMs",
+    "9jPglNrZhkA",
+    "uRaZWK_MwHY",
+    "1iCAuSt40dY",
+    "8pNAJFNd8Lk",
+    "jqN7G_BSoss",
+    "v6yCpYYLEsE",
+    "mCyAIDfGte4",
+    "rSquFsKzs6o",
+    "mBkCaquWOhA"
+   ],
+   "year": 1990
+  },
   "9958675": {
    "artists": [
     {
@@ -372066,7 +373122,7 @@
  "search": {
   "-OWmVCpKOeA": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "-RE8_tqSzNY": {
@@ -372078,17 +373134,17 @@
      "year": "2012"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "-TDrv0fM_4M": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "-UJTUZ8xy-c": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "-Vg0mHDUs-w": {
@@ -372134,7 +373190,7 @@
      "year": ""
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "-f-S24PHIxU": {
@@ -372149,7 +373205,7 @@
   },
   "-i4GEcAxA-Y": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "-i58zlACZXI": {
@@ -372190,7 +373246,7 @@
      "year": "2013"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "-rfcrMCwoD0": {
@@ -372207,7 +373263,7 @@
   },
   "-x7ga2gvCJs": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "0-gkcVeo0qA": {
@@ -372248,17 +373304,17 @@
      "year": ""
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "07DAkZco4uc": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "0FDMHpavtBQ": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "0YHLmLqy3bA": {
@@ -372314,7 +373370,7 @@
      "year": "2007"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "185ddugfU9s": {
@@ -372349,12 +373405,12 @@
      "year": "2020"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "1GF-naU35Po": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "1NbVX8-faiY": {
@@ -372364,7 +373420,7 @@
   },
   "1O9dFa807uU": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "1ThnAHYctAE": {
@@ -372400,7 +373456,7 @@
      "year": "1985"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "1U3Bci0dX0o": {
@@ -372412,7 +373468,7 @@
      "year": "1999"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "1_KjvfCyzDo": {
@@ -372453,7 +373509,7 @@
      "year": "1999"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "1cxVWI1k3zU": {
@@ -372489,12 +373545,12 @@
      "year": ""
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "1nmQ_EE4aOE": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "1qX8QtlpDvo": {
@@ -372506,7 +373562,7 @@
      "year": "2017"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "1z4ykBwuu3Q": {
@@ -372547,7 +373603,7 @@
      "year": "2019"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "2Gokogn96Ns": {
@@ -372583,12 +373639,12 @@
      "year": "2023"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "2LG8POAR6lc": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "2OA5-ZYwFOw": {
@@ -372680,32 +373736,32 @@
      "year": "1965"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "39GTrRHI9s0": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "3BP_-9I6BTI": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "3EOBOb-uet0": {
    "candidates": [
     {
-     "format": "Vinyl, LP, Album",
-     "id": "5853470",
-     "title": "Reigning Sound - Shattered",
-     "year": "2014"
-    },
-    {
      "format": "Vinyl, LP, Compilation",
      "id": "1376649",
      "title": "The Exploding Hearts - Shattered",
      "year": "2007"
+    },
+    {
+     "format": "Vinyl, LP, Album",
+     "id": "5853470",
+     "title": "Reigning Sound - Shattered",
+     "year": "2014"
     },
     {
      "format": "Vinyl, 7\", 45 RPM",
@@ -372726,7 +373782,7 @@
      "year": "1978"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "3_mqoE4LATw": {
@@ -372762,12 +373818,12 @@
      "year": ""
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "3cIOCQy-M4w": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "3m-nkeN60BQ": {
@@ -372803,7 +373859,7 @@
      "year": "2020"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "3nP7gpseDP4": {
@@ -372839,7 +373895,7 @@
      "year": ""
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "3tA3E3t_HDc": {
@@ -372907,7 +373963,7 @@
      "year": "1999"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "548usdySgIA": {
@@ -372922,7 +373978,7 @@
   },
   "5DGLNpU474Y": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "5Iswd7Ivf5E": {
@@ -372939,12 +373995,12 @@
      "year": "1948"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "5vJrDmEAtjA": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "6EHwg_AHz4U": {
@@ -372956,7 +374012,7 @@
      "year": "1981"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "6RIOhWq3m9Y": {
@@ -372985,19 +374041,19 @@
      "year": "1996"
     },
     {
-     "format": "Vinyl, Album, Limited Edition",
-     "id": "3853279",
-     "title": "Huge L - Huge L(P)",
-     "year": "2012"
-    },
-    {
      "format": "Vinyl, 12\", 45 RPM",
      "id": "37715",
      "title": "ESP Woody McBride* - Huge / Stinger",
      "year": "2002"
+    },
+    {
+     "format": "Vinyl, Album, Limited Edition",
+     "id": "3853279",
+     "title": "Huge L - Huge L(P)",
+     "year": "2012"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "6VAFvyKMsIE": {
@@ -373043,12 +374099,12 @@
      "year": ""
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "6aIlYD24Wic": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "6cHVST18vks": {
@@ -373084,7 +374140,7 @@
      "year": "2019"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "6cxJOKXk7IU": {
@@ -373109,18 +374165,18 @@
     },
     {
      "format": "CD, Album",
-     "id": "12616626",
-     "title": "Angela Easterling - Common Law Wife",
-     "year": "2015"
-    },
-    {
-     "format": "CD, Album",
      "id": "12621149",
      "title": "Angela Easterling - Beguiler",
      "year": "2011"
+    },
+    {
+     "format": "CD, Album",
+     "id": "12616626",
+     "title": "Angela Easterling - Common Law Wife",
+     "year": "2015"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "6d_4uNrEcn4": {
@@ -373130,7 +374186,7 @@
   },
   "6nAZZObyMns": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "6yMv1t-qYAA": {
@@ -373145,7 +374201,7 @@
   },
   "7-OxzXZRb5o": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "77zH8gECGAk": {
@@ -373201,17 +374257,17 @@
      "year": "2007"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "7njbtTOEF98": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "7wxaSNtFgck": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "827HPY8ikSc": {
@@ -373233,12 +374289,12 @@
   },
   "87jqyQae6lU": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "8IgVH7dGRP8": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "8Qm7m4Zo29I": {
@@ -373250,17 +374306,17 @@
      "year": "2007"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "8a2bpG_lt3U": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "8gRzyA4JgSw": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "8mgA64axVxc": {
@@ -373277,7 +374333,7 @@
   },
   "8rowhdEb_78": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "8yvJCJbYGuE": {
@@ -373328,7 +374384,7 @@
      "year": "2008"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "9VcPeMVf3yc": {
@@ -373379,7 +374435,7 @@
      "year": "1992"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "9qD9ZN4PPHI": {
@@ -373415,12 +374471,12 @@
      "year": ""
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "9rRUn4tiAy4": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "A5Y0wjvxDfI": {
@@ -373438,6 +374494,12 @@
   "A7qGKMiENwg": {
    "candidates": [
     {
+     "format": "DVD, DVD-Video, Compilation",
+     "id": "821552",
+     "title": "Various - Different - Music Is Our Passion",
+     "year": "2005"
+    },
+    {
      "format": "CD, Album, Reissue",
      "id": "5327077",
      "title": "Ryuichi Sakamoto - Merry Christmas Mr. Lawrence",
@@ -373450,7 +374512,7 @@
      "year": "2026"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "AHPOZYEQDkE": {
@@ -373495,23 +374557,23 @@
      "year": "2003"
     },
     {
-     "format": "Vinyl, LP, Album",
-     "id": "1708820",
-     "title": "Vivian Stanshall - Men Opening Umbrellas Ahead",
-     "year": "1974"
+     "format": "CD",
+     "id": "763974",
+     "title": "Flies Inside The Sun - Cactus Sky",
+     "year": "1999"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "AduWM6pRVzU": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "AfOXcLlmIe0": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "AjBhOBjKW-I": {
@@ -373529,7 +374591,7 @@
      "year": "2020"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "AlRUhnScLRM": {
@@ -373593,12 +374655,19 @@
      "year": "1997"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "B1k8YfM2s7A": {
-   "candidates": [],
-   "date": "2026-11-18",
+   "candidates": [
+    {
+     "format": "Vinyl, LP, Album",
+     "id": "39435161",
+     "title": "The Williamsons - The Tears In Jesus' Eyes",
+     "year": ""
+    }
+   ],
+   "date": "2026-12-18",
    "release_id": null
   },
   "B5oDUYZ75LU": {
@@ -373608,12 +374677,12 @@
   },
   "B6XuIpiZnHo": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "B6mLrxCgllI": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "BNckr_lAjKI": {
@@ -373653,18 +374722,18 @@
      "year": "1980"
     },
     {
-     "format": "CD, Album",
-     "id": "13044775",
-     "title": "Gaye Delorme - Borderline",
-     "year": "1993"
+     "format": "Vinyl, LP, Album",
+     "id": "10990408",
+     "title": "Robert London (2) - Heavy Traffic",
+     "year": "1983"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "BhCHIa3kXw0": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "BwFtLTcJTjc": {
@@ -373689,12 +374758,12 @@
   },
   "CR8-CRe0RuU": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "CVlC6qUKYvw": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "CZXTuzgEsp4": {
@@ -373735,7 +374804,7 @@
      "year": "1994"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "CfG6UI36uHQ": {
@@ -373745,12 +374814,12 @@
   },
   "ChO9OV6rCwg": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "CoerQJk3pus": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "DEwQG9EmJJQ": {
@@ -373786,7 +374855,7 @@
      "year": "1996"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "DJshrJ0BX6U": {
@@ -373826,7 +374895,7 @@
      "year": "1999"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "DUCgixBw1v4": {
@@ -373848,12 +374917,12 @@
      "year": "1968"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "E-ShnW8R9bM": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "E5VDG-iDOpI": {
@@ -373865,7 +374934,7 @@
      "year": "2023"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "E5qFM8xPCdE": {
@@ -373888,7 +374957,7 @@
      "year": ""
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "E7Z6n6RYT04": {
@@ -373911,7 +374980,7 @@
      "year": "2015"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "ENidfSM3LqA": {
@@ -373924,15 +374993,15 @@
     },
     {
      "format": "Vinyl, LP, Album",
-     "id": "5201664",
-     "title": "Ruby Braff With The Ed Bickert Trio Featuring Don Thompson (2) And Terry Clarke - Ruby Braff With The Ed Bickert Trio Featuring Don Thompson And Terry Clarke",
-     "year": "1979"
-    },
-    {
-     "format": "Vinyl, LP, Album",
      "id": "3050928",
      "title": "Chris Thompson (12) - Chris Thompson",
      "year": "1973"
+    },
+    {
+     "format": "Vinyl, LP, Album",
+     "id": "5201664",
+     "title": "Ruby Braff With The Ed Bickert Trio Featuring Don Thompson (2) And Terry Clarke - Ruby Braff With The Ed Bickert Trio Featuring Don Thompson And Terry Clarke",
+     "year": "1979"
     },
     {
      "format": "Vinyl, LP, Album",
@@ -373947,7 +375016,7 @@
      "year": "1975"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "EWY_POvEV24": {
@@ -373970,6 +375039,12 @@
      "year": ""
     },
     {
+     "format": "CD, Compilation, Remastered",
+     "id": "6583957",
+     "title": "Various - Original Hits - Sixties",
+     "year": "2009"
+    },
+    {
      "format": "CD, Compilation, Box Set",
      "id": "3066652",
      "title": "Various - 10 Jaar Top 2000",
@@ -373982,7 +375057,7 @@
      "year": "1999"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "EZB3SorY-YA": {
@@ -374018,7 +375093,7 @@
      "year": "1987"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "EgnvEUrRpKU": {
@@ -374028,12 +375103,12 @@
   },
   "EjGWIiJlILU": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Ew5b6wM3rNA": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "F5md0t-XnuQ": {
@@ -374058,7 +375133,7 @@
   },
   "FgVtVEEgleo": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "FgzTYO4qU80": {
@@ -374083,18 +375158,18 @@
     },
     {
      "format": "CD, Album",
-     "id": "798721",
-     "title": "Main Flow And 7L - Flow Season",
-     "year": "2006"
-    },
-    {
-     "format": "CD, Album",
      "id": "2456349",
      "title": "Conception (3) - Flow",
      "year": "1997"
+    },
+    {
+     "format": "CD, Album",
+     "id": "798721",
+     "title": "Main Flow And 7L - Flow Season",
+     "year": "2006"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "FmV77fQ5KhI": {
@@ -374109,17 +375184,17 @@
   },
   "FuiGWG_6Jig": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "FxIO0aqApBk": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "G5aiLav7X04": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "GCOI8lXA1Zk": {
@@ -374167,12 +375242,12 @@
      "year": "2018"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "GQE43lCHVDA": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "GjZ848fW3OQ": {
@@ -374207,28 +375282,28 @@
      "year": "1998"
     },
     {
-     "format": "Vinyl, LP, Compilation",
-     "id": "7270561",
-     "title": "Various - Sonoton - Die ersten 50 Jahre / The First 50 Years (1965 – 2015)",
-     "year": "2015"
+     "format": "CD",
+     "id": "10805465",
+     "title": "McIntosh & Charles - Funky Soul Jamz",
+     "year": ""
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "GpxUkTcUkpA": {
    "candidates": [
     {
-     "format": "Vinyl, 10\", EP",
-     "id": "7419353",
-     "title": "Storm (36) - Demo '82",
-     "year": "2015"
-    },
-    {
      "format": "Cassette, Single Sided",
      "id": "36307051",
      "title": "Storm (211) - Demo 1981",
      "year": "1981"
+    },
+    {
+     "format": "Vinyl, 10\", EP",
+     "id": "7419353",
+     "title": "Storm (36) - Demo '82",
+     "year": "2015"
     },
     {
      "format": "Vinyl, 10\", EP",
@@ -374243,13 +375318,13 @@
      "year": "2023"
     },
     {
-     "format": "Cassette",
-     "id": "33863859",
-     "title": "Storm Warning (8) - Demo",
-     "year": "1991"
+     "format": "Cassette, Limited Edition",
+     "id": "29293606",
+     "title": "Stygian Storm - Demo",
+     "year": "2023"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "H7ABP4_uoWc": {
@@ -374264,7 +375339,7 @@
   },
   "HXws-C7unMI": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "HaTCSMLmols": {
@@ -374300,7 +375375,7 @@
      "year": "1998"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "HhB9I3oOZHE": {
@@ -374312,7 +375387,7 @@
      "year": "2011"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Hl9W46Qnd_k": {
@@ -374357,7 +375432,7 @@
   },
   "IlImnJIjNHo": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "IrRhuD01_0E": {
@@ -374367,7 +375442,7 @@
   },
   "J4KbVjXPR-M": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "JCMd2_24R4k": {
@@ -374377,7 +375452,7 @@
   },
   "JDw4LPqbZ0I": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "JGCdBgxZy1s": {
@@ -374418,7 +375493,7 @@
      "year": "2019"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "JL2dP540Sdw": {
@@ -374454,7 +375529,7 @@
      "year": "1999"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Jc3NZfymzTY": {
@@ -374505,12 +375580,12 @@
      "year": "2008"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Jm-_EC0RvDI": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Jn01PhMvPLE": {
@@ -374525,12 +375600,12 @@
   },
   "JrlLAhmgNfo": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "K-sO33wj9BQ": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "K2k4qhxTYJA": {
@@ -374540,12 +375615,12 @@
   },
   "KB0W-82sKzs": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "KESgAWcVVic": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "KSH8A4xfrXA": {
@@ -374560,7 +375635,7 @@
   },
   "KXxyprxrsYQ": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "KYLTTJy4pXs": {
@@ -374570,7 +375645,7 @@
   },
   "K_iiVFBxci8": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "KfUpNpLokzo": {
@@ -374580,7 +375655,7 @@
   },
   "Kywnrrc5i1U": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "L1t2l_FFfpo": {
@@ -374616,12 +375691,12 @@
      "year": "2003"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "LA2sjEzoBHs": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "LArHlbtgnY8": {
@@ -374643,7 +375718,7 @@
      "year": ""
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "LHheef0p_uM": {
@@ -374679,7 +375754,7 @@
      "year": "2005"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "LHiwTjZNElw": {
@@ -374715,7 +375790,7 @@
      "year": "2016"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "LJYE6X9u3qA": {
@@ -374725,7 +375800,7 @@
   },
   "LMYxqkOBtfE": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "L_sscsiA8pk": {
@@ -374735,7 +375810,7 @@
   },
   "Lfou_4GaSvM": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Lp5fxAH-LNs": {
@@ -374753,7 +375828,7 @@
      "year": "2004"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Lqf_BY0Lb_c": {
@@ -374819,7 +375894,7 @@
      "year": "1988"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "MR4YDD2KR9w": {
@@ -374860,7 +375935,7 @@
      "year": "2011"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "MdjECi9cf1s": {
@@ -374872,12 +375947,12 @@
      "year": "2017"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "MtAve6i5X78": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "MtaEqJMhfMs": {
@@ -374897,7 +375972,7 @@
   },
   "NIm1QFk-e2s": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "NU4dUQd76l0": {
@@ -374938,7 +376013,7 @@
      "year": "1971"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "NY4JY25p54s": {
@@ -374979,7 +376054,7 @@
      "year": "1992"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "NkdvVlbAcDQ": {
@@ -375034,7 +376109,7 @@
      "year": "2019"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "OGIfx8wK9eU": {
@@ -375073,7 +376148,7 @@
   },
   "OWmBL4GVZgE": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "OaYYeoMmd98": {
@@ -375113,7 +376188,7 @@
      "year": ""
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "OnahuBGFduc": {
@@ -375137,12 +376212,12 @@
      "year": "2015"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "OpW52hST_H8": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "OpbyTTR0S3k": {
@@ -375152,7 +376227,7 @@
   },
   "OqMcf1jEVGk": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "OwZl0k--DIE": {
@@ -375164,16 +376239,16 @@
      "year": "1966"
     },
     {
-     "format": "Vinyl, LP, Compilation",
-     "id": "3450157",
-     "title": "Jimmy Lunceford* - Here Is Jimmy Lunceford At His Rare Of All Rarest Performances Vol. 1",
-     "year": ""
-    },
-    {
      "format": "Vinyl, LP, Album",
      "id": "5357164",
      "title": "Kenneth Copeland - He Is Jehovah",
      "year": "1981"
+    },
+    {
+     "format": "Vinyl, LP, Compilation",
+     "id": "3450157",
+     "title": "Jimmy Lunceford* - Here Is Jimmy Lunceford At His Rare Of All Rarest Performances Vol. 1",
+     "year": ""
     },
     {
      "format": "Vinyl, LP, Compilation",
@@ -375188,7 +376263,7 @@
      "year": "1959"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Ox3cSG1xUCo": {
@@ -375200,6 +376275,12 @@
    "candidates": [
     {
      "format": "Vinyl, 7\", 45 RPM",
+     "id": "36039334",
+     "title": "Luther Bond And His Emeralds* - I Won't Believe You Anymore / It's Written In The Stars",
+     "year": "1955"
+    },
+    {
+     "format": "Vinyl, 7\", 45 RPM",
      "id": "13505829",
      "title": "Luther Bond And His Emeralds* - I Won't Believe You Anymore / It's Written In The Stars",
      "year": "1955"
@@ -375209,15 +376290,9 @@
      "id": "31653140",
      "title": "Luther Bond And His Emeralds* - I Won't Believe You Anymore / It's Written In The Stars",
      "year": "1955"
-    },
-    {
-     "format": "Vinyl, 7\", 45 RPM",
-     "id": "36039334",
-     "title": "Luther Bond And His Emeralds* - I Won't Believe You Anymore / It's Written In The Stars",
-     "year": "1955"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "P1bQfnJY90k": {
@@ -375253,7 +376328,7 @@
      "year": "1991"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "P3fyhZliI_Q": {
@@ -375277,15 +376352,15 @@
     },
     {
      "format": "Vinyl, LP, Album",
-     "id": "14190240",
-     "title": "Sweetback - Sweetback",
-     "year": "2016"
-    },
-    {
-     "format": "Vinyl, LP, Album",
      "id": "1469013",
      "title": "Sweetback - Sweetback",
      "year": "1996"
+    },
+    {
+     "format": "Vinyl, LP, Album",
+     "id": "14190240",
+     "title": "Sweetback - Sweetback",
+     "year": "2016"
     },
     {
      "format": "CD, Album, Stereo",
@@ -375294,12 +376369,12 @@
      "year": "1996"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "P7CietgBKEA": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "PKciKxBHvfI": {
@@ -375335,7 +376410,7 @@
      "year": "2000"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "PP6dXFGMDC0": {
@@ -375350,7 +376425,7 @@
   },
   "Ps2fG-ZXqOw": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Pt4aanrMkf0": {
@@ -375396,7 +376471,7 @@
      "year": "2016"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Pvix8m9S1S8": {
@@ -375413,7 +376488,7 @@
      "year": "2002"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Q4_NHK8Nzxs": {
@@ -375430,7 +376505,7 @@
      "year": "2010"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "QCDvtEK2Vqc": {
@@ -375466,12 +376541,12 @@
      "year": "1994"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "QJ2VYWCutmY": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "QMKF6r3dB-U": {
@@ -375512,12 +376587,12 @@
      "year": "1973"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "QUkZAIjtEhM": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "QWWpxZs0vQ8": {
@@ -375563,7 +376638,7 @@
      "year": "1989"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "QuPmuypdwGE": {
@@ -375662,7 +376737,7 @@
      "year": "1995"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "RPid0NYdI0A": {
@@ -375674,7 +376749,7 @@
      "year": "1997"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "RQL3T1wLXck": {
@@ -375720,7 +376795,7 @@
      "year": "2006"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "S2rSZjf5Tn4": {
@@ -375732,7 +376807,7 @@
      "year": "2024"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "SGVoT5byTA4": {
@@ -375773,7 +376848,7 @@
      "year": "1985"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "SaCBvGMZbxs": {
@@ -375809,12 +376884,12 @@
      "year": "2016"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "ScfQApWJJfA": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "SkRRzYr2eVE": {
@@ -375836,12 +376911,12 @@
      "year": "2012"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "SuYQUovL1lM": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "T-E_rfGoHLo": {
@@ -375856,7 +376931,7 @@
   },
   "T73ee7NdajM": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "TIwHfpEt_Io": {
@@ -375868,7 +376943,7 @@
      "year": "2001"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "TXhVhjMBNQ8": {
@@ -375909,7 +376984,7 @@
      "year": "1981"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Tmm5ndynpTk": {
@@ -375921,7 +376996,7 @@
      "year": "2007"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "TtdxzXyfOh8": {
@@ -375962,7 +377037,7 @@
      "year": "2015"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "U2mGifPLXLs": {
@@ -375981,36 +377056,36 @@
    "candidates": [
     {
      "format": "CD, Album, Enhanced",
-     "id": "5615066",
-     "title": "Within Temptation - The Heart Of Everything",
-     "year": "2008"
-    },
-    {
-     "format": "Cassette, Album, Unofficial Release",
-     "id": "7948984",
-     "title": "Within Temptation - The Heart Of Everything",
-     "year": ""
-    },
-    {
-     "format": "DVD, DVD-Video, Promo",
-     "id": "5541839",
+     "id": "26214230",
      "title": "Within Temptation - The Heart Of Everything",
      "year": "2007"
     },
     {
      "format": "CD, Album, Enhanced",
-     "id": "1804280",
+     "id": "9663123",
      "title": "Within Temptation - The Heart Of Everything",
      "year": "2007"
     },
     {
-     "format": "CD, Album, Enhanced",
-     "id": "8730495",
+     "format": "CDr, Album, Promo",
+     "id": "7069756",
+     "title": "Within Temptation - The Heart Of Everything",
+     "year": "2007"
+    },
+    {
+     "format": "CDr, Album, Promo",
+     "id": "9662781",
+     "title": "Within Temptation - The Heart Of Everything",
+     "year": "2007"
+    },
+    {
+     "format": "CD, Album, Unofficial Release",
+     "id": "20075113",
      "title": "Within Temptation - The Heart Of Everything",
      "year": "2007"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "UGTjfScL5HE": {
@@ -376025,7 +377100,7 @@
   },
   "U__jNdSD5Nw": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Uq4pHN1TiiU": {
@@ -376040,7 +377115,7 @@
   },
   "UtM6tJb3ozk": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "UtVumBIpxn0": {
@@ -376062,7 +377137,7 @@
   },
   "V2s0ci2CjHA": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "VGd4Tl1TzkI": {
@@ -376072,7 +377147,7 @@
   },
   "VTB28ew94Xo": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "VWnuMpZErSk": {
@@ -376092,7 +377167,7 @@
   },
   "VdKjUhuKqCM": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Vea4tOsF1Es": {
@@ -376128,7 +377203,7 @@
      "year": "2005"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "VvVoG-g_jcg": {
@@ -376164,7 +377239,7 @@
      "year": "2019"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "VwWp0J5AkcA": {
@@ -376200,7 +377275,7 @@
      "year": "1998"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Vxv0nhVyJv4": {
@@ -376224,12 +377299,12 @@
      "year": ""
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "WQEYI1MDz_c": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "WRzy14_mElE": {
@@ -376285,7 +377360,7 @@
      "year": "2010"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "WXkV7vEtoFc": {
@@ -376321,12 +377396,12 @@
      "year": ""
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "WcZG03s8qNI": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Wh5VVKicWuk": {
@@ -376341,17 +377416,17 @@
   },
   "Wz3rXRiqyXA": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "X0U40zz5cA4": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "XIEgiVrwBN0": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "XP0NeRfSSxs": {
@@ -376392,7 +377467,7 @@
      "year": "1977"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "XYhM2KeTjD8": {
@@ -376422,13 +377497,13 @@
      "year": "2006"
     },
     {
-     "format": "Vinyl, 12\", EP",
-     "id": "34835",
-     "title": "Devil Fish* - The Discotizer E.P. (Manic)",
-     "year": "1998"
+     "format": "Cassette, Album",
+     "id": "7799341",
+     "title": "Incubator - Hirnnektar",
+     "year": "1994"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Xa-_OJTOCcs": {
@@ -376438,7 +377513,7 @@
   },
   "XgMAgCD2Nbc": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "XocXFw52wxs": {
@@ -376479,7 +377554,7 @@
      "year": ""
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Xw1s6zMXf1g": {
@@ -376518,6 +377593,12 @@
      "year": "2009"
     },
     {
+     "format": "Vinyl, LP, Album",
+     "id": "2077429",
+     "title": "Mastodon - Crack The Skye",
+     "year": "2009"
+    },
+    {
      "format": "CD, Album",
      "id": "1782856",
      "title": "Mastodon - Crack The Skye",
@@ -376525,24 +377606,18 @@
     },
     {
      "format": "Vinyl, LP, Album",
-     "id": "2077429",
-     "title": "Mastodon - Crack The Skye",
-     "year": "2009"
-    },
-    {
-     "format": "Vinyl, LP, Album",
-     "id": "7066426",
-     "title": "Mastodon - Crack The Skye",
-     "year": "2015"
-    },
-    {
-     "format": "Vinyl, LP, Album",
      "id": "15435063",
      "title": "Mastodon - Crack The Skye",
      "year": "2018"
+    },
+    {
+     "format": "Vinyl, 12\", 45 RPM",
+     "id": "1769108",
+     "title": "Mastodon - Crack The Skye",
+     "year": "2009"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "YEI8fAN3BvA": {
@@ -376578,7 +377653,7 @@
      "year": ""
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "YLTkY9DA-Nw": {
@@ -376602,19 +377677,19 @@
      "year": ""
     },
     {
-     "format": "Vinyl, LP, Album",
-     "id": "4176127",
-     "title": "David Bowie - David Bowie",
-     "year": "1967"
-    },
-    {
      "format": "CD, Album, Reissue",
      "id": "1755495",
      "title": "The Band - The Band",
      "year": ""
+    },
+    {
+     "format": "Vinyl, LP, Album",
+     "id": "4176127",
+     "title": "David Bowie - David Bowie",
+     "year": "1967"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "YRq3T2HvWKM": {
@@ -376650,7 +377725,7 @@
      "year": "2006"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Ycp4MRfd66Q": {
@@ -376686,12 +377761,12 @@
      "year": "2011"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Yg7M_v-IFXk": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Ygi0yEdN5Hg": {
@@ -376727,12 +377802,12 @@
      "year": ""
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "YgvHP9MBwW0": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Z2PCxSi_AKg": {
@@ -376790,7 +377865,7 @@
      "year": "1985"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "ZEZq_BYzf_E": {
@@ -376820,7 +377895,7 @@
   },
   "ZTsgrJOmeIM": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "Z_rkl4Jocw8": {
@@ -376861,7 +377936,7 @@
      "year": "1999"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "ZpcXiKyrnso": {
@@ -376897,7 +377972,7 @@
      "year": "2016"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "ZrKhkS_EJWs": {
@@ -376912,12 +377987,12 @@
   },
   "Zw0nW7XnGwU": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "_0ev3K5r-6s": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "_0s0458X1e4": {
@@ -376940,7 +378015,7 @@
      "year": "1997"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "_NAqu0nwsms": {
@@ -376950,17 +378025,17 @@
   },
   "_ObPqrH6ESg": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "_reSybOxDug": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "_y9wL7_dPMI": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "a0cdtoWlQwU": {
@@ -376996,7 +378071,7 @@
      "year": "2007"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "a5--GFLKcL4": {
@@ -377037,12 +378112,12 @@
      "year": "2003"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "a7T3qnrIsEQ": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "aDUUPHs4BEY": {
@@ -377083,17 +378158,17 @@
      "year": "1999"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "aYWDqc5_SpM": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "aZrnqHKiSFE": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "aaaypidxVRc": {
@@ -377103,7 +378178,7 @@
   },
   "acoeEYFoUfo": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "ag2g1s5ahR8": {
@@ -377121,24 +378196,24 @@
      "year": "2023"
     },
     {
-     "format": "Blu-ray, Multichannel, DVD",
-     "id": "7664519",
-     "title": "Anathema - A Sort Of Homecoming",
-     "year": "2015"
-    },
-    {
      "format": "Vinyl, LP, Album",
      "id": "26236856",
      "title": "Transatlantic (2) - The Final Flight: Live At L'Olympia",
      "year": "2023"
+    },
+    {
+     "format": "Blu-ray, Multichannel, DVD",
+     "id": "7664519",
+     "title": "Anathema - A Sort Of Homecoming",
+     "year": "2015"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "agk2RHKdD3k": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "ayTW1BkB6S4": {
@@ -377226,7 +378301,7 @@
      "year": "2008"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "cC01qxojQdg": {
@@ -377267,7 +378342,7 @@
      "year": "1972"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "cQkhNdO2fe8": {
@@ -377284,7 +378359,7 @@
      "year": "1976"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "cXWtDAI5ADQ": {
@@ -377308,7 +378383,7 @@
      "year": "1994"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "cZ4UbhktLoA": {
@@ -377343,7 +378418,7 @@
      "year": "2002"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "cdVmSE0quq4": {
@@ -377379,12 +378454,12 @@
      "year": "2013"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "cg9Ky2XQnzw": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "chtwR2ORItU": {
@@ -377400,16 +378475,16 @@
   "dT7wLAuPu_c": {
    "candidates": [
     {
-     "format": "Vinyl, 7\", 45 RPM",
-     "id": "2185488",
-     "title": "Chickweed - Perfect Day / Wannabe",
-     "year": "1996"
-    },
-    {
      "format": "Vinyl, 7\", Single",
      "id": "1437762",
      "title": "Chickweed - Squawk / Now I Realise",
      "year": "1997"
+    },
+    {
+     "format": "Vinyl, 7\", 45 RPM",
+     "id": "2185488",
+     "title": "Chickweed - Perfect Day / Wannabe",
+     "year": "1996"
     },
     {
      "format": "CD, Mini-Album",
@@ -377418,19 +378493,19 @@
      "year": "2000"
     },
     {
-     "format": "Vinyl, LP",
-     "id": "32670951",
-     "title": "Good Terms - Burnout",
-     "year": "2024"
-    },
-    {
      "format": "Vinyl, LP, Deluxe Edition",
      "id": "36351841",
      "title": "Good Terms - Burnout (Deluxe)",
      "year": "2026"
+    },
+    {
+     "format": "Vinyl, LP",
+     "id": "32670951",
+     "title": "Good Terms - Burnout",
+     "year": "2024"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "dU0RmBkQj1g": {
@@ -377450,7 +378525,7 @@
   },
   "d_ZcBcCZZGc": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "dsPFljXV5F8": {
@@ -377473,7 +378548,7 @@
      "year": "2014"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "eQ9Ze4Bok3M": {
@@ -377509,17 +378584,17 @@
      "year": "1968"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "eQwF1L2af6U": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "eZf7kgf2oBU": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "ee0cem0Bm_U": {
@@ -377529,7 +378604,7 @@
   },
   "egdii-wSzcY": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "eyM-G8-cjl4": {
@@ -377539,7 +378614,7 @@
   },
   "fDI7mI4rp8o": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "fLetBb-tigA": {
@@ -377557,16 +378632,16 @@
      "year": "1973"
     },
     {
-     "format": "CD, Album",
-     "id": "2571867",
-     "title": "The Poorboys (2) - Pardon Me",
-     "year": "1992"
-    },
-    {
      "format": "CD, Maxi-Single",
      "id": "967531",
      "title": "Incubus (2) - Pardon Me",
      "year": "2000"
+    },
+    {
+     "format": "CD, Album",
+     "id": "2571867",
+     "title": "The Poorboys (2) - Pardon Me",
+     "year": "1992"
     },
     {
      "format": "CD, Single, Enhanced",
@@ -377575,7 +378650,7 @@
      "year": "2000"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "fagUIxG_Q34": {
@@ -377593,15 +378668,15 @@
      "year": "2012"
     },
     {
-     "format": "Vinyl, LP, Limited Edition",
-     "id": "2196442",
-     "title": "Sourpatch - Crushin'",
-     "year": "2010"
-    },
-    {
      "format": "Vinyl, 7\", EP",
      "id": "2533903",
      "title": "Sourpatch - Mira Mija",
+     "year": "2010"
+    },
+    {
+     "format": "Vinyl, LP, Limited Edition",
+     "id": "2196442",
+     "title": "Sourpatch - Crushin'",
      "year": "2010"
     },
     {
@@ -377611,12 +378686,12 @@
      "year": "2013"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "fhAa3LnxdnM": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "fr9b3vspLD4": {
@@ -377652,7 +378727,7 @@
      "year": "1998"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "fwn1QDiE5lE": {
@@ -377698,7 +378773,7 @@
      "year": "2010"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "gI_7sTde-Ks": {
@@ -377739,7 +378814,7 @@
      "year": "1998"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "grGfNdcgYRY": {
@@ -377751,16 +378826,16 @@
      "year": "2011"
     },
     {
-     "format": "CD, Album",
-     "id": "5229301",
-     "title": "Eric Clapton - Crossroads Guitar Festival 2013",
-     "year": "2013"
-    },
-    {
      "format": "CD, Compilation, CD",
      "id": "5749079",
      "title": "Various - Disco Alegria 2001",
      "year": "2001"
+    },
+    {
+     "format": "CD, Album",
+     "id": "5229301",
+     "title": "Eric Clapton - Crossroads Guitar Festival 2013",
+     "year": "2013"
     },
     {
      "format": "CD, Compilation",
@@ -377775,7 +378850,7 @@
      "year": "2014"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "h0rr9H33sGw": {
@@ -377787,16 +378862,16 @@
      "year": "2013"
     },
     {
-     "format": "File, FLAC, Album",
-     "id": "1679886",
-     "title": "Scythelence - Post-Romantic Syndrome",
-     "year": "2008"
-    },
-    {
      "format": "File, MP3, Compilation",
      "id": "9190126",
      "title": "Various - Hardcore Syndrome 7",
      "year": "2013"
+    },
+    {
+     "format": "File, FLAC, Album",
+     "id": "1679886",
+     "title": "Scythelence - Post-Romantic Syndrome",
+     "year": "2008"
     },
     {
      "format": "Vinyl, LP, Album",
@@ -377811,7 +378886,7 @@
      "year": "1996"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "hMI1rp7zusI": {
@@ -377821,7 +378896,7 @@
   },
   "hQU0S34nEGo": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "hWdwmMAN-Ts": {
@@ -377846,7 +378921,7 @@
   },
   "hrw_1amGNWY": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "hu1R09zfNo0": {
@@ -377856,7 +378931,7 @@
   },
   "i-KsrX1IuHI": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "i200tArx1Pk": {
@@ -377880,19 +378955,19 @@
      "year": "2016"
     },
     {
-     "format": "Vinyl, LP, Album",
-     "id": "671343",
-     "title": "Misty In Roots - Earth",
-     "year": "1983"
-    },
-    {
      "format": "CD, Album",
      "id": "65314",
      "title": "Earth To Infinity - Earth To Infinity",
      "year": "1992"
+    },
+    {
+     "format": "Vinyl, LP, Album",
+     "id": "671343",
+     "title": "Misty In Roots - Earth",
+     "year": "1983"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "i5PRd8wQ8Dw": {
@@ -377921,7 +378996,7 @@
      "year": "2012"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "iHAEG3GDYTs": {
@@ -377933,7 +379008,7 @@
      "year": "2018"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "iHuTnpfrSJ4": {
@@ -377969,7 +379044,7 @@
      "year": "1971"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "iZILBMv4z5A": {
@@ -378005,7 +379080,7 @@
      "year": "2005"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "iacjH-mLXes": {
@@ -378046,22 +379121,22 @@
      "year": "2005"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "ixII7YwlIYY": {
    "candidates": [
     {
-     "format": "Vinyl, 7\", 45 RPM",
-     "id": "1298713",
-     "title": "The Browns (3) - The Browns Sing The 3 Bells (The Jimmy Brown Song)",
-     "year": "1959"
-    },
-    {
      "format": "Vinyl, LP, Compilation",
      "id": "6786954",
      "title": "Various - 40 Country Masterpieces",
      "year": "1978"
+    },
+    {
+     "format": "Vinyl, 7\", 45 RPM",
+     "id": "1298713",
+     "title": "The Browns (3) - The Browns Sing The 3 Bells (The Jimmy Brown Song)",
+     "year": "1959"
     },
     {
      "format": "Vinyl, LP, Compilation",
@@ -378082,7 +379157,7 @@
      "year": "1973"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "iyALkeQ7kxY": {
@@ -378107,7 +379182,7 @@
   },
   "jF8dhrtNEfQ": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "jN6uz_cSGZY": {
@@ -378152,7 +379227,7 @@
      "year": "2023"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "k1ps93Kehes": {
@@ -378188,7 +379263,7 @@
      "year": "2011"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "k9aeEkb9F40": {
@@ -378234,7 +379309,7 @@
      "year": "1982"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "kUfpi-EBPHc": {
@@ -378275,17 +379350,17 @@
      "year": "2022"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "kkZU_81niPY": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "kl69cBtFVsM": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "kuK8squX28Y": {
@@ -378303,12 +379378,12 @@
      "year": "2024"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "l-OXuUAsHsw": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "l1AQjQ3oZqY": {
@@ -378353,13 +379428,13 @@
      "year": "2018"
     },
     {
-     "format": "Vinyl, 12\", 33 ⅓ RPM",
-     "id": "143262",
-     "title": "DJ P.A.* - Strings Attached",
-     "year": "2000"
+     "format": "Vinyl, LP, Compilation",
+     "id": "995683",
+     "title": "Meat Puppets - No Strings Attached",
+     "year": "1990"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "lVUJbPYnIxg": {
@@ -378369,12 +379444,12 @@
   },
   "lcVLFGVE72I": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "ldVfr3B5s-w": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "lgleMjjDSN4": {
@@ -378404,13 +379479,13 @@
      "year": "2013"
     },
     {
-     "format": "Vinyl, LP, Album",
-     "id": "7609845",
-     "title": "Say Yes Dog - Plastic Love",
-     "year": "2015"
+     "format": "Box Set, Limited Edition, CD",
+     "id": "18416815",
+     "title": "John Lennon / Plastic Ono Band* - John Lennon / Plastic Ono Band",
+     "year": "2021"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "livQuaRFyR0": {
@@ -378434,7 +379509,7 @@
      "year": "2021"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "llkgwjnVd8w": {
@@ -378469,7 +379544,7 @@
      "year": "1995"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "ls0RL8TGQ78": {
@@ -378510,7 +379585,7 @@
      "year": "1985"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "m4I2UVvadJA": {
@@ -378551,12 +379626,12 @@
      "year": ""
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "mBN-5CK-Umo": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "mBvVfQz6RHc": {
@@ -378566,7 +379641,7 @@
   },
   "mGyhe23Vhm4": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "mLGu7C2ZlK4": {
@@ -378596,7 +379671,7 @@
      "year": "2011"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "mQhcgzhwAjc": {
@@ -378655,12 +379730,12 @@
   },
   "mkz3uyetK1k": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "mw0jPykuqFM": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "nEAyBBc290U": {
@@ -378696,20 +379771,20 @@
      "year": "2016"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "nLyvCwGPi8I": {
    "candidates": [
     {
-     "format": "CD, Album, Limited Edition",
-     "id": "871430",
+     "format": "CD, Album",
+     "id": "2226699",
      "title": "Halford - Crucible",
      "year": "2002"
     },
     {
-     "format": "CD, Album",
-     "id": "2226699",
+     "format": "CD, Album, Limited Edition",
+     "id": "871430",
      "title": "Halford - Crucible",
      "year": "2002"
     },
@@ -378732,12 +379807,12 @@
      "year": "2019"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "n_z4f01wwc4": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "npV59kag3NA": {
@@ -378773,12 +379848,12 @@
      "year": "2020"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "nwVPuxEpOMM": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "nyq_GQI9QFI": {
@@ -378814,7 +379889,7 @@
      "year": "1991"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "nyuMV3VBfBQ": {
@@ -378838,19 +379913,19 @@
      "year": "2019"
     },
     {
-     "format": "Vinyl, 10\", 33 ⅓ RPM",
-     "id": "493271",
-     "title": "Psy 231 - Psy 231",
-     "year": "1988"
-    },
-    {
      "format": "Box Set, CD, Album",
      "id": "8313444",
      "title": "Psy (7) - 칠집싸이다 (Psy 7th Album)",
      "year": "2015"
+    },
+    {
+     "format": "Vinyl, 10\", 33 ⅓ RPM",
+     "id": "493271",
+     "title": "Psy 231 - Psy 231",
+     "year": "1988"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "o52TP0lH7D0": {
@@ -378870,7 +379945,7 @@
   },
   "oP3kGuGl00I": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "ofeS3QQBT3Q": {
@@ -378880,12 +379955,12 @@
   },
   "ohCDcXYweWU": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "ok7YYEQfAEA": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "ooDUIRYrpjQ": {
@@ -378903,25 +379978,25 @@
      "year": "1967"
     },
     {
-     "format": "Vinyl, LP, Album",
-     "id": "3922813",
-     "title": "The Superfine Dandelion - The Superfine Dandelion",
-     "year": ""
+     "format": "Vinyl, 7\", 45 RPM",
+     "id": "3108424",
+     "title": "Cleveland Wrecking Co. - Superfine From Behind Lady",
+     "year": "1975"
     },
     {
-     "format": "Vinyl, LP, Album",
-     "id": "3775088",
-     "title": "The Superfine Dandelion - The Superfine Dandelion",
-     "year": ""
+     "format": "Vinyl, 12\", 45 RPM",
+     "id": "17871823",
+     "title": "Rare Pleasure - Superfine Feeling",
+     "year": "2021"
     },
     {
-     "format": "Vinyl, LP, Album",
-     "id": "6016904",
-     "title": "The Superfine Dandelion - The Superfine Dandelion",
-     "year": "1967"
+     "format": "Acetate, 12\", 33 ⅓ RPM",
+     "id": "6856306",
+     "title": "Rare Pleasure - Superfine Feeling",
+     "year": "1977"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "opWQrsg6q-c": {
@@ -378931,12 +380006,12 @@
   },
   "oq7R_7hLWnY": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "ozfdR6P49GI": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "p-5-cTcLHO0": {
@@ -378972,7 +380047,7 @@
      "year": "1991"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "pA3ZoFM-PLc": {
@@ -379008,7 +380083,7 @@
      "year": "2018"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "pCb6rWOd3Rw": {
@@ -379025,17 +380100,17 @@
      "year": "2013"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "pJ-62S5SFt4": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "pLWByuZ51hw": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "pMK3Ex7xqEQ": {
@@ -379050,7 +380125,7 @@
   },
   "pUCx3jsQ_O4": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "pX3RuGWl0KU": {
@@ -379072,17 +380147,17 @@
      "year": "2022"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "pouDbs04Ats": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "psfX94PncU4": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "pwcEbeXAPds": {
@@ -379094,7 +380169,7 @@
      "year": "2024"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "pyiwLNNUqlo": {
@@ -379152,12 +380227,12 @@
      "year": "1997"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "qXCnixMADZQ": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "qazjUOnGen8": {
@@ -379175,16 +380250,16 @@
      "year": "2016"
     },
     {
-     "format": "CD, Compilation, Reissue",
-     "id": "3379108",
-     "title": "Various - California Dreamin': Smooth Jazz On A West Coast Trip",
-     "year": ""
-    },
-    {
      "format": "CD, DVD, DVD-Video",
      "id": "3847244",
      "title": "Dolly Parton - Live From London",
      "year": "2009"
+    },
+    {
+     "format": "CD, Compilation, Reissue",
+     "id": "3379108",
+     "title": "Various - California Dreamin': Smooth Jazz On A West Coast Trip",
+     "year": ""
     },
     {
      "format": "DVD, DVD-Video, CD",
@@ -379193,7 +380268,7 @@
      "year": "2012"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "qbrGa6JiJSI": {
@@ -379234,12 +380309,12 @@
      "year": "2016"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "qevkTn03Ebk": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "qhBN7Pdmh8E": {
@@ -379280,7 +380355,7 @@
      "year": "1975"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "rD8eigeJCmQ": {
@@ -379290,12 +380365,12 @@
   },
   "rG-M32STwgc": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "rIoJQU2yWgU": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "rceyXnfK4yo": {
@@ -379324,7 +380399,7 @@
      "year": "2019"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "rqCm-7y-C0Q": {
@@ -379365,7 +380440,7 @@
      "year": ""
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "ru3y80j2U84": {
@@ -379394,15 +380469,15 @@
     },
     {
      "format": "Vinyl, LP, Album",
-     "id": "14190240",
-     "title": "Sweetback - Sweetback",
-     "year": "2016"
-    },
-    {
-     "format": "Vinyl, LP, Album",
      "id": "1469013",
      "title": "Sweetback - Sweetback",
      "year": "1996"
+    },
+    {
+     "format": "Vinyl, LP, Album",
+     "id": "14190240",
+     "title": "Sweetback - Sweetback",
+     "year": "2016"
     },
     {
      "format": "CD, Album, Stereo",
@@ -379411,7 +380486,7 @@
      "year": "1996"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "s4RmzH2fxss": {
@@ -379427,6 +380502,12 @@
   "sEUC6nTi4wQ": {
    "candidates": [
     {
+     "format": "Vinyl, LP, Album",
+     "id": "380618",
+     "title": "Aerosmith - Toys In The Attic",
+     "year": "1975"
+    },
+    {
      "format": "Vinyl, 12\", 45 RPM",
      "id": "63337",
      "title": "Lhasa - The Attic",
@@ -379434,7 +380515,7 @@
     },
     {
      "format": "Vinyl, LP, Album",
-     "id": "380618",
+     "id": "6790493",
      "title": "Aerosmith - Toys In The Attic",
      "year": "1975"
     },
@@ -379445,19 +380526,13 @@
      "year": "2012"
     },
     {
-     "format": "Vinyl, LP, Album",
-     "id": "6790493",
-     "title": "Aerosmith - Toys In The Attic",
-     "year": "1975"
-    },
-    {
      "format": "Vinyl, 12\", 33 ⅓ RPM",
      "id": "3479542",
      "title": "Attic (7) - Attic",
      "year": "2012"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "sHjo1H0Qgp4": {
@@ -379467,7 +380542,7 @@
   },
   "sJ_DLAFA8G4": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "sLHhTLaNQPk": {
@@ -379485,16 +380560,16 @@
      "year": "1978"
     },
     {
-     "format": "CD, Compilation",
-     "id": "2190374",
-     "title": "Kirsty MacColl - The Best Of Kirsty MacColl",
-     "year": "2005"
-    },
-    {
      "format": "Vinyl, LP, Compilation",
      "id": "5037773",
      "title": "Kirsty MacColl - Kirsty MacColl",
      "year": "1985"
+    },
+    {
+     "format": "CD, Compilation",
+     "id": "2190374",
+     "title": "Kirsty MacColl - The Best Of Kirsty MacColl",
+     "year": "2005"
     },
     {
      "format": "Vinyl, LP",
@@ -379503,12 +380578,12 @@
      "year": "1989"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "sT2cw16wyjU": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "saEOJ1QgjTQ": {
@@ -379544,7 +380619,7 @@
      "year": "1997"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "sgBqhKsj7Pk": {
@@ -379568,7 +380643,7 @@
      "year": "1999"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "sz3yCLhflLY": {
@@ -379604,7 +380679,7 @@
      "year": ""
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "tA5tK1mthME": {
@@ -379640,12 +380715,12 @@
      "year": "2002"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "tAseTO7Zakc": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "tCdKa4rwA0Y": {
@@ -379667,12 +380742,12 @@
   },
   "td3eeWoqbwo": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "teJpnirEZLk": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "tez8njuL4vI": {
@@ -379723,7 +380798,7 @@
      "year": "2013"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "tvxahg7exzw": {
@@ -379759,12 +380834,12 @@
      "year": "1993"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "tyiz385rswk": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "uA8viNR3nl4": {
@@ -379784,7 +380859,7 @@
   },
   "uYht5hN4BfU": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "uZ-hsjrad30": {
@@ -379825,7 +380900,7 @@
      "year": "2002"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "uhqDytV0G8s": {
@@ -379855,13 +380930,13 @@
      "year": "2012"
     },
     {
-     "format": "DVD, DVD-Video",
-     "id": "1669275",
-     "title": "The Wildhearts - Live In The Studio ~ A Film By Tim Smith",
-     "year": "2008"
+     "format": "Vinyl, LP, Compilation",
+     "id": "5934157",
+     "title": "Various - Studio One Dancehall (Sir Coxsone In The Dance: The Foundation Sound)",
+     "year": "2014"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "ukoKJmF4Z4s": {
@@ -379894,7 +380969,7 @@
      "year": "1995"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "v2WO7Vl0Xr0": {
@@ -379952,7 +381027,7 @@
      "year": "1987"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "vN1FrI1XtSg": {
@@ -380005,7 +381080,7 @@
      "year": "1997"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "vPgA1bkk_Cg": {
@@ -380025,7 +381100,7 @@
   },
   "vxDuA4LNDHo": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "vzuci4sP4UI": {
@@ -380047,7 +381122,7 @@
      "year": ""
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "wBizu8vZTnY": {
@@ -380062,7 +381137,7 @@
   },
   "wMhhUWpGw6Q": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "wNtLNHUWJVc": {
@@ -380082,17 +381157,17 @@
   },
   "w_yiHdnnz3Y": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "wbWrTZenGFI": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "whYqGqh5Ngw": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "wqos2cr97o8": {
@@ -380102,12 +381177,12 @@
   },
   "wrpiccnV5Pk": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "wuNhZPzJ8Vw": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "wyWMYcY3Fm8": {
@@ -380117,17 +381192,17 @@
   },
   "x1nzy_KE00s": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "x2Dw4Je5jW0": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "x3K4jkd5Too": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "x3U1DHULYwI": {
@@ -380147,12 +381222,12 @@
   },
   "xIxwNZ7zC-4": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "xpchCfgnpvs": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "xqU2SXqcOYU": {
@@ -380188,12 +381263,12 @@
      "year": "2007"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "xvPAMv5p0p4": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "y8r-rO3s_oE": {
@@ -380213,7 +381288,7 @@
   },
   "yJ9IyOnBCdI": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "yR0Pzlck4CM": {
@@ -380249,32 +381324,32 @@
      "year": "1997"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "yd7LX1_sxvY": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "yiW4iMiruuo": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "yjis7IjjR8A": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "ylUjDmR5uY8": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "ymBDGLWWYdQ": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "yzC_43xtnB8": {
@@ -380310,7 +381385,7 @@
      "year": "1971"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "zGNXQe1yIoo": {
@@ -380345,23 +381420,23 @@
      "year": "1961"
     },
     {
-     "format": "Vinyl, LP, Album",
-     "id": "594302",
-     "title": "The Oscar Peterson Trio - The Trio (Live From Chicago)",
-     "year": "1961"
+     "format": "CD, Album",
+     "id": "1992734",
+     "title": "Peeping Tom (3) - Peeping Tom",
+     "year": "2006"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "zOZRQk1DvKU": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "zg1LFm3RIww": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "zid91y3abus": {
@@ -380407,24 +381482,24 @@
      "year": "1986"
     },
     {
-     "format": "CD, Single",
-     "id": "32478",
-     "title": "Kosheen - Catch",
-     "year": "2002"
-    },
-    {
      "format": "Vinyl, LP, Album",
      "id": "1062957",
      "title": "C.C. Catch - Catch The Catch",
      "year": "1986"
+    },
+    {
+     "format": "CD, Single",
+     "id": "32478",
+     "title": "Kosheen - Catch",
+     "year": "2002"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "zu8Tu2bwVIw": {
    "candidates": [],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "zw3HuS5mdrE": {
@@ -380460,7 +381535,7 @@
      "year": "2017"
     }
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-18",
    "release_id": null
   },
   "zx-9PrzzWyk": {
