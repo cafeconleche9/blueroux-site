@@ -41986,11 +41986,13 @@
     {
      "descriptions": [
       "LP",
-      "Album"
+      "Album",
+      "Reissue",
+      "Stereo"
      ],
      "name": "Vinyl",
      "qty": "1",
-     "text": "PR "
+     "text": "Presswell Pressing"
     }
    ],
    "release_id": "456789"
@@ -376674,7 +376676,7 @@
      "year": "2025"
     }
    ],
-   "date": "2026-11-20",
+   "date": "2026-12-20",
    "release_id": null
   },
   "QwcvFgq1f10": {
