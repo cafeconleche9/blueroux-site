@@ -51953,6 +51953,34 @@
    ],
    "release_id": "3252573"
   },
+  "2217410413": {
+   "date_added": "2026-12-20T22:47:04-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD",
+     "qty": "1"
+    }
+   ],
+   "release_id": "38853987"
+  },
+  "2217416066": {
+   "date_added": "2026-12-20T23:33:36-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "EP"
+     ],
+     "name": "CDr",
+     "qty": "1"
+    }
+   ],
+   "release_id": "39496746"
+  },
   "222869037": {
    "date_added": "2017-04-03T21:54:59-07:00",
    "folder_id": null,
@@ -285666,6 +285694,46 @@
    ],
    "year": 1988
   },
+  "38853987": {
+   "artists": [
+    {
+     "id": "16681717",
+     "name": "Holidays in United States"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/u8Ah6vcfddtrqGSIWwK6DwKlkEnFPSVlbOcYnoiYGxY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODUz/OTg3LTE3OTMxMTY2/MjktNDMwMy5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "38853987",
+   "labels": [
+    {
+     "catno": "HFR 032",
+     "id": "3883500",
+     "name": "Heartfelt Records"
+    }
+   ],
+   "notes": "Blue CD Variant (OG Release). Comes in standard jewel case with lyrics booklet.",
+   "released": "2026-10-00",
+   "styles": [
+    "Emo",
+    "Midwest Emo"
+   ],
+   "thumb": "https://i.discogs.com/gKfnXHipGob-xxIP1oYSqKAgHPOgXsfUzjxIuJLSn_4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODUz/OTg3LTE3OTMxMTY2/MjktNDMwMy5qcGVn.jpeg",
+   "title": "How to Count to Five",
+   "uri": "https://www.discogs.com/release/38853987-Holidays-in-United-States-How-to-Count-to-Five",
+   "videos": [],
+   "year": 2026
+  },
   "38878797": {
    "artists": [
     {
@@ -287893,6 +287961,56 @@
    "uri": "https://www.discogs.com/release/3948695-Brass-Knuckle-Bullies-BKB",
    "videos": [],
    "year": 2011
+  },
+  "39496746": {
+   "artists": [
+    {
+     "id": "18727323",
+     "name": "Cursory"
+    },
+    {
+     "id": "18727326",
+     "name": "Lascera"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/tPOT6HcMe2jIqqBwWRm3KPBNzFbWb9Poy9wYsxz3_cg/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDk2/NzQ2LTE3OTc4Mzg0/MDctNDIwMi5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "EP"
+     ],
+     "name": "CDr"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "39496746",
+   "labels": [
+    {
+     "catno": "none",
+     "id": "1818",
+     "name": "Not On Label"
+    }
+   ],
+   "notes": "Disc is a silver-faced CDr with no text",
+   "released": "2026",
+   "styles": [
+    "Screamo",
+    "Emo",
+    "Post-Hardcore"
+   ],
+   "thumb": "https://i.discogs.com/1i95UJStFFc_bYMqs-oGHzGuJHr_gELMCgIpDPqZXUk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDk2/NzQ2LTE3OTc4Mzg0/MDctNDIwMi5qcGVn.jpeg",
+   "title": "Split",
+   "uri": "https://www.discogs.com/release/39496746-Cursory-2-Lascera-Split",
+   "videos": [
+    "U1zBTq_HgsQ",
+    "mMrgdyuGXfM",
+    "WLOMwGUI37Q",
+    "wvcqZo-Ydss"
+   ],
+   "year": 2026
   },
   "3950462": {
    "artists": [
