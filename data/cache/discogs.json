@@ -2336,6 +2336,10 @@
    "name": "Jimmy White (21)",
    "profile": ""
   },
+  "18731702": {
+   "name": "Frances Henderson (3)",
+   "profile": ""
+  },
   "1907241": {
    "name": "Phono (7)",
    "profile": ""
@@ -9895,7 +9899,7 @@
      "qty": "1"
     }
    ],
-   "release_id": "9434864"
+   "release_id": "5260876"
   },
   "1099240163": {
    "date_added": "2022-08-08T12:04:11-07:00",
@@ -51980,6 +51984,35 @@
     }
    ],
    "release_id": "39496746"
+  },
+  "2217689329": {
+   "date_added": "2026-12-21T15:14:46-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Stereo"
+     ],
+     "name": "Vinyl",
+     "qty": "1"
+    }
+   ],
+   "release_id": "8500294"
+  },
+  "2217721266": {
+   "date_added": "2026-12-21T17:29:00-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CDr",
+     "qty": "1"
+    }
+   ],
+   "release_id": "39505322"
   },
   "222869037": {
    "date_added": "2017-04-03T21:54:59-07:00",
@@ -288052,6 +288085,88 @@
    ],
    "year": 1971
   },
+  "39505322": {
+   "artists": [
+    {
+     "id": "7844051",
+     "name": "Elco"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/NEkqea5tjRo-a3YuUhAKJ0RR6Dsgmp_DiG-_2v-Xu6E/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTA1/MzIyLTE3OTc5MDIx/MjAtODQxNS5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CDr"
+    }
+   ],
+   "genres": [
+    "Hip Hop"
+   ],
+   "id": "39505322",
+   "labels": [
+    {
+     "catno": "none",
+     "id": "4834136",
+     "name": "Not On Label (Elco (4) Self-released)"
+    }
+   ],
+   "notes": "CDr with no artwork or text on disc face\n\nTracklist on the rear insert does not reflect the actual audio on the disc. 'Pay The Piper' and one version of 'Floss Day' are not present, while the track 'Northwest High' is included but not listed.",
+   "released": "",
+   "styles": [
+    "Gangsta",
+    "Conscious"
+   ],
+   "thumb": "https://i.discogs.com/J_C00iGHCvrqqC5iR96NdxGTjBTkg-9HBbb1GLIbdqE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTA1/MzIyLTE3OTc5MDIx/MjAtODQxNS5qcGVn.jpeg",
+   "title": "Classified",
+   "uri": "https://www.discogs.com/release/39505322-Elco-4-Classified",
+   "videos": [],
+   "year": 0
+  },
+  "39505850": {
+   "artists": [
+    {
+     "id": "18731702",
+     "name": "Frances Henderson"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/rFFsJEVZjj116Yux5IXXvMuXvR-Stg4d8tFLxgCK2C4/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTA1/ODUwLTE3OTc5MDgz/NDctNzU5Mi5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Funk / Soul"
+   ],
+   "id": "39505850",
+   "labels": [
+    {
+     "catno": "none",
+     "id": "1818",
+     "name": "Not On Label"
+    }
+   ],
+   "notes": "",
+   "released": "1976",
+   "styles": [
+    "Gospel"
+   ],
+   "thumb": "https://i.discogs.com/SanBb-7UYVbg7OpvSbFjcCtborg74HRWJ6dSjtdfZRU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTA1/ODUwLTE3OTc5MDgz/NDctNzU5Mi5qcGVn.jpeg",
+   "title": "Jesus Is All The World To Me",
+   "uri": "https://www.discogs.com/release/39505850-Frances-Henderson-3-Jesus-Is-All-The-World-To-Me",
+   "videos": [
+    "4qP87Oi7MbI"
+   ],
+   "year": 1976
+  },
   "3950900": {
    "artists": [
     {
@@ -312306,6 +312421,68 @@
     "3BbjbDE_T9s"
    ],
    "year": 1976
+  },
+  "5260876": {
+   "artists": [
+    {
+     "id": "2512457",
+     "name": "Jimmy Heath Quintet"
+    },
+    {
+     "id": "30184",
+     "name": "Kenny Burrell"
+    },
+    {
+     "id": "252308",
+     "name": "Wynton Kelly"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/J_iR-drw7yKVv7vpiPr76FmCp1aaspqArgI7XbxCZ_A/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNjA4/NzYtMTYwNTMxOTUx/Mi0zMDk5LmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album",
+      "Stereo"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Jazz"
+   ],
+   "id": "5260876",
+   "labels": [
+    {
+     "catno": "RS 9486",
+     "id": "34094",
+     "name": "Riverside Records"
+    },
+    {
+     "catno": "9486",
+     "id": "34094",
+     "name": "Riverside Records"
+    }
+   ],
+   "notes": "Black label with silver print, \"Orpheum Productions Inc. New York City\" at bottom.  \"Stereophonic\" at top.\n\nFirst catalog number as shown on labels.  Second catalog as shown on jacket (front, back and spine).",
+   "released": "1966",
+   "styles": [
+    "Hard Bop"
+   ],
+   "thumb": "https://i.discogs.com/u7slnp-3wnJbtjqQIArWZX2R37xg_stIimylqQcFM-U/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNjA4/NzYtMTYwNTMxOTUx/Mi0zMDk5LmpwZWc.jpeg",
+   "title": "On The Trail",
+   "uri": "https://www.discogs.com/release/5260876-Jimmy-Heath-Quintet-Featuring-Kenny-Burrell-And-Wynton-Kelly-On-The-Trail",
+   "videos": [
+    "AdaGzVYrulo",
+    "kxy3iB0T0Is",
+    "GtF9ZBfxPNU",
+    "ZxkRn7l0kyc",
+    "-YN-T4X8_Qc",
+    "9qmAzFeaJ7Q",
+    "R-swDNigxjk"
+   ],
+   "year": 1966
   },
   "5264404": {
    "artists": [
@@ -357517,6 +357694,44 @@
    ],
    "year": 2016
   },
+  "8500294": {
+   "artists": [
+    {
+     "id": "5041156",
+     "name": "College Of Idaho Stage Band"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/UEF2JNFjHHhCUxDMoFvgX1WRChIlQdF5vtdcY9t8Sfg/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MDAy/OTQtMTQ2Mjg2MTIy/Mi0xNTU2LmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Stereo"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Pop"
+   ],
+   "id": "8500294",
+   "labels": [
+    {
+     "catno": "Z 25151",
+     "id": "466971",
+     "name": "Recorded Publications Company"
+    }
+   ],
+   "notes": "",
+   "released": "1972",
+   "styles": [],
+   "thumb": "https://i.discogs.com/jukdgEwufhLFTIPs9Dc-rv7w0cXb3BcMUKeWl6Cb8eE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1MDAy/OTQtMTQ2Mjg2MTIy/Mi0xNTU2LmpwZWc.jpeg",
+   "title": "Hush '72",
+   "uri": "https://www.discogs.com/release/8500294-College-Of-Idaho-Stage-Band-Hush-72",
+   "videos": [],
+   "year": 1972
+  },
   "8502307": {
    "artists": [
     {
@@ -374085,6 +374300,11 @@
    ],
    "date": "2026-12-18",
    "release_id": null
+  },
+  "4qP87Oi7MbI": {
+   "candidates": [],
+   "date": "2026-12-22",
+   "release_id": "39505850"
   },
   "548usdySgIA": {
    "candidates": [],
