@@ -33481,24 +33481,6 @@
    ],
    "release_id": "32764089"
   },
-  "1890918762": {
-   "date_added": "2025-01-07T12:03:15-08:00",
-   "folder_id": null,
-   "formats": [
-    {
-     "descriptions": [
-      "Album",
-      "Club Edition",
-      "Reissue",
-      "Remastered"
-     ],
-     "name": "CD",
-     "qty": "1",
-     "text": "SMB"
-    }
-   ],
-   "release_id": "30226118"
-  },
   "1890919584": {
    "date_added": "2025-01-07T12:03:57-08:00",
    "folder_id": null,
@@ -52013,6 +51995,35 @@
     }
    ],
    "release_id": "39505322"
+  },
+  "2218004047": {
+   "date_added": "2026-12-22T12:43:30-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album"
+     ],
+     "name": "Vinyl",
+     "qty": "1"
+    }
+   ],
+   "release_id": "39505850"
+  },
+  "2218128308": {
+   "date_added": "2026-12-22T22:24:24-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD",
+     "qty": "1"
+    }
+   ],
+   "release_id": "39516983"
   },
   "222869037": {
    "date_added": "2017-04-03T21:54:59-07:00",
@@ -94491,6 +94502,10 @@
    "name": "E.U.A.",
    "profile": ""
   },
+  "126628": {
+   "name": "Dookie Records",
+   "profile": "American record label specializing in tap dance music."
+  },
   "1272336": {
    "name": "Cosmic Child Innovations",
    "profile": ""
@@ -97973,6 +97988,10 @@
   },
   "4818670": {
    "name": "Jimmy White Ministries",
+   "profile": ""
+  },
+  "4834136": {
+   "name": "Not On Label (Elco (4) Self-released)",
    "profile": ""
   },
   "488293": {
@@ -288209,6 +288228,47 @@
    ],
    "year": 1998
   },
+  "39516983": {
+   "artists": [
+    {
+     "id": "18736979",
+     "name": "Soma"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/g7kd6yitrQ_70Y3UATkO4MItWHmw8XXwE-0m3sScEEA/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTE2/OTgzLTE3OTgwMDcw/NTItODAyNi5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Funk / Soul",
+    "Pop"
+   ],
+   "id": "39516983",
+   "labels": [
+    {
+     "catno": "none",
+     "id": "4835537",
+     "name": "Not On Label (Soma (127) Self-released)"
+    }
+   ],
+   "notes": "",
+   "released": "",
+   "styles": [
+    "Indie Pop",
+    "Contemporary R&B"
+   ],
+   "thumb": "https://i.discogs.com/buSFLe-82NU_FT8W1xbUVZyTilp8ipfJvW9E7CElIX4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTE2/OTgzLTE3OTgwMDcw/NTItODAyNi5qcGVn.jpeg",
+   "title": "Not Enough Love",
+   "uri": "https://www.discogs.com/release/39516983-Soma-127-Not-Enough-Love",
+   "videos": [],
+   "year": 0
+  },
   "3952336": {
    "artists": [
     {
@@ -329132,6 +329192,48 @@
     "UniZd4Md8KU"
    ],
    "year": 1967
+  },
+  "6250978": {
+   "artists": [
+    {
+     "id": "355",
+     "name": "Unknown Artist"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/4WFIhzFNL49tF_gzUizMH6ADO1LwG6oDEVUb6W6ymQQ/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNTA5/NzgtMTc5ODAwNzI2/Ny02MDQ0LmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "7\"",
+      "33 ⅓ RPM"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Jazz",
+    "Pop",
+    "Children's"
+   ],
+   "id": "6250978",
+   "labels": [
+    {
+     "catno": "255",
+     "id": "126628",
+     "name": "Dookie Records"
+    }
+   ],
+   "notes": "Dance instruction",
+   "released": "",
+   "styles": [],
+   "thumb": "https://i.discogs.com/VC4f1X5im1_nHrZP2qHuN9VjrZWjDKZmpNo76iUpcH0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNTA5/NzgtMTc5ODAwNzI2/Ny02MDQ0LmpwZWc.jpeg",
+   "title": "The Bulldog On The Bank / High Hopes",
+   "uri": "https://www.discogs.com/release/6250978-Unknown-Artist-The-Bulldog-On-The-Bank-High-Hopes",
+   "videos": [
+    "G90_UqLsQZ0"
+   ],
+   "year": 0
   },
   "6253376": {
    "artists": [
@@ -375537,6 +375639,11 @@
    "date": "2026-12-18",
    "release_id": null
   },
+  "G90_UqLsQZ0": {
+   "candidates": [],
+   "date": "2026-12-23",
+   "release_id": "6250978"
+  },
   "GCOI8lXA1Zk": {
    "candidates": [
     {
@@ -378711,7 +378818,7 @@
      "year": "1987"
     }
    ],
-   "date": "2026-11-23",
+   "date": "2026-12-23",
    "release_id": null
   },
   "cYvW8Cc-fFM": {
