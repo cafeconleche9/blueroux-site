@@ -2340,6 +2340,10 @@
    "name": "Frances Henderson (3)",
    "profile": ""
   },
+  "18736979": {
+   "name": "Soma (127)",
+   "profile": ""
+  },
   "1907241": {
    "name": "Phono (7)",
    "profile": ""
@@ -4552,6 +4556,10 @@
    "name": "Darlene Merenick",
    "profile": ""
   },
+  "7676849": {
+   "name": "CMMNWLTH",
+   "profile": ""
+  },
   "7681405": {
    "name": "Sirius (46)",
    "profile": ""
@@ -4686,6 +4694,10 @@
   },
   "7960272": {
    "name": "Mike Marshall (17)",
+   "profile": ""
+  },
+  "7971089": {
+   "name": "Nena Leal",
    "profile": ""
   },
   "8005376": {
@@ -25567,11 +25579,12 @@
     {
      "descriptions": [
       "LP",
-      "Album"
+      "Album",
+      "Stereo"
      ],
      "name": "Vinyl",
      "qty": "1",
-     "text": "Gatefold"
+     "text": "Gatefold, Indianapolis Pressing"
     }
    ],
    "release_id": "1437541"
@@ -52025,6 +52038,187 @@
    ],
    "release_id": "39516983"
   },
+  "2218495245": {
+   "date_added": "2026-12-23T21:03:46-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "Cassette",
+     "qty": "1"
+    }
+   ],
+   "release_id": "39527258"
+  },
+  "2218499250": {
+   "date_added": "2026-12-23T21:35:04-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "Compilation"
+     ],
+     "name": "Cassette",
+     "qty": "1"
+    }
+   ],
+   "release_id": "6898102"
+  },
+  "2218500381": {
+   "date_added": "2026-12-23T21:44:58-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "Cassette",
+     "qty": "1"
+    }
+   ],
+   "release_id": "13620991"
+  },
+  "2218500815": {
+   "date_added": "2026-12-23T21:49:17-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "Cassette",
+     "qty": "1"
+    }
+   ],
+   "release_id": "10453383"
+  },
+  "2218500968": {
+   "date_added": "2026-12-23T21:51:03-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [],
+     "name": "Cassette",
+     "qty": "1"
+    }
+   ],
+   "release_id": "8734957"
+  },
+  "2218502165": {
+   "date_added": "2026-12-23T22:02:27-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "Cassette",
+     "qty": "1"
+    }
+   ],
+   "release_id": "4793665"
+  },
+  "2218504760": {
+   "date_added": "2026-12-23T22:26:50-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "Album",
+      "Reissue"
+     ],
+     "name": "Cassette",
+     "qty": "1",
+     "text": "Dolby HX Pro"
+    }
+   ],
+   "release_id": "3190578"
+  },
+  "2218504798": {
+   "date_added": "2026-12-23T22:27:08-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [],
+     "name": "Cassette",
+     "qty": "1"
+    }
+   ],
+   "release_id": "11367161"
+  },
+  "2218504873": {
+   "date_added": "2026-12-23T22:27:48-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "Stereo"
+     ],
+     "name": "Cassette",
+     "qty": "1"
+    }
+   ],
+   "release_id": "18350881"
+  },
+  "2218505378": {
+   "date_added": "2026-12-23T22:32:43-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "Cassette",
+     "qty": "1"
+    }
+   ],
+   "release_id": "11146573"
+  },
+  "2218510825": {
+   "date_added": "2026-12-23T23:29:01-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "Cassette",
+     "qty": "1"
+    }
+   ],
+   "release_id": "39527459"
+  },
+  "2218511006": {
+   "date_added": "2026-12-23T23:31:10-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "Album",
+      "Reissue"
+     ],
+     "name": "Cassette",
+     "qty": "1"
+    }
+   ],
+   "release_id": "39527474"
+  },
+  "2218512422": {
+   "date_added": "2026-12-23T23:44:38-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD",
+     "qty": "1"
+    }
+   ],
+   "release_id": "112605"
+  },
   "222869037": {
    "date_added": "2017-04-03T21:54:59-07:00",
    "folder_id": null,
@@ -67439,21 +67633,6 @@
     }
    ],
    "release_id": "10730983"
-  },
-  "514157391": {
-   "date_added": "2020-10-09T23:23:29-07:00",
-   "folder_id": null,
-   "formats": [
-    {
-     "descriptions": [
-      "LP",
-      "Album"
-     ],
-     "name": "Vinyl",
-     "qty": "1"
-    }
-   ],
-   "release_id": "712850"
   },
   "514195586": {
    "date_added": "2020-10-10T04:03:54-07:00",
@@ -94762,6 +94941,10 @@
    "name": "Not On Label (The Valentine Failures Self-released)",
    "profile": ""
   },
+  "1551151": {
+   "name": "Leal Ministries",
+   "profile": ""
+  },
   "1557542": {
    "name": "Monarch II Records",
    "profile": "Likely tied in with Dick Marsh."
@@ -95017,6 +95200,10 @@
   "1773496": {
    "name": "VMR (3)",
    "profile": "USA various artists releases label.\r\nVMR = Victory Music Revue"
+  },
+  "1773936": {
+   "name": "Not On Label (CMMNWLTH Self-released)",
+   "profile": ""
   },
   "177555": {
    "name": "Blue Dolphin",
@@ -97992,6 +98179,10 @@
   },
   "4834136": {
    "name": "Not On Label (Elco (4) Self-released)",
+   "profile": ""
+  },
+  "4835537": {
+   "name": "Not On Label (Soma (127) Self-released)",
    "profile": ""
   },
   "488293": {
@@ -103208,6 +103399,48 @@
     "8_O4J3nBL8k"
    ],
    "year": 1965
+  },
+  "10453383": {
+   "artists": [
+    {
+     "id": "2738607",
+     "name": "Edward Kamau Brathwaite"
+    }
+   ],
+   "country": "UK",
+   "cover": "https://i.discogs.com/3KP0_WIqyBg5O5sIuu_xgn4c-RGmbIwscScwOXOKWeM/rs:fit/g:sm/q:90/h:600/w:364/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDUz/MzgzLTE0OTc3NDMz/NzMtMzI2MC5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "Cassette"
+    }
+   ],
+   "genres": [
+    "Non-Music"
+   ],
+   "id": "10453383",
+   "labels": [
+    {
+     "catno": "KPLPC 1183",
+     "id": "645373",
+     "name": "Argo"
+    }
+   ],
+   "notes": "",
+   "released": "",
+   "styles": [
+    "Poetry"
+   ],
+   "thumb": "https://i.discogs.com/NBVaMVv8ZveRMeD_SPit7g4g0fw2GEdN6E2WiDNonP8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDUz/MzgzLTE0OTc3NDMz/NzMtMzI2MC5qcGVn.jpeg",
+   "title": "Masks",
+   "uri": "https://www.discogs.com/release/10453383-Edward-Brathwaite-Masks",
+   "videos": [
+    "dilCGauC7W4",
+    "oi2vJ0PxNqY"
+   ],
+   "year": 0
   },
   "1045500": {
    "artists": [
@@ -111127,6 +111360,49 @@
    ],
    "year": 1970
   },
+  "11146573": {
+   "artists": [
+    {
+     "id": "1575934",
+     "name": "Masters Of Meian-Ryu, Kimpu-Ryu, Tozan-Ryu And Kikusi-Ryu"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/wOR2Qt1p6oX0WL8vLb4T9u8i-TnXj43aBm6FjQlHxKI/rs:fit/g:sm/q:90/h:600/w:389/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTQ2/NTczLTE1MTA2OTk4/NDktODY3NS5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "Cassette"
+    }
+   ],
+   "genres": [
+    "Classical",
+    "Folk, World, & Country"
+   ],
+   "id": "11146573",
+   "labels": [
+    {
+     "catno": "LLCT 7176",
+     "id": "72976",
+     "name": "Lyrichord"
+    }
+   ],
+   "notes": "Different from the other tape release, this one has a white shell with blue lettering",
+   "released": "",
+   "styles": [
+    "Early",
+    "Folk"
+   ],
+   "thumb": "https://i.discogs.com/1hnAcXz4ucHCwmlsr02V6wmj6QJMtN5L6hWTTdtnF9Q/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTQ2/NTczLTE1MTA2OTk4/NDktODY3NS5qcGVn.jpeg",
+   "title": "Japanese Masterpieces For The Shakuhachi",
+   "uri": "https://www.discogs.com/release/11146573-Masters-Of-Meian-Ryu-Kimpu-Ryu-Tozan-Ryu-And-Kikusi-Ryu-Japanese-Masterpieces-For-The-Shakuhachi",
+   "videos": [
+    "D1eEmNp_xZs"
+   ],
+   "year": 0
+  },
   "11147984": {
    "artists": [
     {
@@ -112616,6 +112892,68 @@
    ],
    "year": 1997
   },
+  "112605": {
+   "artists": [
+    {
+     "id": "39827",
+     "name": "3rd Bass"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/_Q2-IvGiOSm7nZGhJvnO0UTE-Wh-zRjHINdGw29y9l8/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjYw/NS0wMDEuanBn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Hip Hop"
+   ],
+   "id": "112605",
+   "labels": [
+    {
+     "catno": "CK 45415",
+     "id": "4241",
+     "name": "Def Jam Recordings"
+    },
+    {
+     "catno": "CK 45415",
+     "id": "1866",
+     "name": "Columbia"
+    }
+   ],
+   "notes": "Assorted samples:\nTrack 1 is an uncredited sample of \"Good Old Days\" by Leroy Shield\nTrack 2 has an uncredited sample of \"Spinning Wheel\" by Blood, Sweat & Tears\nTrack 4 has an uncredited sample of \"Think\" by Aretha Franklin\nTrack 6 has an uncredited sample of \"Pump Up The Volume\" by M|A|R|R|S\nTrack 8 has an uncredited sample of \"Rise\" by Herb Alpert\nTrack 9 has an uncredited sample of a sample from \"Rubber Ring\" by The Smiths\nTrack 11 has uncredited samples of \"Love Is Alive\" and \"Dream Weaver\" by Gary Wright\nTrack 16 has an uncredited sample of \"Way Down In The Hole\" by Tom Waits.\nTrack 17 has an uncredited sample of \"Best Of My Love\" by The Emotions\nTrack 18 has uncredited samples of \"Time\" by Pink Floyd, \"The Bird\" by The Time and \"Time To Get Ill\" by Beastie Boys\nTrack 20 has a sample of Abbott & Costello\nTrack 21 has an uncredited sample of \"Never Let Me Down Again\" by Depeche Mode\n\nPrinted in U.S.A.",
+   "released": "1989",
+   "styles": [
+    "Conscious",
+    "Boom Bap"
+   ],
+   "thumb": "https://i.discogs.com/UAbfqudY6bykekadij_SNYWF7VsQZ0ofJGh4iT2VV9I/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjYw/NS0wMDEuanBn.jpeg",
+   "title": "The Cactus Cee/D (The Cactus Album)",
+   "uri": "https://www.discogs.com/release/112605-3rd-Bass-The-Cactus-CeeD-The-Cactus-Album",
+   "videos": [
+    "iFDaQpcDDyI",
+    "PFm6pAE-eCY",
+    "QYp28tEAVvs",
+    "eQJ0OfW_qr4",
+    "eeB0hLlOW1I",
+    "oYDKXjlX2mw",
+    "NK0F1sgtRgU",
+    "UwvMgZfsD3Q",
+    "jGHCXRcZTzE",
+    "-YOuXDG6EHE",
+    "5mJlcW3X4PQ",
+    "otKVyCllBFQ",
+    "fN02UKVNFH0",
+    "5bdIBUwglqU",
+    "ctT3DJRD1hE",
+    "BRJsZVViabQ"
+   ],
+   "year": 1989
+  },
   "1127269": {
    "artists": [
     {
@@ -113752,6 +114090,49 @@
     "dYNLGBlFU74"
    ],
    "year": 1987
+  },
+  "11367161": {
+   "artists": [
+    {
+     "id": "511171",
+     "name": "Riley Lee"
+    },
+    {
+     "id": "282227",
+     "name": "Ralph Samuelson"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/k9czYTcHz8J6mDs7uLCnk4F_f8r9Gx496ogaS7dpG6Q/rs:fit/g:sm/q:90/h:600/w:387/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzY3/MTYxLTE1MTUwNTg1/ODEtMjM4Ny5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [],
+     "name": "Cassette"
+    }
+   ],
+   "genres": [
+    "Classical",
+    "Folk, World, & Country"
+   ],
+   "id": "11367161",
+   "labels": [
+    {
+     "catno": "LLCT 7386",
+     "id": "72976",
+     "name": "Lyrichord"
+    }
+   ],
+   "notes": "",
+   "released": "",
+   "styles": [
+    "Early",
+    "Folk"
+   ],
+   "thumb": "https://i.discogs.com/7clBMc6qgoJkViB2Ch5Pov2TRrfpR0jvYphyTwRJ4Mo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzY3/MTYxLTE1MTUwNTg1/ODEtMjM4Ny5qcGVn.jpeg",
+   "title": "Japanese Traditional Music For Two Shakuhachi",
+   "uri": "https://www.discogs.com/release/11367161-Riley-Kelly-Lee-And-Ralph-Samuelson-Japanese-Traditional-Music-For-Two-Shakuhachi",
+   "videos": [],
+   "year": 0
   },
   "11370181": {
    "artists": [
@@ -137624,6 +138005,51 @@
     "l4SH3a3ilaM"
    ],
    "year": 2001
+  },
+  "13620991": {
+   "artists": [
+    {
+     "id": "402291",
+     "name": "Larry Karush"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/hMbMRXHBFx0zFSuP-HZTDShN8zkFCz8XnkPfk2_ePeM/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjIw/OTkxLTE1NTc2Nzk1/NjItNTc1Ny5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "Cassette"
+    }
+   ],
+   "genres": [
+    "Jazz",
+    "Folk, World, & Country"
+   ],
+   "id": "13620991",
+   "labels": [
+    {
+     "catno": "H-305",
+     "id": "97271",
+     "name": "Music Of The World"
+    }
+   ],
+   "notes": "",
+   "released": "1988",
+   "styles": [],
+   "thumb": "https://i.discogs.com/l1F2RWD41bBf8RP2lGGMBtyG9HQ9oesZz8dZNbT00-0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjIw/OTkxLTE1NTc2Nzk1/NjItNTc1Ny5qcGVn.jpeg",
+   "title": "Piano Crossroads",
+   "uri": "https://www.discogs.com/release/13620991-Larry-Karush-Piano-Crossroads",
+   "videos": [
+    "eMr3AO49S_4",
+    "CiNS1NB4YDU",
+    "zA-P-JdMlF8",
+    "9rn_RYd9su4",
+    "-oWMSdh3YOQ",
+    "KtZV5P1LEjk"
+   ],
+   "year": 1988
   },
   "13622611": {
    "artists": [
@@ -177120,6 +177546,52 @@
     "QjXl1XxKNMs",
     "304DKO4fnmE",
     "8JjlnXL5iN8"
+   ],
+   "year": 1991
+  },
+  "18350881": {
+   "artists": [
+    {
+     "id": "921104",
+     "name": "K.R.T. Wasitodipuro"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/8IDdJJFF0pnh0h3mPonhh3lK67BDcmwmS8HuveyMujU/rs:fit/g:sm/q:90/h:600/w:378/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzUw/ODgxLTE2MTg3NDcx/MjktOTc5NC5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Stereo"
+     ],
+     "name": "Cassette"
+    }
+   ],
+   "genres": [
+    "Classical",
+    "Folk, World, & Country"
+   ],
+   "id": "18350881",
+   "labels": [
+    {
+     "catno": "72044-4",
+     "id": "146599",
+     "name": "Elektra Nonesuch"
+    }
+   ],
+   "notes": "Copyright 1991, Elektra Entertainment, a division of Warner Communication, Inc.\n\nRecorded on January 10, 1971 in the great reception hall, or pendopo, of the Pura Paku Alaman in Jogyakarta, by kind permission of His Highness Paku Alam VIII.  The occasion was a radio broadcast in honor of his birthday, celebrated every thirty-five days according to the Javanese calendar.",
+   "released": "1991",
+   "styles": [
+    "Gamelan"
+   ],
+   "thumb": "https://i.discogs.com/6IoxjgrJlRw8V_1AzusbgbI3PcjsktKHQ6eCcwCfjuo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzUw/ODgxLTE2MTg3NDcx/MjktOTc5NC5qcGVn.jpeg",
+   "title": "Javanese Court Gamelan From The Pura Paku Alaman, Jogyakarta",
+   "uri": "https://www.discogs.com/release/18350881-KRT-Wasitodipuro-Javanese-Court-Gamelan-From-The-Pura-Paku-Alaman-Jogyakarta",
+   "videos": [
+    "hREZX8r94Do",
+    "_u-JI48m3GQ",
+    "rxVQsOjJlF4",
+    "FLrNKTmCVpA",
+    "tFFs81tAQhw"
    ],
    "year": 1991
   },
@@ -250141,6 +250613,54 @@
    ],
    "year": 2001
   },
+  "3190578": {
+   "artists": [
+    {
+     "id": "585567",
+     "name": "Kohachiro Miyata"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/_NiFQwWaXo3b5MOjpObOkrSEaktCCetX-2xkTAKhWEI/rs:fit/g:sm/q:90/h:600/w:379/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxOTA1/NzgtMTQ1NzgzMDM2/Ni0zMDY1LnBuZw.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album",
+      "Reissue"
+     ],
+     "name": "Cassette"
+    }
+   ],
+   "genres": [
+    "Classical",
+    "Folk, World, & Country"
+   ],
+   "id": "3190578",
+   "labels": [
+    {
+     "catno": "9 72076-4",
+     "id": "146599",
+     "name": "Elektra Nonesuch"
+    },
+    {
+     "catno": "72076-4",
+     "id": "146599",
+     "name": "Elektra Nonesuch"
+    }
+   ],
+   "notes": "Side A: 16:32\nSide B: 17:12\n\nMastered at Masterdisk Corp.\n\nCover art/Egrets in a Tree at Night by Watanabe Seiti (1851-1918), Metropolitan Museum of Art (gift in memory of Charles Stewart Smith, 1914). Used by permission.\n\nSpecial thanks to the Performing Arts Program of the Asia Society and its director, Beate Gordon, for aid and advice in the preparation of this recording.\n\nIssued with printed liner notes on a standard J-card insert.\n\nCatalog number on spine: 9 72076-4\nCatalog number on cassette: 72076-4\n\nElektra/Asylum/Nonesuch Records, a division of Warner Communications Inc.\n℗ & © 1977 Elektra/Asylum/Nonesuch Records for the US and WEA International Inc. for the world outside of the US\nPrinted and made in the USA.",
+   "released": "",
+   "styles": [
+    "Early"
+   ],
+   "thumb": "https://i.discogs.com/nFmCEQJUte6v9YLAfFj0gopvvQTa1WRhZU44IR3v84Q/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxOTA1/NzgtMTQ1NzgzMDM2/Ni0zMDY1LnBuZw.jpeg",
+   "title": "Shakuhachi (The Japanese Flute)",
+   "uri": "https://www.discogs.com/release/3190578-Kōhachiro-Miyata-Shakuhachi-The-Japanese-Flute",
+   "videos": [
+    "miUKO5g0ONk"
+   ],
+   "year": 0
+  },
   "31910170": {
    "artists": [
     {
@@ -288304,6 +288824,173 @@
    ],
    "year": 1988
   },
+  "39527258": {
+   "artists": [
+    {
+     "id": "5917353",
+     "name": "The Vuarnettes"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/zPAjXLQGKRdKjomhyPjlZbcTYPUKq1njFx81FjneZn4/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTI3/MjU4LTE3OTgwODgw/MTYtNTYxMC5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "Cassette"
+    }
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "id": "39527258",
+   "labels": [
+    {
+     "catno": "none",
+     "id": "1296425",
+     "name": "Powder Puff Records"
+    }
+   ],
+   "notes": "",
+   "released": "1988",
+   "styles": [
+    "Rock & Roll",
+    "New Wave",
+    "Novelty",
+    "Vocal"
+   ],
+   "thumb": "https://i.discogs.com/3tV_kJvICyV7tvaVmgtZ4eBocekJvOlf8ZU62mIzwtQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTI3/MjU4LTE3OTgwODgw/MTYtNTYxMC5qcGVn.jpeg",
+   "title": "Out To Lunch",
+   "uri": "https://www.discogs.com/release/39527258-The-Vuarnettes-Out-To-Lunch",
+   "videos": [],
+   "year": 1988
+  },
+  "39527459": {
+   "artists": [
+    {
+     "id": "2154564",
+     "name": "Ken Medema"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/peKp9cyt4eZIRyJdn6MaEup4VDvb-9yXHm3SjsSSxso/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTI3/NDU5LTE3OTgwOTcy/MzQtNDE5MS5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "Cassette"
+    }
+   ],
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "id": "39527459",
+   "labels": [
+    {
+     "catno": "BPM1002CS",
+     "id": "858735",
+     "name": "Brier Patch Music, Inc."
+    }
+   ],
+   "notes": "",
+   "released": "1986",
+   "styles": [
+    "Gospel"
+   ],
+   "thumb": "https://i.discogs.com/9JVTJJyB4xopmuBT0OU9JQZLxNh52jO7DwXKqREzHIg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTI3/NDU5LTE3OTgwOTcy/MzQtNDE5MS5qcGVn.jpeg",
+   "title": "Flying Upside Down",
+   "uri": "https://www.discogs.com/release/39527459-Ken-Medema-Flying-Upside-Down",
+   "videos": [
+    "Xa-_OJTOCcs"
+   ],
+   "year": 1986
+  },
+  "39527474": {
+   "artists": [
+    {
+     "id": "1220683",
+     "name": "Bayanihan Philippine Dance Company"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/Ml4L97LDjstrDHQCDo7f8H2h4hAWyY14PQCSBsr_528/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTI3/NDc0LTE3OTgwOTc0/NjMtOTg4NC5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album",
+      "Reissue"
+     ],
+     "name": "Cassette"
+    }
+   ],
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "id": "39527474",
+   "labels": [
+    {
+     "catno": "51322",
+     "id": "80830",
+     "name": "Monitor Records"
+    }
+   ],
+   "notes": "The music and sounds on this recording were taped during actual performance of the dances in the studios of the Manila Broadcasting Company on August 17, 1959.",
+   "released": "",
+   "styles": [
+    "Philippine Classical"
+   ],
+   "thumb": "https://i.discogs.com/r8SA966c5pNctmRWxtd21W2cPxqvhPtLLrbaqHXt2Kc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTI3/NDc0LTE3OTgwOTc0/NjMtOTg4NC5qcGVn.jpeg",
+   "title": "Monitor Presents Bayanihan Philippine Dance Company",
+   "uri": "https://www.discogs.com/release/39527474-Bayanihan-Philippine-Dance-Company-Monitor-Presents-Bayanihan-Philippine-Dance-Company",
+   "videos": [
+    "LCGkPksqN-g",
+    "0ZF6ykIY9OM"
+   ],
+   "year": 0
+  },
+  "39528122": {
+   "artists": [
+    {
+     "id": "7971089",
+     "name": "Nena Leal"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/O4NMLvrb2Kg8wvCCiLXYY1D66Bsu4gHZzugoejmpTvg/rs:fit/g:sm/q:90/h:576/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTI4/MTIyLTE3OTgwOTkz/NDItMTkyNy5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [],
+     "name": "Cassette"
+    }
+   ],
+   "genres": [
+    "Latin",
+    "Pop"
+   ],
+   "id": "39528122",
+   "labels": [
+    {
+     "catno": "none",
+     "id": "1551151",
+     "name": "Leal Ministries"
+    }
+   ],
+   "notes": "",
+   "released": "",
+   "styles": [
+    "Ballad"
+   ],
+   "thumb": "https://i.discogs.com/6x1jbZ29rmAYGl2mT271X1u6abfCpWIdDG6DBFc5mY4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTI4/MTIyLTE3OTgwOTkz/NDItMTkyNy5qcGVn.jpeg",
+   "title": "Bendicion Nupcial",
+   "uri": "https://www.discogs.com/release/39528122-Nena-Leal-Bendicion-Nupcial",
+   "videos": [
+    "1RHqqNXNvxg"
+   ],
+   "year": 0
+  },
   "3953593": {
    "artists": [
     {
@@ -304153,6 +304840,43 @@
     "sYzx4s2bGz0"
    ],
    "year": 2000
+  },
+  "4793665": {
+   "artists": [
+    {
+     "id": "2458990",
+     "name": "Tani Senzan"
+    }
+   ],
+   "country": "Canada",
+   "cover": "https://i.discogs.com/_Q4K31QhQR1HDtxbTs_sKMTIRe-VZjr0jDjYzUD0Tts/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3OTM2/NjUtMTU3NjUwODk2/NS05NTk4LmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "Cassette"
+    }
+   ],
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "id": "4793665",
+   "labels": [
+    {
+     "catno": "WMS 102",
+     "id": "61741",
+     "name": "Oasis Productions"
+    }
+   ],
+   "notes": "Artist's name is spelled Tani Sanzan on tape labels and inlay.\r\n\r\nDigitally recorded at Inception Sound Studios, Toronto, August 21, 1988.\r\n\r\nWorld Masters Series",
+   "released": "1988",
+   "styles": [],
+   "thumb": "https://i.discogs.com/K341505epVrVjT9zP0f-0fYj4uUoGF2mdrMICNHhsPY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3OTM2/NjUtMTU3NjUwODk2/NS05NTk4LmpwZWc.jpeg",
+   "title": "Zen Spirit",
+   "uri": "https://www.discogs.com/release/4793665-Tani-Senzan-Zen-Spirit",
+   "videos": [],
+   "year": 1988
   },
   "4797271": {
    "artists": [
@@ -337899,6 +338623,63 @@
    ],
    "year": 1975
   },
+  "6898102": {
+   "artists": [
+    {
+     "id": "194",
+     "name": "Various"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/geCGzVFtrSlslNiWqpUht-ldvAkPfvly52m2-VwO6Do/rs:fit/g:sm/q:90/h:600/w:390/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4OTgx/MDItMTYxMzU4NTE5/Ni01NDg1LmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Compilation"
+     ],
+     "name": "Cassette"
+    }
+   ],
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "id": "6898102",
+   "labels": [
+    {
+     "catno": "RWCD2",
+     "id": "4066",
+     "name": "Real World Records"
+    },
+    {
+     "catno": "91299-4",
+     "id": "750",
+     "name": "Virgin"
+    }
+   ],
+   "notes": "\"I have put together two albums around the music of The Last Temptation Of Christ, a film by Martin Scorsese. The first album, Passion, is my work; this album represents a selection of some of the traditional music, sources of inspiration and location recordings.\" (Peter Gabriel)\r\n\r\n℗ 1989 Realworld Records Ltd.\r\n© 1989 Virgin Records Ltd. / Realworld Records Ltd.\r\n\r\nMade in Holland.",
+   "released": "1989",
+   "styles": [],
+   "thumb": "https://i.discogs.com/P2saBjaMpofU8EacaMXria1RGN6zlhdqYnPgDje9bv4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4OTgx/MDItMTYxMzU4NTE5/Ni01NDg1LmpwZWc.jpeg",
+   "title": "Passion - Sources",
+   "uri": "https://www.discogs.com/release/6898102-Various-Passion-Sources",
+   "videos": [
+    "sf_udhTQ9BE",
+    "ppt3BugCulQ",
+    "lZ_PnjFW1M8",
+    "0XBxqtRlLjw",
+    "fSS14-eViGM",
+    "DIOHPRGrC8w",
+    "gOw94adTsUc",
+    "sEH0lQ2XIQc",
+    "EEB9zy9pIbE",
+    "sfEJJMh7hc4",
+    "cUbrcpWhdAw",
+    "70qXpQXWosM",
+    "8x6ocszPXvs",
+    "CPsYPgG_qnU"
+   ],
+   "year": 1989
+  },
   "690059": {
    "artists": [
     {
@@ -361444,6 +362225,43 @@
    "videos": [],
    "year": 0
   },
+  "8734957": {
+   "artists": [
+    {
+     "id": "1169379",
+     "name": "Ephat Mujuru"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/b1MKXZeUBaOEZ1_zntElsgiP8t_ljZaHucYpnskyK_c/rs:fit/g:sm/q:90/h:600/w:388/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MzQ5/NTctMTQ2NzYzOTk3/OS05NzkwLmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [],
+     "name": "Cassette"
+    }
+   ],
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "id": "8734957",
+   "labels": [
+    {
+     "catno": "LLCT 7407",
+     "id": "72976",
+     "name": "Lyrichord"
+    }
+   ],
+   "notes": "Off-white cassette with blue text",
+   "released": "",
+   "styles": [],
+   "thumb": "https://i.discogs.com/TpPD4fs7JpAnt3IAPmVw17NXsZ7hOKACiOyWQMkVZXY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MzQ5/NTctMTQ2NzYzOTk3/OS05NzkwLmpwZWc.jpeg",
+   "title": "Rhythms Of Life",
+   "uri": "https://www.discogs.com/release/8734957-Ephat-Mujuru-Rhythms-Of-Life",
+   "videos": [
+    "bfSU6Asq5HQ"
+   ],
+   "year": 0
+  },
   "8735467": {
    "artists": [
     {
@@ -373860,6 +374678,11 @@
    "date": "2026-12-18",
    "release_id": null
   },
+  "1RHqqNXNvxg": {
+   "candidates": [],
+   "date": "2026-12-24",
+   "release_id": "39528122"
+  },
   "1ThnAHYctAE": {
    "candidates": [
     {
@@ -375778,6 +376601,11 @@
    "candidates": [],
    "date": "2026-11-18",
    "release_id": "14465192"
+  },
+  "HDQnOyQ66pw": {
+   "candidates": [],
+   "date": "2026-12-24",
+   "release_id": null
   },
   "HO6j-qTNvzM": {
    "candidates": [],
