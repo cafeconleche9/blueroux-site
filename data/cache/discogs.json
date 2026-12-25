@@ -2756,6 +2756,10 @@
    "name": "Dann DeShara",
    "profile": ""
   },
+  "2957335": {
+   "name": "The Jet Set (9)",
+   "profile": "Power pop from San Francisco"
+  },
   "2979443": {
    "name": "Scotty Young",
    "profile": "Jazz bass player"
@@ -4063,6 +4067,10 @@
   "5911408": {
    "name": "We Won The Science Fair",
    "profile": "Indie / pop punk band from Boise, Idaho"
+  },
+  "5917353": {
+   "name": "The Vuarnettes",
+   "profile": ""
   },
   "5921816": {
    "name": "Lanny Prewitt",
@@ -52205,19 +52213,20 @@
    ],
    "release_id": "39527474"
   },
-  "2218512422": {
-   "date_added": "2026-12-23T23:44:38-08:00",
+  "2218849981": {
+   "date_added": "2026-12-24T21:08:09-08:00",
    "folder_id": null,
    "formats": [
     {
      "descriptions": [
-      "Album"
+      "LP",
+      "Stereo"
      ],
-     "name": "CD",
+     "name": "Vinyl",
      "qty": "1"
     }
    ],
-   "release_id": "112605"
+   "release_id": "13189500"
   },
   "222869037": {
    "date_added": "2017-04-03T21:54:59-07:00",
@@ -94725,6 +94734,10 @@
    "name": "Heart Warming Records",
    "profile": "1960s-1980s religious label from Nashville, Tennessee.\r\nFounded by John T. Benson / John T. Benson, Jr. in 1961. \r\nAlso appears as \"Heart Warming\", \"HeartWarming\" only or \"HeartWarming Records.\"\r\n\r\nHeart Warming and their chief rival Canaan Records (owned by Word Records) were arguably the two biggest and best gospel labels in their time.\r\nEventually The Benson Company dropped the Heart Warming label in the mid-80s instead having Riversong be the southern gospel division and Impact (7) and later Benson labels be their contemporary labels. Finally in 2006 it was announced that Heart Warming, along with Riversong was sold to Homeland Entertainment Group."
   },
+  "1296425": {
+   "name": "Powder Puff Records",
+   "profile": ""
+  },
   "1300222": {
    "name": "Vain Records (2)",
    "profile": "1990s rock label from Phoenix, Arizona."
@@ -98183,6 +98196,10 @@
   },
   "4835537": {
    "name": "Not On Label (Soma (127) Self-released)",
+   "profile": ""
+  },
+  "4838363": {
+   "name": "Not On Label (The Jet Set (9) Self-released)",
    "profile": ""
   },
   "488293": {
@@ -133611,6 +133628,53 @@
     "TfOr-d6bV9M"
    ],
    "year": 0
+  },
+  "13189500": {
+   "artists": [
+    {
+     "id": "386438",
+     "name": "Manny Guerra"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/IWWcZ4wtULmf9oWT6cboKZtwO9YvGXdsG86H1mb7LWs/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTg5/NTAwLTE1NDk2NDIz/MzctMjg2NS5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Stereo"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Rock",
+    "Funk / Soul",
+    "Non-Music"
+   ],
+   "id": "13189500",
+   "labels": [
+    {
+     "catno": "AMLP 1009",
+     "id": "1143012",
+     "name": "Amen Records"
+    }
+   ],
+   "notes": "",
+   "released": "1978",
+   "styles": [
+    "Soft Rock",
+    "Religious",
+    "Dialogue"
+   ],
+   "thumb": "https://i.discogs.com/OzHrtPi3z2lc9WUM8cQuMQ086XSUNWAvpy-ZG6YM1t4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTg5/NTAwLTE1NDk2NDIz/MzctMjg2NS5qcGVn.jpeg",
+   "title": "Judgment Day",
+   "uri": "https://www.discogs.com/release/13189500-Manny-Guerra-Judgment-Day",
+   "videos": [
+    "r2c-pSLySBA",
+    "WKOo30eSz50"
+   ],
+   "year": 1978
   },
   "1319006": {
    "artists": [
@@ -288163,6 +288227,48 @@
    "videos": [],
    "year": 1991
   },
+  "3937691": {
+   "artists": [
+    {
+     "id": "2957335",
+     "name": "The Jet Set"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/hah8J7BViYyn5KmMlFHH4y9WO6XelChAJVI5MIIOLGU/rs:fit/g:sm/q:90/h:487/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mzc2/OTEtMTM0OTgzODQ2/Mi05NTY3LmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "3937691",
+   "labels": [
+    {
+     "catno": "none",
+     "id": "4838363",
+     "name": "Not On Label (The Jet Set (9) Self-released)"
+    }
+   ],
+   "notes": "CD packaged with cover page and back inlay only.",
+   "released": "2001",
+   "styles": [
+    "Indie Rock",
+    "Power Pop"
+   ],
+   "thumb": "https://i.discogs.com/nuIb1Hbt0DAff-pVMvbO3fu3l1KIb_lwqEaxr01RCgo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mzc2/OTEtMTM0OTgzODQ2/Mi05NTY3LmpwZWc.jpeg",
+   "title": "Something's Going On",
+   "uri": "https://www.discogs.com/release/3937691-The-Jet-Set-9-Somethings-Going-On",
+   "videos": [
+    "i8XCSCa0EQQ"
+   ],
+   "year": 2001
+  },
   "3939333": {
    "artists": [
     {
@@ -380249,6 +380355,11 @@
    "candidates": [],
    "date": "2026-12-02",
    "release_id": "39161967"
+  },
+  "i8XCSCa0EQQ": {
+   "candidates": [],
+   "date": "2026-12-25",
+   "release_id": "3937691"
   },
   "iEVDrVWOiXI": {
    "candidates": [
