@@ -52228,6 +52228,43 @@
    ],
    "release_id": "13189500"
   },
+  "2219115223": {
+   "date_added": "2026-12-25T11:18:58-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Remastered"
+     ],
+     "name": "Vinyl",
+     "qty": "2",
+     "text": "180g"
+    }
+   ],
+   "release_id": "39075125"
+  },
+  "2219116876": {
+   "date_added": "2026-12-25T11:22:37-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album",
+      "Club Edition",
+      "Limited Edition",
+      "Numbered",
+      "Reissue",
+      "Stereo"
+     ],
+     "name": "Vinyl",
+     "qty": "1",
+     "text": "Salsa Roja Red"
+    }
+   ],
+   "release_id": "23227073"
+  },
   "222869037": {
    "date_added": "2017-04-03T21:54:59-07:00",
    "folder_id": null,
@@ -176770,6 +176807,112 @@
    ],
    "year": 1993
   },
+  "18204487": {
+   "artists": [
+    {
+     "id": "7221248",
+     "name": "Sweet Oblivion"
+    },
+    {
+     "id": "291504",
+     "name": "Geoff Tate"
+    }
+   ],
+   "country": "Europe",
+   "cover": "https://i.discogs.com/NT53VIbv63BxHS2XzZsPKRcUpaDyd3LdEK6nuUC83DQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MjA0/NDg3LTE2MTc5OTAx/ODUtMzQ1NC5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album",
+      "Limited Edition"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "18204487",
+   "labels": [
+    {
+     "catno": "FR LP 1105G",
+     "id": "1264063",
+     "name": "Frontiers Music SRL"
+    }
+   ],
+   "notes": "Green vinyl written above catalogue number and barcode on back jacket.\nHoused in a gatefold sleeve.",
+   "released": "2021-04-09",
+   "styles": [
+    "Heavy Metal",
+    "Hard Rock"
+   ],
+   "thumb": "https://i.discogs.com/yVl7TQGA9qor__jzmHkPDl6GXRwGykeK22xb2W8WI6k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MjA0/NDg3LTE2MTc5OTAx/ODUtMzQ1NC5qcGVn.jpeg",
+   "title": "Relentless",
+   "uri": "https://www.discogs.com/release/18204487-Sweet-Oblivion-2-Feat-Geoff-Tate-Relentless",
+   "videos": [
+    "tlpHNGDva5Q",
+    "HYsLG2VtTN0",
+    "Eax-jFaAkoA",
+    "QfwGHRG3WUI",
+    "v61gnZ-0Y5o",
+    "8A5I0B2mVU0",
+    "zM_oHMfKa2c"
+   ],
+   "year": 2021
+  },
+  "18215539": {
+   "artists": [
+    {
+     "id": "7221248",
+     "name": "Sweet Oblivion"
+    },
+    {
+     "id": "291504",
+     "name": "Geoff Tate"
+    }
+   ],
+   "country": "USA & Europe",
+   "cover": "https://i.discogs.com/4fTY32cXO07BLjf0_ITaK-uauzfnhtj2WmBvDwco1tg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MjE1/NTM5LTE2MTc5NDQz/NzUtMjM0NC5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "18215539",
+   "labels": [
+    {
+     "catno": "FR CD 1105",
+     "id": "1264063",
+     "name": "Frontiers Music SRL"
+    }
+   ],
+   "notes": "",
+   "released": "2021-04-09",
+   "styles": [
+    "Heavy Metal",
+    "Hard Rock"
+   ],
+   "thumb": "https://i.discogs.com/FkUN8wDKkcZDJ4-Yk2cR1wr1h1kU8gCu6i689AauKvI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MjE1/NTM5LTE2MTc5NDQz/NzUtMjM0NC5qcGVn.jpeg",
+   "title": "Relentless",
+   "uri": "https://www.discogs.com/release/18215539-Sweet-Oblivion-2-Feat-Geoff-Tate-Relentless",
+   "videos": [
+    "tlpHNGDva5Q",
+    "HYsLG2VtTN0",
+    "Eax-jFaAkoA",
+    "QfwGHRG3WUI",
+    "v61gnZ-0Y5o",
+    "8A5I0B2mVU0",
+    "zM_oHMfKa2c"
+   ],
+   "year": 2021
+  },
   "1822802": {
    "artists": [
     {
@@ -206405,6 +206548,74 @@
    ],
    "year": 2022
   },
+  "23227073": {
+   "artists": [
+    {
+     "id": "79342",
+     "name": "Mongo Santamaria"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/itE-fV7JS2H1MTZoGu8P7zC1i7vAB9qH_1cwqWNpDB4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjI3/MDczLTE2NjMzNTQ2/NzYtNjE4MC5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album",
+      "Club Edition",
+      "Limited Edition",
+      "Numbered",
+      "Reissue",
+      "Stereo"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Jazz",
+    "Latin",
+    "Funk / Soul"
+   ],
+   "id": "23227073",
+   "labels": [
+    {
+     "catno": "CR00427",
+     "id": "1266884",
+     "name": "Craft Recordings"
+    },
+    {
+     "catno": "CR00427",
+     "id": "2457964",
+     "name": "Craft Recordings Latino"
+    },
+    {
+     "catno": "CR00427",
+     "id": "53771",
+     "name": "Vaya Records"
+    }
+   ],
+   "notes": "℗ 2021 & © 1976 Craft Recordings.\n\n180g, Foil Stamped, Numbered 0001 to 1000.",
+   "released": "2022-05-13",
+   "styles": [
+    "Soul-Jazz",
+    "Latin Jazz",
+    "Afro-Cuban Jazz",
+    "Guajira",
+    "Afro-Cuban"
+   ],
+   "thumb": "https://i.discogs.com/-KDElPF4xbujc1TIAqg-u8RO0SNfpZJn5zFI5cnc43Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjI3/MDczLTE2NjMzNTQ2/NzYtNjE4MC5qcGVn.jpeg",
+   "title": "Sofrito",
+   "uri": "https://www.discogs.com/release/23227073-Mongo-Santamaria-Sofrito",
+   "videos": [
+    "wT2eYBxhv9I",
+    "qT5PknGDbSc",
+    "80L6blBYpU4",
+    "Zup7rmDj6fE",
+    "n__CQt-Xykc",
+    "BGNM0OBTUh0"
+   ],
+   "year": 2022
+  },
   "23241272": {
    "artists": [
     {
@@ -208079,6 +208290,49 @@
     "7KAGIbTj1pY"
    ],
    "year": 2009
+  },
+  "23647": {
+   "artists": [
+    {
+     "id": "10337",
+     "name": "Universal Project"
+    }
+   ],
+   "country": "UK",
+   "cover": "https://i.discogs.com/w5hSZRptZd4gd5LbZXwf42x80XBAvibsJiKWXyhmE_E/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjQ3/LTExOTEyMzY1OTYu/anBlZw.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "12\"",
+      "45 RPM"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Electronic"
+   ],
+   "id": "23647",
+   "labels": [
+    {
+     "catno": "UPR002",
+     "id": "3793",
+     "name": "Universal Project"
+    }
+   ],
+   "notes": "Made in the UK.",
+   "released": "2001",
+   "styles": [
+    "Drum n Bass"
+   ],
+   "thumb": "https://i.discogs.com/yiniPhRoxIY1k9DltTQOvPtV4f1oUj9T40GTtArKGB0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNjQ3/LTExOTEyMzY1OTYu/anBlZw.jpeg",
+   "title": "Haunted Dreams / Relentless",
+   "uri": "https://www.discogs.com/release/23647-Universal-Project-Haunted-Dreams-Relentless",
+   "videos": [
+    "MQhEDFUgC4M",
+    "Y1XVn-5H4kI"
+   ],
+   "year": 2001
   },
   "2366436": {
    "artists": [
@@ -219516,6 +219770,53 @@
     "-enhCs4Hi0I"
    ],
    "year": 2023
+  },
+  "25924": {
+   "artists": [
+    {
+     "id": "194",
+     "name": "Various"
+    }
+   ],
+   "country": "UK",
+   "cover": "https://i.discogs.com/QseMfp5UrYET5Tv07gx0uszYEkifIifXJQgnLxSnPwI/rs:fit/g:sm/q:90/h:448/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTI0/LTE0NjE1NDA3MzMt/NzY5OS5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "12\"",
+      "Sampler"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Electronic"
+   ],
+   "id": "25924",
+   "labels": [
+    {
+     "catno": "RELENT 3LP",
+     "id": "4387",
+     "name": "Relentless Records"
+    }
+   ],
+   "notes": "",
+   "released": "2001-00-00",
+   "styles": [
+    "UK Garage"
+   ],
+   "thumb": "https://i.discogs.com/1VYvksmRjilmFVnkrG_S_ckdKSIKDXUExLq_uGoqqRE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTI0/LTE0NjE1NDA3MzMt/NzY5OS5qcGVn.jpeg",
+   "title": "Relentless (Summer Sampler)",
+   "uri": "https://www.discogs.com/release/25924-Various-Relentless-Summer-Sampler",
+   "videos": [
+    "aM_ghQU-7TE",
+    "h7fwaqQcPJI",
+    "3SYGGGy_gvE",
+    "JPHYxItMGXk",
+    "H5DCPSjWOn8",
+    "POVMpPyzIqA"
+   ],
+   "year": 2001
   },
   "2593047": {
    "artists": [
@@ -259174,6 +259475,54 @@
    ],
    "year": 0
   },
+  "334712": {
+   "artists": [
+    {
+     "id": "1417105",
+     "name": "Jamie Bissmire & DJ Bam Bam"
+    },
+    {
+     "id": "8277",
+     "name": "Paul Langley"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/IDMIFVdi0IXuj3y7TVA2ab-7FFgFeGGJ2PwMH_0aFxg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNDcx/Mi0xMTUxMTg5NDY0/LmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "12\"",
+      "Special Cut"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Electronic"
+   ],
+   "id": "334712",
+   "labels": [
+    {
+     "catno": "BHM 002",
+     "id": "22434",
+     "name": "Bass Heavy Music"
+    }
+   ],
+   "notes": "",
+   "released": "2004-10-05",
+   "styles": [
+    "Techno"
+   ],
+   "thumb": "https://i.discogs.com/yJBJiK-o2QpM81wXTyN7yTKOVjKzZ5E3B_O_YbIZdUw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNDcx/Mi0xMTUxMTg5NDY0/LmpwZWc.jpeg",
+   "title": "The London Project",
+   "uri": "https://www.discogs.com/release/334712-DJ-Bam-Bam-Jamie-Bissmire-Paul-Langley-The-London-Project",
+   "videos": [
+    "FtG9oxObAA0",
+    "IvhGZ4ddZks",
+    "369279o1Gbk"
+   ],
+   "year": 2004
+  },
   "3347823": {
    "artists": [
     {
@@ -287036,6 +287385,64 @@
    "title": "Sound City Joburg (South Africa's Township Soul 1969 - 1981)",
    "uri": "https://www.discogs.com/release/39067652-Various-Sound-City-Joburg-South-Africas-Township-Soul-1969-1981",
    "videos": [],
+   "year": 2026
+  },
+  "39075125": {
+   "artists": [
+    {
+     "id": "135926",
+     "name": "Gary Bartz NTU Troop"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/wjorFVZFmVz31ECrwM5ZdAySD0-vedwYAYL98lFWbOI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDc1/MTI1LTE3OTUxNDk2/NDktNDA4NC5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Remastered"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Jazz"
+   ],
+   "id": "39075125",
+   "labels": [
+    {
+     "catno": "CR00972",
+     "id": "1266884",
+     "name": "Craft Recordings"
+    },
+    {
+     "catno": "CR00972",
+     "id": "19591",
+     "name": "Prestige"
+    }
+   ],
+   "notes": "Per Hype Sticker\n\nThe Spiritual Jazz Masterpiece On Vinyl For The First Time In 50 Years\n\nRecorded Live At The 1973 Montreux Jazz Festival With Hubert Eaves, Stafford James & Howard King\n\n(AAA) Laquers Cut From The Original Master Tapes By Kevin Gray At Cohearent Audio\n\nPressed On 2-LP 180-Gram Vinyl At Fidelity Record Pressing And Housed In A Tip-On Gatefold",
+   "released": "2026-11-12",
+   "styles": [
+    "Spiritual Jazz"
+   ],
+   "thumb": "https://i.discogs.com/Q5yS9vqBruAgSYAEYmk8h2Bk4gZX3GDZivJSwHCV5XI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDc1/MTI1LTE3OTUxNDk2/NDktNDA4NC5qcGVn.jpeg",
+   "title": "I’ve Known Rivers And Other Bodies",
+   "uri": "https://www.discogs.com/release/39075125-Gary-Bartz-NTU-Troop-Ive-Known-Rivers-And-Other-Bodies",
+   "videos": [
+    "CI9OakrhUi8",
+    "toLbSM7j7us",
+    "oA71z3LeoxU",
+    "npzaGt8tceI",
+    "2hX3DdhYklo",
+    "L6pY_-NN2V4",
+    "9CV-hYm-cnE",
+    "RCHdrObWiu0",
+    "VPm2zktKgdI",
+    "6tDkxrXporU",
+    "9r7Q6xXrmwY",
+    "sWq2JABHK3w"
+   ],
    "year": 2026
   },
   "39075884": {
@@ -378482,6 +378889,42 @@
   "U__jNdSD5Nw": {
    "candidates": [],
    "date": "2026-12-18",
+   "release_id": null
+  },
+  "UkQYDdUBlEs": {
+   "candidates": [
+    {
+     "format": "CD, Album",
+     "id": "18215539",
+     "title": "Sweet Oblivion (2) Feat. Geoff Tate - Relentless",
+     "year": "2021"
+    },
+    {
+     "format": "Vinyl, 12\", 45 RPM",
+     "id": "23647",
+     "title": "Universal Project - Haunted Dreams / Relentless",
+     "year": "2001"
+    },
+    {
+     "format": "Vinyl, LP, Album",
+     "id": "18204487",
+     "title": "Sweet Oblivion (2) Feat. Geoff Tate - Relentless",
+     "year": "2021"
+    },
+    {
+     "format": "Vinyl, 12\", Sampler",
+     "id": "25924",
+     "title": "Various - Relentless (Summer Sampler)",
+     "year": "2001"
+    },
+    {
+     "format": "Vinyl, 12\", Special Cut",
+     "id": "334712",
+     "title": "DJ Bam Bam + Jamie Bissmire* + Paul Langley - The London Project",
+     "year": "2004"
+    }
+   ],
+   "date": "2026-12-26",
    "release_id": null
   },
   "Uq4pHN1TiiU": {
