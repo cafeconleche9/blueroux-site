@@ -2344,6 +2344,10 @@
    "name": "Soma (127)",
    "profile": ""
   },
+  "18776036": {
+   "name": "Marturion (3)",
+   "profile": ""
+  },
   "1907241": {
    "name": "Phono (7)",
    "profile": ""
@@ -4184,6 +4188,10 @@
    "name": "Vis A Vis",
    "profile": "Ghanaian group mainly composed by:\r\n- Isaac Yeboah[/b] (lead-vocals)\r\n- Sammy Copper[/b] (lead-guitar)\r\n- Gibson Peprah[/b] (drums)\r\n- Slim Yaw Manu[/b] (bass)"
   },
+  "6282543": {
+   "name": "Concerning Iscariot",
+   "profile": "Punk and alternative rock band from the Anchorage, Alaska area"
+  },
   "6286970": {
    "name": "Skream (3)",
    "profile": ""
@@ -4515,6 +4523,10 @@
   "7362870": {
    "name": "Sonshine (6)",
    "profile": "1970s religious folk group from Kettering, Ohio."
+  },
+  "7368933": {
+   "name": "Francine West",
+   "profile": ""
   },
   "749937": {
    "name": "Mike Hudson (4)",
@@ -45461,11 +45473,11 @@
     {
      "descriptions": [
       "10\"",
-      "78 RPM"
+      "78 RPM",
+      "Album"
      ],
-     "name": "Vinyl",
-     "qty": "1",
-     "text": "BOX 4 / 10'"
+     "name": "Shellac",
+     "qty": "4"
     }
    ],
    "release_id": "25818124"
@@ -52265,6 +52277,53 @@
    ],
    "release_id": "23227073"
   },
+  "2221837592": {
+   "date_added": "2026-12-30T16:06:48-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album",
+      "Promo",
+      "Stereo"
+     ],
+     "name": "Vinyl",
+     "qty": "1"
+    }
+   ],
+   "release_id": "39595709"
+  },
+  "2221895573": {
+   "date_added": "2026-12-30T19:14:37-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD",
+     "qty": "1"
+    }
+   ],
+   "release_id": "11509596"
+  },
+  "2221918340": {
+   "date_added": "2026-12-30T20:44:32-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album",
+      "Mono"
+     ],
+     "name": "Vinyl",
+     "qty": "1"
+    }
+   ],
+   "release_id": "4878290"
+  },
   "222869037": {
    "date_added": "2017-04-03T21:54:59-07:00",
    "folder_id": null,
@@ -55241,7 +55300,7 @@
    "formats": [
     {
      "descriptions": [
-      "Album",
+      "Compilation",
       "Club Edition"
      ],
      "name": "Cassette",
@@ -94860,6 +94919,10 @@
    "name": "Sunny-Times",
    "profile": ""
   },
+  "1412897": {
+   "name": "Concerning Iscariot",
+   "profile": ""
+  },
   "1413523": {
    "name": "Storm Records (27)",
    "profile": "1970s country label from Boise, Idaho."
@@ -98240,6 +98303,10 @@
    "name": "Not On Label (The Jet Set (9) Self-released)",
    "profile": ""
   },
+  "4847288": {
+   "name": "Stealing Heaven Ministry",
+   "profile": ""
+  },
   "488293": {
    "name": "San Luis Records",
    "profile": ""
@@ -98447,6 +98514,10 @@
   "653202": {
    "name": "Campfire Records",
    "profile": "1970s folk and bluegrass label from Waverly, Tennessee."
+  },
+  "655415": {
+   "name": "Bowmar Records, Inc.",
+   "profile": ""
   },
   "657686": {
    "name": "Drake-Chenault Enterprises",
@@ -116002,6 +116073,48 @@
    "uri": "https://www.discogs.com/release/11503649-The-New-Seekers-The-New-Seekers",
    "videos": [],
    "year": 1975
+  },
+  "11509596": {
+   "artists": [
+    {
+     "id": "6282543",
+     "name": "Concerning Iscariot"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/fLbQ45CZL-hn36GTCRxcoG0NirTj4xFMgIMdcTgGt7k/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTA5/NTk2LTE3OTg2ODcz/MjItNjg4OS5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "11509596",
+   "labels": [
+    {
+     "catno": "CI6974",
+     "id": "1412897",
+     "name": "Concerning Iscariot"
+    }
+   ],
+   "notes": "",
+   "released": "2004",
+   "styles": [
+    "Punk",
+    "Alternative Rock"
+   ],
+   "thumb": "https://i.discogs.com/yD7b9OPVvML9Bvn49RyACk2EpLeQCmiW8wPsf6EsoiY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTA5/NTk2LTE3OTg2ODcz/MjItNjg4OS5qcGVn.jpeg",
+   "title": "The Kenny Lavoy Files",
+   "uri": "https://www.discogs.com/release/11509596-Concerning-Iscariot-The-Kenny-Lavoy-Files",
+   "videos": [
+    "iZs2xYdTofY"
+   ],
+   "year": 2004
   },
   "1151226": {
    "artists": [
@@ -144087,6 +144200,47 @@
     "F6xFL20Xnz8"
    ],
    "year": 2019
+  },
+  "14114861": {
+   "artists": [
+    {
+     "id": "7368933",
+     "name": "Francine West"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/avhE6vybZzKtM0kCh-KRJnt-XSJtxcqGOo1Glg29cvw/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTE0/ODYxLTE1NjgxMjIw/OTQtODA5NC5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "14114861",
+   "labels": [
+    {
+     "catno": "none",
+     "id": "1818",
+     "name": "Not On Label"
+    }
+   ],
+   "notes": "",
+   "released": "2007",
+   "styles": [
+    "Rock & Roll"
+   ],
+   "thumb": "https://i.discogs.com/EwSKwGt9EjlOCOjUTFgROaxGt3F3PgmO_tzkKoasiuE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTE0/ODYxLTE1NjgxMjIw/OTQtODA5NC5qcGVn.jpeg",
+   "title": "My Early Years",
+   "uri": "https://www.discogs.com/release/14114861-Francine-West-My-Early-Years",
+   "videos": [
+    "1tnQDavrxs8"
+   ],
+   "year": 2007
   },
   "14117291": {
    "artists": [
@@ -289736,6 +289890,92 @@
    "videos": [],
    "year": 2012
   },
+  "39595601": {
+   "artists": [
+    {
+     "id": "18776036",
+     "name": "Marturion"
+    }
+   ],
+   "country": null,
+   "cover": "https://i.discogs.com/AKsmC-a7xWcXQPX34WWRXK-E26uV1DdipMDjsklefiQ/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTk1/NjAxLTE3OTg2NzQ2/MDItNzc0Ni5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [],
+     "name": "CDr"
+    }
+   ],
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "id": "39595601",
+   "labels": [
+    {
+     "catno": "none",
+     "id": "4847288",
+     "name": "Stealing Heaven Ministry"
+    }
+   ],
+   "notes": "",
+   "released": "1999",
+   "styles": [
+    "Gospel",
+    "New Age"
+   ],
+   "thumb": "https://i.discogs.com/J3e3fCdsBbEMk6pHewLbDgQlBN-RSqfOOE2nS4HyDP8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTk1/NjAxLTE3OTg2NzQ2/MDItNzc0Ni5qcGVn.jpeg",
+   "title": "View From Above",
+   "uri": "https://www.discogs.com/release/39595601-Marturion-3-View-From-Above",
+   "videos": [
+    "slQWfHuj-qY"
+   ],
+   "year": 1999
+  },
+  "39595709": {
+   "artists": [
+    {
+     "id": "281187",
+     "name": "David Horn"
+    },
+    {
+     "id": "1188764",
+     "name": "Rod Alexander"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/uiWJLwMQ6zY_Kivq0SPbyFxY4M5ZohQWUQAsJikz6og/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTk1/NzA5LTE3OTg2NzU4/NTItMTkzOS5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album",
+      "Promo",
+      "Stereo"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "id": "39595709",
+   "labels": [
+    {
+     "catno": "S 2258",
+     "id": "123774",
+     "name": "Bridge"
+    }
+   ],
+   "notes": "",
+   "released": "1974",
+   "styles": [
+    "Gospel"
+   ],
+   "thumb": "https://i.discogs.com/biCtBbvgvfg1Rc6bOgMmCMYAUlGvUprPPMPahEo1NOE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTk1/NzA5LTE3OTg2NzU4/NTItMTkzOS5qcGVn.jpeg",
+   "title": "Walk These Streets",
+   "uri": "https://www.discogs.com/release/39595709-David-Horn-Rod-Alexander-Walk-These-Streets",
+   "videos": [],
+   "year": 1974
+  },
   "3959993": {
    "artists": [
     {
@@ -306511,6 +306751,52 @@
     "KeaxfM6wWqo"
    ],
    "year": 1991
+  },
+  "4878290": {
+   "artists": [
+    {
+     "id": "982328",
+     "name": "Paulinho Nogueira"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/Vo7RtwNntMnSj_6FLNvPKQACVaNg7gq2pNH7Ti-ULAk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4Nzgy/OTAtMTM3ODIzNTcx/MS01MTUzLmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album",
+      "Mono"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Latin"
+   ],
+   "id": "4878290",
+   "labels": [
+    {
+     "catno": "HLP 157",
+     "id": "190326",
+     "name": "Hamilton"
+    }
+   ],
+   "notes": "Recorded in Brazil.",
+   "released": "",
+   "styles": [
+    "Bossanova"
+   ],
+   "thumb": "https://i.discogs.com/2Zd7p0E5rrR_nloz5Yh8s7PWrq0HpYy5VJUGL_ebBWc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4Nzgy/OTAtMTM3ODIzNTcx/MS01MTUzLmpwZWc.jpeg",
+   "title": "Bossa Nova Guitar",
+   "uri": "https://www.discogs.com/release/4878290-Paulinho-Nogueira-Bossa-Nova-Guitar",
+   "videos": [
+    "x-tX82RMGwM",
+    "9Yz90esdIbk",
+    "1d-IsruPbbY",
+    "oDtcoourbvA"
+   ],
+   "year": 0
   },
   "4880013": {
    "artists": [
@@ -375339,6 +375625,11 @@
    "date": "2026-12-18",
    "release_id": null
   },
+  "1tnQDavrxs8": {
+   "candidates": [],
+   "date": "2026-12-31",
+   "release_id": "14114861"
+  },
   "1z4ykBwuu3Q": {
    "candidates": [],
    "date": "2026-11-18",
@@ -382480,6 +382771,11 @@
    ],
    "date": "2026-12-18",
    "release_id": null
+  },
+  "slQWfHuj-qY": {
+   "candidates": [],
+   "date": "2026-12-31",
+   "release_id": "39595601"
   },
   "sz3yCLhflLY": {
    "candidates": [
