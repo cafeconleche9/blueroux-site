@@ -2360,6 +2360,10 @@
    "name": "Hedrush",
    "profile": ""
   },
+  "1932586": {
+   "name": "W4IK",
+   "profile": ""
+  },
   "1933118": {
    "name": "Bob Everhart",
    "profile": "American multi-instrumentalist, singer, entertainer, old-time country, bluegrass and folk artist. Born in the Sand Hills of Nebraska on June 16, 1936. Died August 20, 2021 at the age of 85. Founder and president of the National Traditional Country Music Association."
@@ -3363,6 +3367,10 @@
   "4258715": {
    "name": "Randy Morriss",
    "profile": ""
+  },
+  "426163": {
+   "name": "Hyapatia Lee",
+   "profile": "Born November 11, 1960 in Haughville, Indianapolis, IN. American adult film actress, dancer and singer of Irish and Cherokee descent."
   },
   "4271670": {
    "name": "Lakeview Telecasters",
@@ -52324,6 +52332,65 @@
    ],
    "release_id": "4878290"
   },
+  "2222361455": {
+   "date_added": "2026-12-31T20:35:26-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album",
+      "Stereo"
+     ],
+     "name": "Vinyl",
+     "qty": "1",
+     "text": "Terre Haute Pressing"
+    }
+   ],
+   "release_id": "3709011"
+  },
+  "2222395381": {
+   "date_added": "2027-01-01T00:28:29-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD",
+     "qty": "1"
+    }
+   ],
+   "release_id": "39608102"
+  },
+  "2222397580": {
+   "date_added": "2027-01-01T00:42:53-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD",
+     "qty": "1"
+    }
+   ],
+   "release_id": "8077268"
+  },
+  "2222400690": {
+   "date_added": "2027-01-01T01:00:10-08:00",
+   "folder_id": null,
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD",
+     "qty": "1"
+    }
+   ],
+   "release_id": "39608207"
+  },
   "222869037": {
    "date_added": "2017-04-03T21:54:59-07:00",
    "folder_id": null,
@@ -55300,7 +55367,7 @@
    "formats": [
     {
      "descriptions": [
-      "Compilation",
+      "Album",
       "Club Edition"
      ],
      "name": "Cassette",
@@ -95634,6 +95701,10 @@
   "207481": {
    "name": "Seismic Productions",
    "profile": ""
+  },
+  "208183": {
+   "name": "E-Tsi Music",
+   "profile": "USA"
   },
   "2086351": {
    "name": "American Song Festival, Inc.",
@@ -212411,6 +212482,55 @@
    "videos": [],
    "year": 2004
   },
+  "2429124": {
+   "artists": [
+    {
+     "id": "426163",
+     "name": "Hyapatia Lee"
+    },
+    {
+     "id": "1932586",
+     "name": "W4IK"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/bwluj_6fVQllCIv31_q7hLrtoFtp6dkNy5ItVOs-MwI/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mjkx/MjQtMTI4MzU1MTA2/Ny5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "2429124",
+   "labels": [
+    {
+     "catno": "W4IK01",
+     "id": "208183",
+     "name": "E-Tsi Music"
+    }
+   ],
+   "notes": "",
+   "released": "1994",
+   "styles": [
+    "Alternative Rock",
+    "Classic Rock"
+   ],
+   "thumb": "https://i.discogs.com/dcsIw91PWnhGmJ6gM_Dlr5QwW-VrZe-rn6FjVxy6-mA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mjkx/MjQtMTI4MzU1MTA2/Ny5qcGVn.jpeg",
+   "title": "Double Euphoric",
+   "uri": "https://www.discogs.com/release/2429124-Hyapatia-Lee-W4IK-Double-Euphoric",
+   "videos": [
+    "TXrvuHYQofk",
+    "ZYbtd4GuYTk",
+    "U3jn45qfBqk",
+    "4-3lB789c4Y"
+   ],
+   "year": 1994
+  },
   "24303860": {
    "artists": [
     {
@@ -276998,6 +277118,63 @@
    ],
    "year": 2006
   },
+  "3709011": {
+   "artists": [
+    {
+     "id": "1295897",
+     "name": "The Children"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/5Z2N8wjWgdoI60Dd_OifLi5euG_YtiSIl8ptuZyaT8A/rs:fit/g:sm/q:90/h:377/w:387/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDkw/MTEtMTM0MTIzNzc0/OS02NDQ5LmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "LP",
+      "Album",
+      "Stereo"
+     ],
+     "name": "Vinyl"
+    }
+   ],
+   "genres": [
+    "Rock",
+    "Pop"
+   ],
+   "id": "3709011",
+   "labels": [
+    {
+     "catno": "SD 33-271",
+     "id": "3820",
+     "name": "Atco Records"
+    }
+   ],
+   "notes": "Matrix: A3 at 6 o'clock- A is probably a triangle - hard to see.",
+   "released": "1968",
+   "styles": [
+    "Folk Rock",
+    "Psychedelic Rock",
+    "Pop Rock"
+   ],
+   "thumb": "https://i.discogs.com/5LI4FD2EhAewZroJmx9Pmo5hVrL7OnQl-9dGK6ORWyc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDkw/MTEtMTM0MTIzNzc0/OS02NDQ5LmpwZWc.jpeg",
+   "title": "Rebirth",
+   "uri": "https://www.discogs.com/release/3709011-The-Children-4-Rebirth",
+   "videos": [
+    "XUyYV4V9NX4",
+    "9sXZSKuGAK4",
+    "XRijeAciwWA",
+    "5jxiylMJ8f4",
+    "1cDYNYbFG5s",
+    "GY_2C9_A1ZE",
+    "yMisRkeInC4",
+    "ujf52vbD8zk",
+    "uBRuR-bBRu4",
+    "6fXEJTsgKjY",
+    "wv0QMV3zOBs",
+    "Hmo3DVTSklk"
+   ],
+   "year": 1968
+  },
   "37097178": {
    "artists": [
     {
@@ -290004,6 +290181,84 @@
    "uri": "https://www.discogs.com/release/3959993-Fadil-Shahin-A-Night-At-The-Casbah-With-Fadil-Shahin",
    "videos": [],
    "year": 1973
+  },
+  "39608102": {
+   "artists": [
+    {
+     "id": "827479",
+     "name": "Park Peters"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/1lzZ9QpOcA6568dJCy6hAPQy1iGYzmlIR2TYM3CmtWI/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NjA4/MTAyLTE3OTg3OTIw/OTQtMzE3MC5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Jazz",
+    "Funk / Soul"
+   ],
+   "id": "39608102",
+   "labels": [
+    {
+     "catno": "AP1-1004",
+     "id": "4849109",
+     "name": "AudioPark Recording"
+    }
+   ],
+   "notes": "",
+   "released": "1991",
+   "styles": [],
+   "thumb": "https://i.discogs.com/ailaUd7KrH0oFkL3EZiHzaoUkL8aVKHSNfX93G-bAT4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NjA4/MTAyLTE3OTg3OTIw/OTQtMzE3MC5qcGVn.jpeg",
+   "title": "Call It What You Like",
+   "uri": "https://www.discogs.com/release/39608102-Park-Peters-Call-It-What-You-Like",
+   "videos": [],
+   "year": 1991
+  },
+  "39608207": {
+   "artists": [
+    {
+     "id": "18782231",
+     "name": "Blake Poston"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/bmPrEyhJrJGkcgPCAIkNSWdLPXbUU7PeBAeVZiQHV7M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NjA4/MjA3LTE3OTg3OTQw/MDAtNTU5NC5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Electronic",
+    "Folk, World, & Country"
+   ],
+   "id": "39608207",
+   "labels": [
+    {
+     "catno": "SP129801",
+     "id": "4849127",
+     "name": "Spirit Dance Productions"
+    }
+   ],
+   "notes": "",
+   "released": "1998",
+   "styles": [
+    "New Age"
+   ],
+   "thumb": "https://i.discogs.com/9mvGg1v8npgbCbvT9Ntm2f-N4mX-HMTChMshfgsUHvU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NjA4/MjA3LTE3OTg3OTQw/MDAtNTU5NC5qcGVn.jpeg",
+   "title": "The Healer",
+   "uri": "https://www.discogs.com/release/39608207-Blake-Poston-The-Healer",
+   "videos": [],
+   "year": 1998
   },
   "396149": {
    "artists": [
@@ -354100,6 +354355,48 @@
    ],
    "year": 1985
   },
+  "8077268": {
+   "artists": [
+    {
+     "id": "2178112",
+     "name": "Tipico Santa Rosa"
+    }
+   ],
+   "country": "Netherlands",
+   "cover": "https://i.discogs.com/ZUS5t7lMwgSSGUkTDefCxMH34HX1lJpxzC4oDFRJyQs/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNzcy/NjgtMTQ1NDcyNTA0/NS04MjgxLmpwZWc.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Latin",
+    "Folk, World, & Country"
+   ],
+   "id": "8077268",
+   "labels": [
+    {
+     "catno": "CHCD 066",
+     "id": "559655",
+     "name": "Chirino"
+    }
+   ],
+   "notes": "Antiliaanse Forklore      Felis Chirino Ta Presenta        Chirino CD's   Steroe Digital CHCD 066\n\nProductor: Johnny y Felis Chirino\nDistribuidor: Chirino Records Shop\nDapperplein 34  Amsterdam  Holland  1093 GS\nTel: 020-6685458 Fax 6683669\nMontezumaweg 153 Groot Kwartier Curacao\nTel: 378098 - 374885\n\nStyles: Wals, Salsa, Mazurka, Bolero, Tumba, Sehoe. Danza, Merengue",
+   "released": "",
+   "styles": [
+    "Folk",
+    "Merengue",
+    "Salsa"
+   ],
+   "thumb": "https://i.discogs.com/V6JlyZmn3nSHQIuDVv1hwiVDaE7YKJcquEKuKcsjQHg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNzcy/NjgtMTQ1NDcyNTA0/NS04MjgxLmpwZWc.jpeg",
+   "title": "Kob'e Pos",
+   "uri": "https://www.discogs.com/release/8077268-Tipiko-Santa-Rosa-Kobe-Pos",
+   "videos": [],
+   "year": 0
+  },
   "8078951": {
    "artists": [
     {
@@ -379030,6 +379327,11 @@
    "candidates": [],
    "date": "2026-11-18",
    "release_id": "38379306"
+  },
+  "TXrvuHYQofk": {
+   "candidates": [],
+   "date": "2027-01-01",
+   "release_id": "2429124"
   },
   "TeeVQKH6LJg": {
    "candidates": [
