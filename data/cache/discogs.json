@@ -2336,6 +2336,10 @@
    "name": "Jimmy White (21)",
    "profile": ""
   },
+  "18691630": {
+   "name": "Nurfbahl",
+   "profile": ""
+  },
   "18731702": {
    "name": "Frances Henderson (3)",
    "profile": ""
@@ -2779,6 +2783,10 @@
   "3003408": {
    "name": "Anne Seale",
    "profile": ""
+  },
+  "3015867": {
+   "name": "Picture Ann",
+   "profile": "Metal/Ambient band from Frederikshavn, Denmark."
   },
   "3032923": {
    "name": "Chinese Dog Girls",
@@ -5178,6 +5186,10 @@
   },
   "9904201": {
    "name": "Ken Ufton And His Harmony Hawaiians",
+   "profile": ""
+  },
+  "9905029": {
+   "name": "Bert Stratton (2)",
    "profile": ""
   },
   "9920728": {
@@ -98362,6 +98374,10 @@
    "name": "Jimmy White Ministries",
    "profile": ""
   },
+  "4823059": {
+   "name": "Not On Label (Nurfbahl Self-released)",
+   "profile": ""
+  },
   "4834136": {
    "name": "Not On Label (Elco (4) Self-released)",
    "profile": ""
@@ -98372,6 +98388,10 @@
   },
   "4838363": {
    "name": "Not On Label (The Jet Set (9) Self-released)",
+   "profile": ""
+  },
+  "4844342": {
+   "name": "Not On Label (Picture Ann Self-released)",
    "profile": ""
   },
   "4847288": {
@@ -189385,6 +189405,47 @@
     "8DKzaISI0Fo"
    ],
    "year": 2001
+  },
+  "20045248": {
+   "artists": [
+    {
+     "id": "9905029",
+     "name": "Bert Stratton"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/vt0u4AafpiesOAg__k1tf-oj3ujaM0HjUD-G3Dnv-ao/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDQ1/MjQ4LTE3OTg4Njk4/MTgtMTI4NC5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [
+      "Album"
+     ],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Rock"
+   ],
+   "id": "20045248",
+   "labels": [
+    {
+     "catno": "none",
+     "id": "1818",
+     "name": "Not On Label"
+    }
+   ],
+   "notes": "",
+   "released": "1995",
+   "styles": [
+    "Soft Rock"
+   ],
+   "thumb": "https://i.discogs.com/CucfpSd1HpILgVUkgk71YYwdBXiyH6wQfq07u2Q6uBw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDQ1/MjQ4LTE3OTg4Njk4/MTgtMTI4NC5qcGVn.jpeg",
+   "title": "Feel The Fire",
+   "uri": "https://www.discogs.com/release/20045248-Bert-Stratton-2-Feel-The-Fire",
+   "videos": [
+    "1hjIUZYzLO8"
+   ],
+   "year": 1995
   },
   "2004645": {
    "artists": [
@@ -289088,6 +289149,46 @@
    ],
    "year": 0
   },
+  "39424564": {
+   "artists": [
+    {
+     "id": "18691630",
+     "name": "Nurfbahl"
+    }
+   ],
+   "country": "US",
+   "cover": "https://i.discogs.com/TChzKr8vVNdykO3b8A8_vHC3SDFf76ydlMejV8g9NFM/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDI0/NTY0LTE3OTcyMTY4/OTktOTQxNi5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [],
+     "name": "CD"
+    }
+   ],
+   "genres": [
+    "Jazz",
+    "Folk, World, & Country"
+   ],
+   "id": "39424564",
+   "labels": [
+    {
+     "catno": "NB0042",
+     "id": "4823059",
+     "name": "Not On Label (Nurfbahl Self-released)"
+    }
+   ],
+   "notes": "",
+   "released": "",
+   "styles": [
+    "Acoustic"
+   ],
+   "thumb": "https://i.discogs.com/pnpCsQRu6QbAsFFNrLSx5KQ3zEBBKBYWXN7J6C8VJNI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDI0/NTY0LTE3OTcyMTY4/OTktOTQxNi5qcGVn.jpeg",
+   "title": "The Bear And The Butterfly",
+   "uri": "https://www.discogs.com/release/39424564-Nurfbahl-The-Bear-And-The-Butterfly",
+   "videos": [
+    "53u_7kJ1fGs"
+   ],
+   "year": 0
+  },
   "3943": {
    "artists": [
     {
@@ -289959,6 +290060,46 @@
     "vKeFcgbi_FU"
    ],
    "year": 2012
+  },
+  "39576743": {
+   "artists": [
+    {
+     "id": "3015867",
+     "name": "Picture Ann"
+    }
+   ],
+   "country": null,
+   "cover": "https://i.discogs.com/4bzkW9m8ZMrXBi6VxZFauKLkZ3XG7CWxLzarodKltVQ/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTc2/NzQzLTE3OTg1MzA1/NjgtODE0Ny5qcGVn.jpeg",
+   "formats": [
+    {
+     "descriptions": [],
+     "name": "CDr"
+    }
+   ],
+   "genres": [
+    "Electronic",
+    "Rock"
+   ],
+   "id": "39576743",
+   "labels": [
+    {
+     "catno": "none",
+     "id": "4844342",
+     "name": "Not On Label (Picture Ann Self-released)"
+    }
+   ],
+   "notes": "Packaged in a plastic sleeve with a single page artwork insert",
+   "released": "2017-01-09",
+   "styles": [
+    "Ambient"
+   ],
+   "thumb": "https://i.discogs.com/qwzG4AMMiqH3sbotj31syt3cALLnyzukqp-unPjiWH0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTc2/NzQzLTE3OTg1MzA1/NjgtODE0Ny5qcGVn.jpeg",
+   "title": "Katarsis",
+   "uri": "https://www.discogs.com/release/39576743-Picture-Ann-Katarsis",
+   "videos": [
+    "c4BA6Fc5NIg"
+   ],
+   "year": 2017
   },
   "395771": {
    "artists": [
@@ -375905,6 +376046,11 @@
    "date": "2026-12-18",
    "release_id": null
   },
+  "1hjIUZYzLO8": {
+   "candidates": [],
+   "date": "2027-01-02",
+   "release_id": "20045248"
+  },
   "1nmQ_EE4aOE": {
    "candidates": [],
    "date": "2026-12-18",
@@ -376332,6 +376478,11 @@
    "candidates": [],
    "date": "2026-12-22",
    "release_id": "39505850"
+  },
+  "53u_7kJ1fGs": {
+   "candidates": [],
+   "date": "2027-01-02",
+   "release_id": "39424564"
   },
   "548usdySgIA": {
    "candidates": [],
@@ -380685,6 +380836,11 @@
    "candidates": [],
    "date": "2026-12-16",
    "release_id": "9250315"
+  },
+  "c4BA6Fc5NIg": {
+   "candidates": [],
+   "date": "2027-01-02",
+   "release_id": "39576743"
   },
   "c8C5kLxg5LA": {
    "candidates": [
